@@ -1,0 +1,35 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Hooper City Council (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1131049@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T190000
+DTEND;TZID=America/Denver:20261217T203000
+SUMMARY:Hooper City Council: December 17\, 2026 - City Council Meeting - C
+ anceled
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11310
+ 49.html\nagenda: https://www.utah.gov/pmn/files/1533355.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131049.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127069@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T190000
+DTEND;TZID=America/Denver:20261203T203000
+SUMMARY:Hooper City Council: December 3\, 2026 - City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11270
+ 69.html\npacket: https://www.utah.gov/pmn/files/1524567.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127069.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Washington Terrace Planning Commission (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1129833@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T180000
+DTEND;TZID=America/Denver:20261217T193000
+SUMMARY:Washington Terrace Planning Commission: Notice of Planning Commiss
+ ion Meeting Cancellation
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11298
+ 33.html\nfile: https://www.utah.gov/pmn/files/1530067.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129833.html
+END:VEVENT
+END:VCALENDAR

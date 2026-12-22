@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:West Haven Special Service District Board (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1131999@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261221T183000
+DTEND;TZID=America/Denver:20261221T200000
+SUMMARY:West Haven Special Service District Board: West Haven Special Serv
+ ice District Board Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11319
+ 99.html\npacket: https://www.utah.gov/pmn/files/1535455.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131999.html
+END:VEVENT
+END:VCALENDAR

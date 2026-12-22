@@ -1,0 +1,92 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public meetings: MIDA (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1130865@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270101T000100
+DTEND;TZID=America/Denver:20270101T013100
+SUMMARY:MIDA Board: NOTICE OF ANNUAL MEETING SCHEDULE FOR 2027
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11308
+ 65.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130865.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129759@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T090000
+DTEND;TZID=America/Denver:20261215T103000
+SUMMARY:MIDA Board: MIDA Board Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11297
+ 59.html\nrecording: https://www.utah.gov/pmn/files/1533929.m4a\nminutes: 
+ https://www.utah.gov/pmn/files/1533931.docx\npacket: https://www.utah.gov
+ /pmn/files/1530023.pdf\nFrom the Weber County Hive public meetings calend
+ ar: https://weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129759.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130873@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270101T000100
+DTEND;TZID=America/Denver:20270101T013100
+SUMMARY:MIDA Military Recreation Facility-DRC Committee: NOTICE OF ANNUAL 
+ MEETING SCHEDULE FOR 2027
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11308
+ 73.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130873.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124391@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T140000
+DTEND;TZID=America/Denver:20261202T153000
+SUMMARY:MIDA Mountain Village PID: Notice of Bonds to be Issued
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11243
+ 91.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124391.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124397@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T140000
+DTEND;TZID=America/Denver:20261202T153000
+SUMMARY:MIDA Mountain Village PID: Notice of Public Hearing
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11243
+ 97.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124397.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126441@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T140000
+DTEND;TZID=America/Denver:20261202T153000
+SUMMARY:MIDA Mountain Village PID: MIDA Mountain Village Public Hearing
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11264
+ 41.html\npacket: https://www.utah.gov/pmn/files/1523465.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126441.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127553@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T140000
+DTEND;TZID=America/Denver:20261202T153000
+SUMMARY:MIDA Mountain Village PID: MIDA Mountain Village Public Hearing CA
+ NCELED
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11275
+ 53.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127553.html
+END:VEVENT
+END:VCALENDAR

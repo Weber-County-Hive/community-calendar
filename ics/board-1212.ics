@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Legislative Management Committee (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1110987@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T130000
+DTEND;TZID=America/Denver:20261208T143000
+SUMMARY:Legislative Management Committee: Legislative Management Committee
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11109
+ 87.html\nminutes: https://www.utah.gov/pmn/files/1532807.pdf\nFrom the We
+ ber County Hive public meetings calendar: https://weber-county-hive.githu
+ b.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1110987.html
+END:VEVENT
+END:VCALENDAR

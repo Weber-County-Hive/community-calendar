@@ -1,0 +1,127 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weber County Commission (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1132155@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261222T100000
+DTEND;TZID=America/Denver:20261222T113000
+SUMMARY:Weber County Commission: Weber County Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11321
+ 55.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132155.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1132123@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261221T154500
+DTEND;TZID=America/Denver:20261221T171500
+SUMMARY:Weber County Commission: Pineview West Sewer Improvement District 
+ Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11321
+ 23.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132123.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1132235@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261221T143000
+DTEND;TZID=America/Denver:20261221T160000
+SUMMARY:Weber County Commission: Meeting of the Board of Commissioners of 
+ Weber County Utah
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11322
+ 35.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132235.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131473@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261218T080000
+DTEND;TZID=America/Denver:20261218T093000
+SUMMARY:Weber County Commission: Public Notice of Vacancy on the Little Mo
+ untain Service Area Board
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11314
+ 73.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131473.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130675@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T100000
+DTEND;TZID=America/Denver:20261215T113000
+SUMMARY:Weber County Commission: Weber County Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11306
+ 75.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130675.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130653@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261214T130000
+DTEND;TZID=America/Denver:20261214T143000
+SUMMARY:Weber County Commission: Meeting of the Board of Commissioners of 
+ Weber County Utah
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11306
+ 53.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130653.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130311@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261211T080000
+DTEND;TZID=America/Denver:20261211T093000
+SUMMARY:Weber County Commission: Public Notice of Vacancy for the Ogden Va
+ lley Transmitter & Recreation Special Service District (Ogden Valley TV B
+ oard)
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11303
+ 11.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130311.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130305@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261211T080000
+DTEND;TZID=America/Denver:20261211T093000
+SUMMARY:Weber County Commission: Public Notice of Vacancy on the Liberty C
+ emetery Maintenance District Board of Trustees
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11303
+ 05.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130305.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128955@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T100000
+DTEND;TZID=America/Denver:20261208T113000
+SUMMARY:Weber County Commission: Weber County Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11289
+ 55.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128955.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128795@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261207T130000
+DTEND;TZID=America/Denver:20261207T143000
+SUMMARY:Weber County Commission: Weber County Commission Work Session
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11287
+ 95.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128795.html
+END:VEVENT
+END:VCALENDAR

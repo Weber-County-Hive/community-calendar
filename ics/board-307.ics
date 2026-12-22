@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Farr West City Council (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1130505@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T183000
+DTEND;TZID=America/Denver:20261217T200000
+SUMMARY:Farr West City Council: City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11305
+ 05.html\nagenda: https://www.utah.gov/pmn/files/1532075.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130505.html
+END:VEVENT
+END:VCALENDAR

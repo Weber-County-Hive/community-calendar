@@ -1,0 +1,94 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weber Basin Water Conservancy District Board (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1129525@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270125T090000
+DTEND;TZID=America/Denver:20270125T103000
+SUMMARY:Weber Basin Water Conservancy District Board: 2027 Meeting Dates
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11295
+ 25.html\nfile: https://www.utah.gov/pmn/files/1529373.docx\nFrom the Webe
+ r County Hive public meetings calendar: https://weber-county-hive.github.
+ io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129525.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124637@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T090000
+DTEND;TZID=America/Denver:20261203T103000
+SUMMARY:Weber Basin Water Conservancy District Board: Notice of Filing of 
+ Water Transfer - Morgan County
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11246
+ 37.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124637.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124639@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T090000
+DTEND;TZID=America/Denver:20261203T103000
+SUMMARY:Weber Basin Water Conservancy District Board: Notice of Filing of 
+ Water Transfer - Davis County
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11246
+ 39.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124639.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124643@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T090000
+DTEND;TZID=America/Denver:20261203T103000
+SUMMARY:Weber Basin Water Conservancy District Board: Notice of Filing of 
+ Water Petitions - Weber County
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11246
+ 43.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124643.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124653@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T090000
+DTEND;TZID=America/Denver:20261203T103000
+SUMMARY:Weber Basin Water Conservancy District Board: Notice of Filing of 
+ Water Petitions - Summit County
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11246
+ 53.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124653.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125581@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T090000
+DTEND;TZID=America/Denver:20261203T103000
+SUMMARY:Weber Basin Water Conservancy District Board: December 3 Board Mee
+ ting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11255
+ 81.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125581.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125579@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261130T090000
+DTEND;TZID=America/Denver:20261130T103000
+SUMMARY:Weber Basin Water Conservancy District Board: November 30 Orientat
+ ion Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11255
+ 79.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125579.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,37 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Harrisville Planning Commission (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1126477@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261209T190000
+DTEND;TZID=America/Denver:20261209T203000
+SUMMARY:Harrisville Planning Commission: Public Hearing Notice - Ordinance
+  580\; General Plan Amendments
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11264
+ 77.html\nfile: https://www.utah.gov/pmn/files/1523521.pdf\nfile: https://
+ www.utah.gov/pmn/files/1523523.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1523525.pdf\nFrom the Weber County Hive public meetings calendar: https:/
+ /weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126477.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128389@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261209T190000
+DTEND;TZID=America/Denver:20261209T203000
+SUMMARY:Harrisville Planning Commission: Planning Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11283
+ 89.html\nrecording: https://www.utah.gov/pmn/files/1530771.MP3\nagenda: h
+ ttps://www.utah.gov/pmn/files/1527261.pdf\npacket: https://www.utah.gov/p
+ mn/files/1527263.pdf\nFrom the Weber County Hive public meetings calendar
+ : https://weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128389.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,1387 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public meetings: City (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1130505@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T183000
+DTEND;TZID=America/Denver:20261217T200000
+SUMMARY:Farr West City Council: City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11305
+ 05.html\nagenda: https://www.utah.gov/pmn/files/1532075.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130505.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128675@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270114T183000
+DTEND;TZID=America/Denver:20270114T200000
+SUMMARY:Farr West Planning Commission: Public Hearing\, January 14\, 2027
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11286
+ 75.html\nminutes: https://www.utah.gov/pmn/files/1527863.pdf\nFrom the We
+ ber County Hive public meetings calendar: https://weber-county-hive.githu
+ b.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128675.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129615@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T183000
+DTEND;TZID=America/Denver:20261210T200000
+SUMMARY:Farr West Planning Commission: Planning Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11296
+ 15.html\nagenda: https://www.utah.gov/pmn/files/1529591.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129615.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1123018@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T183000
+DTEND;TZID=America/Denver:20261210T200000
+SUMMARY:Farr West Planning Commission: Public Hearings\, December 10\, 202
+ 6
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11230
+ 18.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1123018.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1132361@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270101T092400
+DTEND;TZID=America/Denver:20270101T105400
+SUMMARY:Harrisville City Council: 2027 Meeting Schedule
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11323
+ 61.html\nfile: https://www.utah.gov/pmn/files/1536127.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132361.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131069@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261214T165300
+DTEND;TZID=America/Denver:20261214T182300
+SUMMARY:Harrisville City Council: RFP for Managed Information Technology (
+ IT) Services
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11310
+ 69.html\nfile: https://www.utah.gov/pmn/files/1533415.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131069.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127419@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T190000
+DTEND;TZID=America/Denver:20261208T203000
+SUMMARY:Harrisville City Council: Harrisville City Council Meeting and Wor
+ k Session
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11274
+ 19.html\nrecording: https://www.utah.gov/pmn/files/1532749.MP3\nrecording
+ : https://www.utah.gov/pmn/files/1532751.MP3\nagenda: https://www.utah.go
+ v/pmn/files/1525297.pdf\npacket: https://www.utah.gov/pmn/files/1525299.p
+ df\nFrom the Weber County Hive public meetings calendar: https://weber-co
+ unty-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127419.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125984@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T190000
+DTEND;TZID=America/Denver:20261208T203000
+SUMMARY:Harrisville City Council: Public Hearing Notice- Ordinance 582\; I
+ mpact Fee Enactment
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11259
+ 84.html\nfile: https://www.utah.gov/pmn/files/1522590.pdf\nfile: https://
+ www.utah.gov/pmn/files/1522592.pdf\nFrom the Weber County Hive public mee
+ tings calendar: https://weber-county-hive.github.io/community-calendar/me
+ etings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125984.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125982@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T190000
+DTEND;TZID=America/Denver:20261208T203000
+SUMMARY:Harrisville City Council: Public Hearing Notice- Ordinance 581\; A
+ doption of Impact Fee Facilities Plan
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11259
+ 82.html\nfile: https://www.utah.gov/pmn/files/1522584.pdf\nfile: https://
+ www.utah.gov/pmn/files/1522586.pdf\nFrom the Weber County Hive public mee
+ tings calendar: https://weber-county-hive.github.io/community-calendar/me
+ etings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125982.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125978@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T190000
+DTEND;TZID=America/Denver:20261208T203000
+SUMMARY:Harrisville City Council: Public Hearing Notice- Intent to Dispose
+  of Significant Municipal Real Property
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11259
+ 78.html\nfile: https://www.utah.gov/pmn/files/1522578.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125978.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126477@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261209T190000
+DTEND;TZID=America/Denver:20261209T203000
+SUMMARY:Harrisville Planning Commission: Public Hearing Notice - Ordinance
+  580\; General Plan Amendments
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11264
+ 77.html\nfile: https://www.utah.gov/pmn/files/1523521.pdf\nfile: https://
+ www.utah.gov/pmn/files/1523523.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1523525.pdf\nFrom the Weber County Hive public meetings calendar: https:/
+ /weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126477.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128389@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261209T190000
+DTEND;TZID=America/Denver:20261209T203000
+SUMMARY:Harrisville Planning Commission: Planning Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11283
+ 89.html\nrecording: https://www.utah.gov/pmn/files/1530771.MP3\nagenda: h
+ ttps://www.utah.gov/pmn/files/1527261.pdf\npacket: https://www.utah.gov/p
+ mn/files/1527263.pdf\nFrom the Weber County Hive public meetings calendar
+ : https://weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128389.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131049@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T190000
+DTEND;TZID=America/Denver:20261217T203000
+SUMMARY:Hooper City Council: December 17\, 2026 - City Council Meeting - C
+ anceled
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11310
+ 49.html\nagenda: https://www.utah.gov/pmn/files/1533355.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131049.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127069@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T190000
+DTEND;TZID=America/Denver:20261203T203000
+SUMMARY:Hooper City Council: December 3\, 2026 - City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11270
+ 69.html\npacket: https://www.utah.gov/pmn/files/1524567.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127069.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126897@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T190000
+DTEND;TZID=America/Denver:20261210T203000
+SUMMARY:Hooper Planning Commission: December 10\, 2026 - Public Hearing No
+ tice
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11268
+ 97.html\nfile: https://www.utah.gov/pmn/files/1524325.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126897.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129343@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T190000
+DTEND;TZID=America/Denver:20261210T203000
+SUMMARY:Hooper Planning Commission: December 10\, 2026 - Planning Commissi
+ on Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11293
+ 43.html\npacket: https://www.utah.gov/pmn/files/1528871.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129343.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130569@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270101T120000
+DTEND;TZID=America/Denver:20270101T133000
+SUMMARY:Huntsville Planning Commission: Huntsville Town Annual Meeting Sch
+ edule 2027
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11305
+ 69.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130569.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129793@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T200000
+DTEND;TZID=America/Denver:20261210T213000
+SUMMARY:Huntsville Planning Commission: Planning Meeting and Public Hearin
+ g 12.10.26
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11297
+ 93.html\nrecording: https://www.utah.gov/pmn/files/1531835.mp3\nFrom the 
+ Weber County Hive public meetings calendar: https://weber-county-hive.git
+ hub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129793.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126951@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T180000
+DTEND;TZID=America/Denver:20261210T193000
+SUMMARY:Huntsville Planning Commission: Public Hearing on Ordinance 2026-1
+ 2-10
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11269
+ 51.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126951.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130571@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270101T000000
+DTEND;TZID=America/Denver:20270101T013000
+SUMMARY:Huntsville Town Council: Huntsville Town Annual Meeting Schedule 2
+ 027
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11305
+ 71.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130571.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127365@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T161600
+DTEND;TZID=America/Denver:20261203T174600
+SUMMARY:Huntsville Town Council: TC Agenda 12-3-2026 Work Session and Regu
+ lar Session
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11273
+ 65.html\nrecording: https://www.utah.gov/pmn/files/1527351.m4a\nrecording
+ : https://www.utah.gov/pmn/files/1527353.m4a\nFrom the Weber County Hive 
+ public meetings calendar: https://weber-county-hive.github.io/community-c
+ alendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127365.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130923@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T180000
+DTEND;TZID=America/Denver:20261217T193000
+SUMMARY:Marriott-Slaterville City Council: City Council Agenda
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11309
+ 23.html\nminutes: https://www.utah.gov/pmn/files/1532983.pdf\nFrom the We
+ ber County Hive public meetings calendar: https://weber-county-hive.githu
+ b.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130923.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127211@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T190000
+DTEND;TZID=America/Denver:20261215T203000
+SUMMARY:Marriott-Slaterville Planning Commission: Planning Commission Agen
+ da
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11272
+ 11.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127211.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131963@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261222T180000
+DTEND;TZID=America/Denver:20261222T193000
+SUMMARY:North Ogden City Council: City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11319
+ 63.html\nagenda: https://www.utah.gov/pmn/files/1535349.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131963.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129605@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T180000
+DTEND;TZID=America/Denver:20261217T193000
+SUMMARY:North Ogden City Council: Audit Committee Meeting - Canceled
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11296
+ 05.html\nfile: https://www.utah.gov/pmn/files/1529543.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129605.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130375@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T160000
+DTEND;TZID=America/Denver:20261210T173000
+SUMMARY:North Ogden City Council: RFP - 2027 Street Maintenance Project
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11303
+ 75.html\nfile: https://www.utah.gov/pmn/files/1531555.pdf\nfile: https://
+ www.utah.gov/pmn/files/1536435.pdf\nFrom the Weber County Hive public mee
+ tings calendar: https://weber-county-hive.github.io/community-calendar/me
+ etings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130375.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127915@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T180000
+DTEND;TZID=America/Denver:20261208T193000
+SUMMARY:North Ogden City Council: City Council Meeting - CANCELED
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11279
+ 15.html\nfile: https://www.utah.gov/pmn/files/1526395.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127915.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129045@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261207T030000
+DTEND;TZID=America/Denver:20261207T043000
+SUMMARY:North Ogden City Council: RFQ - Advanced Metering Infrastructure (
+ AMI) Ultrasonic Water Meter Reading System
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11290
+ 45.html\nfile: https://www.utah.gov/pmn/files/1528399.pdf\nfile: https://
+ www.utah.gov/pmn/files/1529901.pdf\nFrom the Weber County Hive public mee
+ tings calendar: https://weber-county-hive.github.io/community-calendar/me
+ etings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129045.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125988@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T180000
+DTEND;TZID=America/Denver:20261201T193000
+SUMMARY:North Ogden City Council: City Council Work Session - Amended
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11259
+ 88.html\nagenda: https://www.utah.gov/pmn/files/1522596.pdf\nagenda: http
+ s://www.utah.gov/pmn/files/1524051.pdf\nFrom the Weber County Hive public
+  meetings calendar: https://weber-county-hive.github.io/community-calenda
+ r/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125988.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124913@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261124T180000
+DTEND;TZID=America/Denver:20261124T193000
+SUMMARY:North Ogden City Council: City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11249
+ 13.html\nrecording: https://www.utah.gov/pmn/files/1523206.MP3\nagenda: h
+ ttps://www.utah.gov/pmn/files/1520059.pdf\nFrom the Weber County Hive pub
+ lic meetings calendar: https://weber-county-hive.github.io/community-cale
+ ndar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124913.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130249@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T180000
+DTEND;TZID=America/Denver:20261216T193000
+SUMMARY:North Ogden Land Use Authority / Planning Commission: Planning Com
+ mission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11302
+ 49.html\nrecording: https://www.utah.gov/pmn/files/1534967.MP3\nagenda: h
+ ttps://www.utah.gov/pmn/files/1531255.pdf\nFrom the Weber County Hive pub
+ lic meetings calendar: https://weber-county-hive.github.io/community-cale
+ ndar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130249.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126429@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T180000
+DTEND;TZID=America/Denver:20261202T193000
+SUMMARY:North Ogden Land Use Authority / Planning Commission: Planning Com
+ mission Meeting - CANCELED
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11264
+ 29.html\nfile: https://www.utah.gov/pmn/files/1523457.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126429.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129319@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T180000
+DTEND;TZID=America/Denver:20261215T193000
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
+ tice
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11293
+ 19.html\nfile: https://www.utah.gov/pmn/files/1528843.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129319.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126092@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T180000
+DTEND;TZID=America/Denver:20261215T193000
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
+ tice
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11260
+ 92.html\nfile: https://www.utah.gov/pmn/files/1522930.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126092.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129325@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T180000
+DTEND;TZID=America/Denver:20261215T193000
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
+ tice
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11293
+ 25.html\nfile: https://www.utah.gov/pmn/files/1528845.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129325.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129331@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T180000
+DTEND;TZID=America/Denver:20261215T193000
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
+ tice
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11293
+ 31.html\nfile: https://www.utah.gov/pmn/files/1528851.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129331.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130385@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T160000
+DTEND;TZID=America/Denver:20261215T173000
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Meeting A
+ genda and Information
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11303
+ 85.html\npacket: https://www.utah.gov/pmn/files/1531571.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130385.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130517@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261211T112600
+DTEND;TZID=America/Denver:20261211T125600
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
+ tice
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11305
+ 17.html\nfile: https://www.utah.gov/pmn/files/1532137.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130517.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128119@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T170000
+DTEND;TZID=America/Denver:20261208T183000
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Meeting A
+ genda
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11281
+ 19.html\nfile: https://www.utah.gov/pmn/files/1526919.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128119.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127991@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T093600
+DTEND;TZID=America/Denver:20261203T110600
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
+ tice
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11279
+ 91.html\nfile: https://www.utah.gov/pmn/files/1526595.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127991.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127979@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T092400
+DTEND;TZID=America/Denver:20261203T105400
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
+ tice
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11279
+ 79.html\nfile: https://www.utah.gov/pmn/files/1526571.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127979.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125749@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T180000
+DTEND;TZID=America/Denver:20261201T193000
+SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public He
+ aring Notice: FY2027 Mid-Year Budget Amendment #2
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11257
+ 49.html\nfile: https://www.utah.gov/pmn/files/1522205.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125749.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130539@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T173000
+DTEND;TZID=America/Denver:20261216T190000
+SUMMARY:Ogden City Planning Commission: Meeting Agenda
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11305
+ 39.html\nagenda: https://www.utah.gov/pmn/files/1532175.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130539.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126601@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T170000
+DTEND;TZID=America/Denver:20261202T183000
+SUMMARY:Ogden City Planning Commission: Meeting Agenda
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11266
+ 01.html\nagenda: https://www.utah.gov/pmn/files/1523733.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126601.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124677@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T170000
+DTEND;TZID=America/Denver:20261202T183000
+SUMMARY:Ogden City Planning Commission: Public Notice
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11246
+ 77.html\nfile: https://www.utah.gov/pmn/files/1519407.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124677.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130731@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T180000
+DTEND;TZID=America/Denver:20261215T193000
+SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL MEETING 
+ - December 15\, 2026\, 6pm
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11307
+ 31.html\nrecording: https://www.utah.gov/pmn/files/1535719.m4a\nFrom the 
+ Weber County Hive public meetings calendar: https://weber-county-hive.git
+ hub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130731.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130729@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261214T140000
+DTEND;TZID=America/Denver:20261214T153000
+SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
+ SION MEETING - December 14\, 2026\, 2pm
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11307
+ 29.html\nrecording: https://www.utah.gov/pmn/files/1534955.m4a\nFrom the 
+ Weber County Hive public meetings calendar: https://weber-county-hive.git
+ hub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130729.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128969@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261207T140000
+DTEND;TZID=America/Denver:20261207T153000
+SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
+ SION MEETING - December 7\, 2026\, 2:00pm
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11289
+ 69.html\nrecording: https://www.utah.gov/pmn/files/1531197.m4a\nminutes: 
+ https://www.utah.gov/pmn/files/1534779.pdf\nFrom the Weber County Hive pu
+ blic meetings calendar: https://weber-county-hive.github.io/community-cal
+ endar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128969.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126927@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T180000
+DTEND;TZID=America/Denver:20261201T193000
+SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL MEETING 
+ - December 1\, 2026\, 6pm
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11269
+ 27.html\nrecording: https://www.utah.gov/pmn/files/1527365.m4a\nminutes: 
+ https://www.utah.gov/pmn/files/1534777.pdf\nFrom the Weber County Hive pu
+ blic meetings calendar: https://weber-county-hive.github.io/community-cal
+ endar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126927.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126735@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261130T140000
+DTEND;TZID=America/Denver:20261130T153000
+SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
+ SION - November 30\, 2026\, 2pm
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11267
+ 35.html\nrecording: https://www.utah.gov/pmn/files/1527363.m4a\nminutes: 
+ https://www.utah.gov/pmn/files/1534765.pdf\nFrom the Weber County Hive pu
+ blic meetings calendar: https://weber-county-hive.github.io/community-cal
+ endar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126735.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125495@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261123T090000
+DTEND;TZID=America/Denver:20261123T103000
+SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
+ SION MEETING - November 23\, 2026\, 9am
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11254
+ 95.html\nrecording: https://www.utah.gov/pmn/files/1523955.m4a\nminutes: 
+ https://www.utah.gov/pmn/files/1534763.pdf\nFrom the Weber County Hive pu
+ blic meetings calendar: https://weber-county-hive.github.io/community-cal
+ endar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125495.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125157@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261124T180000
+DTEND;TZID=America/Denver:20261124T193000
+SUMMARY:Ogden Valley City Planning Commission: NOTICE FOR OGDEN VALLEY PLA
+ NNING COMMISSION MEETING - November 24\, 2026\, pm
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11251
+ 57.html\nrecording: https://www.utah.gov/pmn/files/1523957.m4a\npacket: h
+ ttps://www.utah.gov/pmn/files/1520739.pdf\nminutes: https://www.utah.gov/
+ pmn/files/1520741.pdf\nfile: https://www.utah.gov/pmn/files/1520743.pdf\n
+ file: https://www.utah.gov/pmn/files/1520745.pdf\nFrom the Weber County H
+ ive public meetings calendar: https://weber-county-hive.github.io/communi
+ ty-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125157.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130847@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270107T183000
+DTEND;TZID=America/Denver:20270107T200000
+SUMMARY:Plain City Council: Public Hearing - Budget Adjustment
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11308
+ 47.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130847.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130863@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T183000
+DTEND;TZID=America/Denver:20261217T200000
+SUMMARY:Plain City Council: Cancellation of Council Meeting - Dec 17
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11308
+ 63.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130863.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127073@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T183000
+DTEND;TZID=America/Denver:20261203T200000
+SUMMARY:Plain City Council: Plain City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11270
+ 73.html\nfile: https://www.utah.gov/pmn/files/1524573.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127073.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125201@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T190000
+DTEND;TZID=America/Denver:20261210T203000
+SUMMARY:Plain City Planning Commission: Planning Commission Public Hearing
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11252
+ 01.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125201.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129521@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T190000
+DTEND;TZID=America/Denver:20261210T203000
+SUMMARY:Plain City Planning Commission: Planning Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11295
+ 21.html\npacket: https://www.utah.gov/pmn/files/1529355.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129521.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131657@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T131000
+DTEND;TZID=America/Denver:20261216T144000
+SUMMARY:Pleasant View City Council: Adopted Ordinances
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11316
+ 57.html\nfile: https://www.utah.gov/pmn/files/1534555.pdf\nfile: https://
+ www.utah.gov/pmn/files/1534557.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1534559.pdf\nfile: https://www.utah.gov/pmn/files/1534561.pdf\nfile: http
+ s://www.utah.gov/pmn/files/1534563.pdf\nFrom the Weber County Hive public
+  meetings calendar: https://weber-county-hive.github.io/community-calenda
+ r/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131657.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1122971@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T180000
+DTEND;TZID=America/Denver:20261208T193000
+SUMMARY:Pleasant View City Council: City Council
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11229
+ 71.html\nfile: https://www.utah.gov/pmn/files/1516221.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1122971.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1121689@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T180000
+DTEND;TZID=America/Denver:20261208T193000
+SUMMARY:Pleasant View City Council: City Council
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11216
+ 89.html\nrecording: https://www.utah.gov/pmn/files/1530575.m4a\nrecording
+ : https://www.utah.gov/pmn/files/1530577.m4a\npacket: https://www.utah.go
+ v/pmn/files/1527795.pdf\npacket: https://www.utah.gov/pmn/files/1527797.p
+ df\npacket: https://www.utah.gov/pmn/files/1530569.pdf\npacket: https://w
+ ww.utah.gov/pmn/files/1530571.pdf\npacket: https://www.utah.gov/pmn/files
+ /1530573.pdf\nfile: https://www.utah.gov/pmn/files/1513043.pdf\nFrom the 
+ Weber County Hive public meetings calendar: https://weber-county-hive.git
+ hub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1121689.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125785@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T180000
+DTEND;TZID=America/Denver:20261203T193000
+SUMMARY:Pleasant View Planning Commission: Planning Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11257
+ 85.html\nrecording: https://www.utah.gov/pmn/files/1527723.m4a\nfile: htt
+ ps://www.utah.gov/pmn/files/1522261.pdf\nagenda: https://www.utah.gov/pmn
+ /files/1524575.pdf\npacket: https://www.utah.gov/pmn/files/1524577.pdf\nf
+ ile: https://www.utah.gov/pmn/files/1524579.pdf\nFrom the Weber County Hi
+ ve public meetings calendar: https://weber-county-hive.github.io/communit
+ y-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125785.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128635@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T180000
+DTEND;TZID=America/Denver:20261208T193000
+SUMMARY:Pleasant View Redevelopment Agency: Redevelopment Agency
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11286
+ 35.html\nrecording: https://www.utah.gov/pmn/files/1530581.m4a\npacket: h
+ ttps://www.utah.gov/pmn/files/1527799.pdf\nFrom the Weber County Hive pub
+ lic meetings calendar: https://weber-county-hive.github.io/community-cale
+ ndar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128635.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1132149@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270105T180000
+DTEND;TZID=America/Denver:20270105T193000
+SUMMARY:Riverdale City Council: Public Hearing Notice - Proposed Property 
+ Sale
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11321
+ 49.html\nfile: https://www.utah.gov/pmn/files/1535923.docx\nfile: https:/
+ /www.utah.gov/pmn/files/1535925.pdf\nFrom the Weber County Hive public me
+ etings calendar: https://weber-county-hive.github.io/community-calendar/m
+ eetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132149.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1132147@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270105T180000
+DTEND;TZID=America/Denver:20270105T193000
+SUMMARY:Riverdale City Council: Public Hearing Notice - Proposed Property 
+ Sale
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11321
+ 47.html\nfile: https://www.utah.gov/pmn/files/1535919.docx\nfile: https:/
+ /www.utah.gov/pmn/files/1535921.pdf\nFrom the Weber County Hive public me
+ etings calendar: https://weber-county-hive.github.io/community-calendar/m
+ eetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132147.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130717@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T180000
+DTEND;TZID=America/Denver:20261215T193000
+SUMMARY:Riverdale City Council: City Council Meeting 12/15/2026
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11307
+ 17.html\nagenda: https://www.utah.gov/pmn/files/1532533.pdf\npacket: http
+ s://www.utah.gov/pmn/files/1532535.pdf\nagenda: https://www.utah.gov/pmn/
+ files/1533251.pdf\npacket: https://www.utah.gov/pmn/files/1533253.pdf\nFr
+ om the Weber County Hive public meetings calendar: https://weber-county-h
+ ive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130717.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126216@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T180000
+DTEND;TZID=America/Denver:20261201T193000
+SUMMARY:Riverdale City Council: Notice of Cancellation - City Council 12/1
+ /2026
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11262
+ 16.html\nfile: https://www.utah.gov/pmn/files/1523150.docx\nFrom the Webe
+ r County Hive public meetings calendar: https://weber-county-hive.github.
+ io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126216.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1132141@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261222T173000
+DTEND;TZID=America/Denver:20261222T190000
+SUMMARY:Riverdale Planning Commission: Notice of Canceled Meeting - Planni
+ ng Commission 12/22/2026
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11321
+ 41.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132141.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128771@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T173000
+DTEND;TZID=America/Denver:20261208T190000
+SUMMARY:Riverdale Planning Commission: Notice of Canceled Meeting - Planni
+ ng Commission 12/8/2026
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11287
+ 71.html\nfile: https://www.utah.gov/pmn/files/1528067.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128771.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128769@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T173000
+DTEND;TZID=America/Denver:20261208T190000
+SUMMARY:Riverdale Planning Commission: Planning Commission Work Session 12
+ /8/2026
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11287
+ 69.html\nagenda: https://www.utah.gov/pmn/files/1528063.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128769.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125299@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261124T173000
+DTEND;TZID=America/Denver:20261124T190000
+SUMMARY:Riverdale Planning Commission: Notice of Canceled Meeting - Planni
+ ng Commission 11/24/2026
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11252
+ 99.html\nfile: https://www.utah.gov/pmn/files/1521111.docx\nFrom the Webe
+ r County Hive public meetings calendar: https://weber-county-hive.github.
+ io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125299.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131705@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T151100
+DTEND;TZID=America/Denver:20261216T164100
+SUMMARY:Roy City Council: Public Notice: Completion of Fiscal Year 2026 Au
+ dit
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11317
+ 05.html\nfile: https://www.utah.gov/pmn/files/1534723.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131705.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130411@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T173000
+DTEND;TZID=America/Denver:20261215T190000
+SUMMARY:Roy City Council: December 15\, 2026 City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11304
+ 11.html\nagenda: https://www.utah.gov/pmn/files/1531643.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130411.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127019@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T173000
+DTEND;TZID=America/Denver:20261215T190000
+SUMMARY:Roy City Council: Notice of Public Hearing
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11270
+ 19.html\nfile: https://www.utah.gov/pmn/files/1524493.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127019.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126339@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T173000
+DTEND;TZID=America/Denver:20261201T190000
+SUMMARY:Roy City Council: December 1\, 2026 Roy City Council Work Session
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11263
+ 39.html\nagenda: https://www.utah.gov/pmn/files/1523373.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126339.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126337@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T173000
+DTEND;TZID=America/Denver:20261201T190000
+SUMMARY:Roy City Council: December 1\, 2026 Roy City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11263
+ 37.html\nagenda: https://www.utah.gov/pmn/files/1523371.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126337.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131821@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261222T180000
+DTEND;TZID=America/Denver:20261222T193000
+SUMMARY:Roy Planning Commission: Planning Commission
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11318
+ 21.html\nagenda: https://www.utah.gov/pmn/files/1534971.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131821.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128153@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T180000
+DTEND;TZID=America/Denver:20261208T193000
+SUMMARY:Roy Planning Commission: Planning Commission
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11281
+ 53.html\nagenda: https://www.utah.gov/pmn/files/1526963.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128153.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126469@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261127T120000
+DTEND;TZID=America/Denver:20261127T133000
+SUMMARY:Roy Planning Commission: Planning Commission
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11264
+ 69.html\nfile: https://www.utah.gov/pmn/files/1523511.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126469.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124869@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261124T180000
+DTEND;TZID=America/Denver:20261124T193000
+SUMMARY:Roy Planning Commission: Planning Commission
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11248
+ 69.html\nagenda: https://www.utah.gov/pmn/files/1519939.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124869.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130677@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T170000
+DTEND;TZID=America/Denver:20261215T183000
+SUMMARY:South Ogden City Council: December 15\, 2026 City Council Work Ses
+ sion and Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11306
+ 77.html\nrecording: https://www.utah.gov/pmn/files/1534629.mp3\nrecording
+ : https://www.utah.gov/pmn/files/1534631.mp3\npacket: https://www.utah.go
+ v/pmn/files/1532467.pdf\nFrom the Weber County Hive public meetings calen
+ dar: https://weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130677.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127663@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T121200
+DTEND;TZID=America/Denver:20261202T134200
+SUMMARY:South Ogden City Council: Notice of Adoption of Ordinance 26-09
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11276
+ 63.html\nfile: https://www.utah.gov/pmn/files/1525953.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127663.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126547@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T170000
+DTEND;TZID=America/Denver:20261201T183000
+SUMMARY:South Ogden City Council: December 1\, 2026 City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11265
+ 47.html\nrecording: https://www.utah.gov/pmn/files/1526009.mp3\nrecording
+ : https://www.utah.gov/pmn/files/1526011.mp3\nminutes: https://www.utah.g
+ ov/pmn/files/1534333.pdf\npacket: https://www.utah.gov/pmn/files/1523743.
+ pdf\nFrom the Weber County Hive public meetings calendar: https://weber-c
+ ounty-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126547.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129301@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T173000
+DTEND;TZID=America/Denver:20261210T190000
+SUMMARY:South Ogden Planning Commission: December 10\, 2026 Planning Commi
+ ssion Work Session and Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11293
+ 01.html\nrecording: https://www.utah.gov/pmn/files/1532961.mp3\nrecording
+ : https://www.utah.gov/pmn/files/1532963.mp3\npacket: https://www.utah.go
+ v/pmn/files/1528797.pdf\nFrom the Weber County Hive public meetings calen
+ dar: https://weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129301.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126969@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T173000
+DTEND;TZID=America/Denver:20261203T190000
+SUMMARY:South Ogden Planning Commission: December 3\, 2026 Planning Commis
+ sion Work Session
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11269
+ 69.html\nrecording: https://www.utah.gov/pmn/files/1527583.mp3\nminutes: 
+ https://www.utah.gov/pmn/files/1532985.pdf\nagenda: https://www.utah.gov/
+ pmn/files/1524413.pdf\nFrom the Weber County Hive public meetings calenda
+ r: https://weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126969.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130047@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T180000
+DTEND;TZID=America/Denver:20261215T193000
+SUMMARY:Uintah City Council: City Council Agenda 12/15/2026
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11300
+ 47.html\npacket: https://www.utah.gov/pmn/files/1530613.pdf\nagenda: http
+ s://www.utah.gov/pmn/files/1530615.pdf\nFrom the Weber County Hive public
+  meetings calendar: https://weber-county-hive.github.io/community-calenda
+ r/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130047.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126967@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T180000
+DTEND;TZID=America/Denver:20261201T193000
+SUMMARY:Uintah City Council: Cancelled City Council Meeting 12/01/2026
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11269
+ 67.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126967.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126855@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261130T104500
+DTEND;TZID=America/Denver:20261130T121500
+SUMMARY:Uintah City Council: Public Notice Hearing on Ordinance 304-26 Nui
+ sances
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11268
+ 55.html\nfile: https://www.utah.gov/pmn/files/1524219.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126855.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126064@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T180000
+DTEND;TZID=America/Denver:20261203T193000
+SUMMARY:Uintah Planning Commission: AGENDA 12.3.26
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11260
+ 64.html\nagenda: https://www.utah.gov/pmn/files/1522848.docx\nFrom the We
+ ber County Hive public meetings calendar: https://weber-county-hive.githu
+ b.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126064.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1121911@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261126T090000
+DTEND;TZID=America/Denver:20261126T103000
+SUMMARY:Uintah Planning Commission: Notice of Meeting Cancelation
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11219
+ 11.html\nfile: https://www.utah.gov/pmn/files/1513423.docx\nFrom the Webe
+ r County Hive public meetings calendar: https://weber-county-hive.github.
+ io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1121911.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1094461@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20280728T180000
+DTEND;TZID=America/Denver:20280728T193000
+SUMMARY:Washington Terrace City Council: Special Town Hall Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/10944
+ 61.html\nrecording: https://www.utah.gov/pmn/files/1467053.mp3\nrecording
+ : https://www.utah.gov/pmn/files/1467055.mp3\nminutes: https://www.utah.g
+ ov/pmn/files/1467057.pdf\nfile: https://www.utah.gov/pmn/files/1459787.pd
+ f\nFrom the Weber County Hive public meetings calendar: https://weber-cou
+ nty-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1094461.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1097089@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20280728T180000
+DTEND;TZID=America/Denver:20280728T193000
+SUMMARY:Washington Terrace City Council: Special Town Hall Meeting Agenda 
+ (Truth-in-Taxation)
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/10970
+ 89.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1097089.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131399@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T170000
+DTEND;TZID=America/Denver:20261215T183000
+SUMMARY:Washington Terrace City Council: Notice of City Council Meeting Ca
+ ncellation
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11313
+ 99.html\nfile: https://www.utah.gov/pmn/files/1533849.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131399.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130099@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T170000
+DTEND;TZID=America/Denver:20261215T183000
+SUMMARY:Washington Terrace City Council: City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11300
+ 99.html\npacket: https://www.utah.gov/pmn/files/1530937.pdf\nfile: https:
+ //www.utah.gov/pmn/files/1533853.pdf\nFrom the Weber County Hive public m
+ eetings calendar: https://weber-county-hive.github.io/community-calendar/
+ meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130099.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126006@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T170000
+DTEND;TZID=America/Denver:20261201T183000
+SUMMARY:Washington Terrace City Council: City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11260
+ 06.html\nrecording: https://www.utah.gov/pmn/files/1525513.mp3\nminutes: 
+ https://www.utah.gov/pmn/files/1525515.pdf\npacket: https://www.utah.gov/
+ pmn/files/1522834.pdf\nFrom the Weber County Hive public meetings calenda
+ r: https://weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126006.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129833@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T180000
+DTEND;TZID=America/Denver:20261217T193000
+SUMMARY:Washington Terrace Planning Commission: Notice of Planning Commiss
+ ion Meeting Cancellation
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11298
+ 33.html\nfile: https://www.utah.gov/pmn/files/1530067.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129833.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125103@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270106T180000
+DTEND;TZID=America/Denver:20270106T193000
+SUMMARY:West Haven City Council: Notice of Vacancy for the West Haven Spec
+ ial Service District Board
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11251
+ 03.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125103.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130783@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T180000
+DTEND;TZID=America/Denver:20261216T193000
+SUMMARY:West Haven City Council: City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11307
+ 83.html\nfile: https://www.utah.gov/pmn/files/1532655.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130783.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128415@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T180000
+DTEND;TZID=America/Denver:20261216T193000
+SUMMARY:West Haven City Council: Public Hearing-Filing Eminent Domain Acti
+ on to Acquire Certain Property Interests Owned by Holley Family Holdings\
+ , LLC
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11284
+ 15.html\nfile: https://www.utah.gov/pmn/files/1527303.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128415.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128421@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T180000
+DTEND;TZID=America/Denver:20261216T193000
+SUMMARY:West Haven City Council: Public Hearing-Filing Eminent Domain Acti
+ on to Acquire Certain Property Interests Owned by BS Marchant\, LLC
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11284
+ 21.html\nfile: https://www.utah.gov/pmn/files/1527313.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128421.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130781@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T180000
+DTEND;TZID=America/Denver:20261216T193000
+SUMMARY:West Haven City Council: Public Notice-Ordinance for 21 South Mast
+ er Development Agreement 2nd Amendment
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11307
+ 81.html\nfile: https://www.utah.gov/pmn/files/1532651.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130781.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128431@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T180000
+DTEND;TZID=America/Denver:20261216T193000
+SUMMARY:West Haven City Council: Public Hearing-Amendments for the Current
+  2026-2027 Budget
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11284
+ 31.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128431.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126565@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T180000
+DTEND;TZID=America/Denver:20261202T193000
+SUMMARY:West Haven City Council: Cancelled Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11265
+ 65.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126565.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131863@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261223T180000
+DTEND;TZID=America/Denver:20261223T193000
+SUMMARY:West Haven Planning Commission: Planning Commission Meeting - Canc
+ elled
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11318
+ 63.html\nagenda: https://www.utah.gov/pmn/files/1535083.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131863.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126439@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261209T180000
+DTEND;TZID=America/Denver:20261209T193000
+SUMMARY:West Haven Planning Commission: Public Hearing - Rezone from C-2 t
+ o C-3 Located at 2067 S 1625 W
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11264
+ 39.html\nfile: https://www.utah.gov/pmn/files/1523463.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126439.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1116101@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261209T180000
+DTEND;TZID=America/Denver:20261209T193000
+SUMMARY:West Haven Planning Commission: Public Hearing - 2nd Amendment to 
+ the 21st South Master Development Agreement
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11161
+ 01.html\nfile: https://www.utah.gov/pmn/files/1523475.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1116101.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128445@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261209T180000
+DTEND;TZID=America/Denver:20261209T193000
+SUMMARY:West Haven Planning Commission: Planning Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11284
+ 45.html\nrecording: https://www.utah.gov/pmn/files/1530807.m4a\npacket: h
+ ttps://www.utah.gov/pmn/files/1527343.pdf\nFrom the Weber County Hive pub
+ lic meetings calendar: https://weber-county-hive.github.io/community-cale
+ ndar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128445.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1125115@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261125T180000
+DTEND;TZID=America/Denver:20261125T193000
+SUMMARY:West Haven Planning Commission: Planning Commission Meeting - Canc
+ elled
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11251
+ 15.html\nagenda: https://www.utah.gov/pmn/files/1520593.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1125115.html
+END:VEVENT
+END:VCALENDAR

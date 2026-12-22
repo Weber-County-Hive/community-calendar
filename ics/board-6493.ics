@@ -1,0 +1,164 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Division of Water Quality (DEQ) (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1132047@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261218T100000
+DTEND;TZID=America/Denver:20261218T113000
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO RENEW A UPDE
+ S PERMIT- SPANISH FORK WATER RECLAMATION FACILITY
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11320
+ 47.html\nfile: https://www.utah.gov/pmn/files/1535585.pdf\nfile: https://
+ www.utah.gov/pmn/files/1535587.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1535589.pdf\nfile: https://www.utah.gov/pmn/files/1535591.pdf\nFrom the W
+ eber County Hive public meetings calendar: https://weber-county-hive.gith
+ ub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132047.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131003@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261214T144500
+DTEND;TZID=America/Denver:20261214T161500
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO RENEW A UPDE
+ S PERMIT - North Davis Sewer District
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11310
+ 03.html\nfile: https://www.utah.gov/pmn/files/1533231.pdf\nfile: https://
+ www.utah.gov/pmn/files/1533233.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1533235.pdf\nFrom the Weber County Hive public meetings calendar: https:/
+ /weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131003.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130671@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261211T154500
+DTEND;TZID=America/Denver:20261211T171500
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO MODIFY A UPD
+ ES PERMIT - City of Tremonton
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11306
+ 71.html\nfile: https://www.utah.gov/pmn/files/1532447.pdf\nfile: https://
+ www.utah.gov/pmn/files/1532449.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1532451.pdf\nFrom the Weber County Hive public meetings calendar: https:/
+ /weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130671.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129855@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261209T110000
+DTEND;TZID=America/Denver:20261209T123000
+SUMMARY:Division of Water Quality (DEQ): Division of Water Quality Utah De
+ partment of Environmental Quality Public Notice of Intent to Issue Ground
+  Water Discharge Permit No. UGW570005
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11298
+ 55.html\nfile: https://www.utah.gov/pmn/files/1530085.pdf\nfile: https://
+ www.utah.gov/pmn/files/1530087.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1530089.pdf\nFrom the Weber County Hive public meetings calendar: https:/
+ /weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129855.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127145@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T090000
+DTEND;TZID=America/Denver:20261201T103000
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO RENEW A UPDE
+ S PERMIT - Holliday Water Company
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11271
+ 45.html\nfile: https://www.utah.gov/pmn/files/1524757.pdf\nfile: https://
+ www.utah.gov/pmn/files/1524759.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1524761.pdf\nFrom the Weber County Hive public meetings calendar: https:/
+ /weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127145.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127029@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261130T155000
+DTEND;TZID=America/Denver:20261130T172000
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO RENEW A UPDE
+ S PERMIT- SOUTH VALLEY WATER RECLAMATION FACILITY
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11270
+ 29.html\nfile: https://www.utah.gov/pmn/files/1524517.pdf\nfile: https://
+ www.utah.gov/pmn/files/1524519.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1524521.pdf\nfile: https://www.utah.gov/pmn/files/1524523.pdf\nFrom the W
+ eber County Hive public meetings calendar: https://weber-county-hive.gith
+ ub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127029.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126703@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261127T132500
+DTEND;TZID=America/Denver:20261127T145500
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE TO ISSUE A SECTION 401 WA
+ TER QUALITY CERTIFICATION- UTAH COUNTY
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11267
+ 03.html\nfile: https://www.utah.gov/pmn/files/1523931.pdf\nfile: https://
+ www.utah.gov/pmn/files/1523933.pdf\nFrom the Weber County Hive public mee
+ tings calendar: https://weber-county-hive.github.io/community-calendar/me
+ etings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126703.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126701@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261127T124500
+DTEND;TZID=America/Denver:20261127T141500
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO RENEW A UPDE
+ S PERMIT- CITY OF MOAB WASTEWATER TREATMENT FACILITY
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11267
+ 01.html\nfile: https://www.utah.gov/pmn/files/1523917.pdf\nfile: https://
+ www.utah.gov/pmn/files/1523919.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1523921.pdf\nfile: https://www.utah.gov/pmn/files/1523923.pdf\nFrom the W
+ eber County Hive public meetings calendar: https://weber-county-hive.gith
+ ub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126701.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126683@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261127T095500
+DTEND;TZID=America/Denver:20261127T112500
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO RENEW A UPDE
+ S PERMIT- CENTRAL VALLEY WATER RECLAMATION FACILITY
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11266
+ 83.html\nfile: https://www.utah.gov/pmn/files/1523859.pdf\nfile: https://
+ www.utah.gov/pmn/files/1523861.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1523863.pdf\nfile: https://www.utah.gov/pmn/files/1523865.pdf\nFrom the W
+ eber County Hive public meetings calendar: https://weber-county-hive.gith
+ ub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126683.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126629@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261125T172000
+DTEND;TZID=America/Denver:20261125T185000
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO RENEW A UPDE
+ S PERMIT - Jordan Basin Water Reclamation Facility
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11266
+ 29.html\nfile: https://www.utah.gov/pmn/files/1523791.pdf\nfile: https://
+ www.utah.gov/pmn/files/1523793.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1523795.pdf\nFrom the Weber County Hive public meetings calendar: https:/
+ /weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126629.html
+END:VEVENT
+END:VCALENDAR

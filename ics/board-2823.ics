@@ -1,0 +1,145 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weber County Planning Division (incl. Ogden Valley & Western Weber planning commissions) (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1132473@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261222T140000
+DTEND;TZID=America/Denver:20261222T153000
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Administrative Review
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11324
+ 73.html\nagenda: https://www.utah.gov/pmn/files/1536309.pdf\npacket: http
+ s://www.utah.gov/pmn/files/1536355.pdf\nFrom the Weber County Hive public
+  meetings calendar: https://weber-county-hive.github.io/community-calenda
+ r/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132473.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131223@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261216T130000
+DTEND;TZID=America/Denver:20261216T143000
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Administrative Review
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11312
+ 23.html\npacket: https://www.utah.gov/pmn/files/1533631.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131223.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128593@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T100000
+DTEND;TZID=America/Denver:20261215T113000
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Public Notice Weber County Commission Meeting Dec
+ ember 15\, 2026 Summit Pass Road and Spring Park Road Vacation
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11285
+ 93.html\nfile: https://www.utah.gov/pmn/files/1527711.pdf\nfile: https://
+ www.utah.gov/pmn/files/1527713.pdf\nFrom the Weber County Hive public mee
+ tings calendar: https://weber-county-hive.github.io/community-calendar/me
+ etings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128593.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126206@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T170300
+DTEND;TZID=America/Denver:20261210T183300
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Notice for Posting-Price
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11262
+ 06.html\nfile: https://www.utah.gov/pmn/files/1523122.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126206.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126200@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T170000
+DTEND;TZID=America/Denver:20261210T183000
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Notice of Public Hearing - Powder Mtn DA amendeme
+ nt
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11262
+ 00.html\nfile: https://www.utah.gov/pmn/files/1523114.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126200.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124561@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T170000
+DTEND;TZID=America/Denver:20261210T183000
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Notice of Public Hearing - West Creek
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11245
+ 61.html\nfile: https://www.utah.gov/pmn/files/1523128.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124561.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1124571@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T170000
+DTEND;TZID=America/Denver:20261210T183000
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Notice of Public Hearing - Cameron Pointe
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11245
+ 71.html\nfile: https://www.utah.gov/pmn/files/1523058.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124571.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126210@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T170000
+DTEND;TZID=America/Denver:20261210T183000
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Notice for Posting - McFarland
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11262
+ 10.html\nfile: https://www.utah.gov/pmn/files/1523124.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126210.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1128393@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T170000
+DTEND;TZID=America/Denver:20261210T183000
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Weber County Planning Commission - December 10\, 
+ 2026
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11283
+ 93.html\npacket: https://www.utah.gov/pmn/files/1527275.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128393.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129475@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261209T140000
+DTEND;TZID=America/Denver:20261209T153000
+SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
+  planning commissions): Administrative Review
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11294
+ 75.html\npacket: https://www.utah.gov/pmn/files/1529245.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129475.html
+END:VEVENT
+END:VCALENDAR

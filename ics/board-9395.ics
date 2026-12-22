@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weber County GRAMA Appeals Board (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1127439@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T090000
+DTEND;TZID=America/Denver:20261203T103000
+SUMMARY:Weber County GRAMA Appeals Board: Weber County Governmental Record
+ s Access Management Act Appeals Board Hearing
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11274
+ 39.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127439.html
+END:VEVENT
+END:VCALENDAR

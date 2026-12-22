@@ -1,0 +1,75 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Washington Terrace City Council (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1094461@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20280728T180000
+DTEND;TZID=America/Denver:20280728T193000
+SUMMARY:Washington Terrace City Council: Special Town Hall Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/10944
+ 61.html\nrecording: https://www.utah.gov/pmn/files/1467053.mp3\nrecording
+ : https://www.utah.gov/pmn/files/1467055.mp3\nminutes: https://www.utah.g
+ ov/pmn/files/1467057.pdf\nfile: https://www.utah.gov/pmn/files/1459787.pd
+ f\nFrom the Weber County Hive public meetings calendar: https://weber-cou
+ nty-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1094461.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1097089@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20280728T180000
+DTEND;TZID=America/Denver:20280728T193000
+SUMMARY:Washington Terrace City Council: Special Town Hall Meeting Agenda 
+ (Truth-in-Taxation)
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/10970
+ 89.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1097089.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1131399@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T170000
+DTEND;TZID=America/Denver:20261215T183000
+SUMMARY:Washington Terrace City Council: Notice of City Council Meeting Ca
+ ncellation
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11313
+ 99.html\nfile: https://www.utah.gov/pmn/files/1533849.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131399.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130099@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T170000
+DTEND;TZID=America/Denver:20261215T183000
+SUMMARY:Washington Terrace City Council: City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11300
+ 99.html\npacket: https://www.utah.gov/pmn/files/1530937.pdf\nfile: https:
+ //www.utah.gov/pmn/files/1533853.pdf\nFrom the Weber County Hive public m
+ eetings calendar: https://weber-county-hive.github.io/community-calendar/
+ meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130099.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126006@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T170000
+DTEND;TZID=America/Denver:20261201T183000
+SUMMARY:Washington Terrace City Council: City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11260
+ 06.html\nrecording: https://www.utah.gov/pmn/files/1525513.mp3\nminutes: 
+ https://www.utah.gov/pmn/files/1525515.pdf\npacket: https://www.utah.gov/
+ pmn/files/1522834.pdf\nFrom the Weber County Hive public meetings calenda
+ r: https://weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126006.html
+END:VEVENT
+END:VCALENDAR

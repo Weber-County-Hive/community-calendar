@@ -1,0 +1,50 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:South Ogden City Council (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1130677@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T170000
+DTEND;TZID=America/Denver:20261215T183000
+SUMMARY:South Ogden City Council: December 15\, 2026 City Council Work Ses
+ sion and Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11306
+ 77.html\nrecording: https://www.utah.gov/pmn/files/1534629.mp3\nrecording
+ : https://www.utah.gov/pmn/files/1534631.mp3\npacket: https://www.utah.go
+ v/pmn/files/1532467.pdf\nFrom the Weber County Hive public meetings calen
+ dar: https://weber-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130677.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127663@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T121200
+DTEND;TZID=America/Denver:20261202T134200
+SUMMARY:South Ogden City Council: Notice of Adoption of Ordinance 26-09
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11276
+ 63.html\nfile: https://www.utah.gov/pmn/files/1525953.pdf\nFrom the Weber
+  County Hive public meetings calendar: https://weber-county-hive.github.i
+ o/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127663.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126547@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261201T170000
+DTEND;TZID=America/Denver:20261201T183000
+SUMMARY:South Ogden City Council: December 1\, 2026 City Council Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11265
+ 47.html\nrecording: https://www.utah.gov/pmn/files/1526009.mp3\nrecording
+ : https://www.utah.gov/pmn/files/1526011.mp3\nminutes: https://www.utah.g
+ ov/pmn/files/1534333.pdf\npacket: https://www.utah.gov/pmn/files/1523743.
+ pdf\nFrom the Weber County Hive public meetings calendar: https://weber-c
+ ounty-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126547.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Executive Appropriations Committee (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1074455@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261208T133000
+DTEND;TZID=America/Denver:20261208T150000
+SUMMARY:Executive Appropriations Committee: Executive Appropriations Commi
+ ttee
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/10744
+ 55.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1074455.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,46 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Farr West Planning Commission (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1128675@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270114T183000
+DTEND;TZID=America/Denver:20270114T200000
+SUMMARY:Farr West Planning Commission: Public Hearing\, January 14\, 2027
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11286
+ 75.html\nminutes: https://www.utah.gov/pmn/files/1527863.pdf\nFrom the We
+ ber County Hive public meetings calendar: https://weber-county-hive.githu
+ b.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1128675.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129615@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T183000
+DTEND;TZID=America/Denver:20261210T200000
+SUMMARY:Farr West Planning Commission: Planning Commission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11296
+ 15.html\nagenda: https://www.utah.gov/pmn/files/1529591.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129615.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1123018@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T183000
+DTEND;TZID=America/Denver:20261210T200000
+SUMMARY:Farr West Planning Commission: Public Hearings\, December 10\, 202
+ 6
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11230
+ 18.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1123018.html
+END:VEVENT
+END:VCALENDAR

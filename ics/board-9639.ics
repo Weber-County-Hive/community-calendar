@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Great Salt Lake Preservation Board (DNR) (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1131579@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T130000
+DTEND;TZID=America/Denver:20261217T143000
+SUMMARY:Great Salt Lake Preservation Board (DNR): Great Salt Lake Preserva
+ tion Board Regular Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11315
+ 79.html\nagenda: https://www.utah.gov/pmn/files/1534291.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1131579.html
+END:VEVENT
+END:VCALENDAR

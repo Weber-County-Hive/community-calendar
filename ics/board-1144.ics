@@ -1,0 +1,36 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weber School Board of Education (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1127197@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T180000
+DTEND;TZID=America/Denver:20261202T193000
+SUMMARY:Weber School Board of Education: Weber School District Board of Ed
+ ucation Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11271
+ 97.html\nminutes: https://www.utah.gov/pmn/files/1530367.pdf\nFrom the We
+ ber County Hive public meetings calendar: https://weber-county-hive.githu
+ b.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127197.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127195@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261202T170000
+DTEND;TZID=America/Denver:20261202T183000
+SUMMARY:Weber School Board of Education: Weber School District Board of Ed
+ ucation Study Session
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11271
+ 95.html\nminutes: https://www.utah.gov/pmn/files/1530365.pdf\nFrom the We
+ ber County Hive public meetings calendar: https://weber-county-hive.githu
+ b.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127195.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Weber-Morgan Health Department (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1124933@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261123T160000
+DTEND;TZID=America/Denver:20261123T173000
+SUMMARY:Weber-Morgan Health Department: Weber-Morgan Board of Health Meeti
+ ng
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11249
+ 33.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1124933.html
+END:VEVENT
+END:VCALENDAR

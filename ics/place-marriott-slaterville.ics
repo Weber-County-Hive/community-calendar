@@ -1,0 +1,34 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public meetings: Marriott-Slaterville (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1130923@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261217T180000
+DTEND;TZID=America/Denver:20261217T193000
+SUMMARY:Marriott-Slaterville City Council: City Council Agenda
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11309
+ 23.html\nminutes: https://www.utah.gov/pmn/files/1532983.pdf\nFrom the We
+ ber County Hive public meetings calendar: https://weber-county-hive.githu
+ b.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130923.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127211@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261215T190000
+DTEND;TZID=America/Denver:20261215T203000
+SUMMARY:Marriott-Slaterville Planning Commission: Planning Commission Agen
+ da
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11272
+ 11.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127211.html
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,73 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Weber County Hive//Public Meetings//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Public meetings: Huntsville (Weber County Hive)
+X-WR-TIMEZONE:America/Denver
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:pmn-1130569@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270101T120000
+DTEND;TZID=America/Denver:20270101T133000
+SUMMARY:Huntsville Planning Commission: Huntsville Town Annual Meeting Sch
+ edule 2027
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11305
+ 69.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130569.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1129793@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T200000
+DTEND;TZID=America/Denver:20261210T213000
+SUMMARY:Huntsville Planning Commission: Planning Meeting and Public Hearin
+ g 12.10.26
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11297
+ 93.html\nrecording: https://www.utah.gov/pmn/files/1531835.mp3\nFrom the 
+ Weber County Hive public meetings calendar: https://weber-county-hive.git
+ hub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1129793.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1126951@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261210T180000
+DTEND;TZID=America/Denver:20261210T193000
+SUMMARY:Huntsville Planning Commission: Public Hearing on Ordinance 2026-1
+ 2-10
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11269
+ 51.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1126951.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1130571@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20270101T000000
+DTEND;TZID=America/Denver:20270101T013000
+SUMMARY:Huntsville Town Council: Huntsville Town Annual Meeting Schedule 2
+ 027
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11305
+ 71.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1130571.html
+END:VEVENT
+BEGIN:VEVENT
+UID:pmn-1127365@weber-county-hive
+DTSTAMP:20261222T000307Z
+DTSTART;TZID=America/Denver:20261203T161600
+DTEND;TZID=America/Denver:20261203T174600
+SUMMARY:Huntsville Town Council: TC Agenda 12-3-2026 Work Session and Regu
+ lar Session
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11273
+ 65.html\nrecording: https://www.utah.gov/pmn/files/1527351.m4a\nrecording
+ : https://www.utah.gov/pmn/files/1527353.m4a\nFrom the Weber County Hive 
+ public meetings calendar: https://weber-county-hive.github.io/community-c
+ alendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1127365.html
+END:VEVENT
+END:VCALENDAR
