@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1125103@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T205448Z
 DTSTART;TZID=America/Denver:20270106T180000
 DTEND;TZID=America/Denver:20270106T193000
 SUMMARY:West Haven City Council: Notice of Vacancy for the West Haven Spec
@@ -21,19 +21,20 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125103.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130783@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T205448Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: City Council Meeting
 DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11307
- 83.html\nfile: https://www.utah.gov/pmn/files/1532655.pdf\nFrom the Weber
-  County Hive public meetings calendar: https://weber-county-hive.github.i
- o/community-calendar/meetings.html
+ 83.html\nrecording: https://www.utah.gov/pmn/files/1536649.m4a\nfile: htt
+ ps://www.utah.gov/pmn/files/1532655.pdf\nFrom the Weber County Hive publi
+ c meetings calendar: https://weber-county-hive.github.io/community-calend
+ ar/meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1130783.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128415@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T205448Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Hearing-Filing Eminent Domain Acti
@@ -47,7 +48,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128415.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128421@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T205448Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Hearing-Filing Eminent Domain Acti
@@ -60,7 +61,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128421.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130781@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T205448Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Notice-Ordinance for 21 South Mast
@@ -73,7 +74,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130781.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128431@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T205448Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Hearing-Amendments for the Current
@@ -85,7 +86,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128431.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126565@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T205448Z
 DTSTART;TZID=America/Denver:20261202T180000
 DTEND;TZID=America/Denver:20261202T193000
 SUMMARY:West Haven City Council: Cancelled Meeting
