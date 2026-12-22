@@ -1,5 +1,6 @@
 name: Public notice watch (every hour)
-# Reads the watched boards on the Utah Public Notice Website and saves what's new.
+# Reads the watched boards on the Utah Public Notice Website and saves what's new,
+# plus the subscribe feeds (ics folder) for the Public Meetings Calendar.
 # Reads public pages only; never posts or sends anything.
 on:
   schedule:
@@ -24,7 +25,7 @@ jobs:
         run: |
           git config user.name "hive-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add meetings-watch.json meetings-new.json
+          git add meetings-watch.json meetings-new.json ics
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git commit -m "Public notice watch: new agendas, minutes or recordings"
           for i in 1 2 3; do git pull --rebase -X theirs && git push && exit 0; sleep 5; done
