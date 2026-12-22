@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-22T06:52:29.679Z",
+ "updated": "2026-12-22T15:08:45.503Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
- "items": []
+ "items": [
+  {
+   "group": "Cities",
+   "board": "North Ogden City Council",
+   "title": "City Council Meeting - Amended",
+   "eventDate": "2026/12/22 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1131963.html",
+   "what": [
+    "title or date changed",
+    "new agenda"
+   ],
+   "newFiles": [
+    {
+     "name": "CC122226 Agenda Amendedpdf.pdf",
+     "label": "Public Information Handout",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/files/1536545.pdf",
+     "firstSeen": "2026-12-22T15:08:45.503Z"
+    }
+   ],
+   "firstSeen": "2026-12-13T23:45:52.883Z"
+  }
+ ]
 }

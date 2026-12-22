@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1130505@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261217T183000
 DTEND;TZID=America/Denver:20261217T200000
 SUMMARY:Farr West City Council: City Council Meeting
@@ -21,7 +21,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130505.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128675@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20270114T183000
 DTEND;TZID=America/Denver:20270114T200000
 SUMMARY:Farr West Planning Commission: Public Hearing\, January 14\, 2027
@@ -33,7 +33,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128675.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129615@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T183000
 DTEND;TZID=America/Denver:20261210T200000
 SUMMARY:Farr West Planning Commission: Planning Commission Meeting
@@ -45,7 +45,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129615.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1123018@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T183000
 DTEND;TZID=America/Denver:20261210T200000
 SUMMARY:Farr West Planning Commission: Public Hearings\, December 10\, 202
@@ -57,7 +57,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1123018.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132361@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20270101T092400
 DTEND;TZID=America/Denver:20270101T105400
 SUMMARY:Harrisville City Council: 2027 Meeting Schedule
@@ -69,7 +69,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132361.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131069@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261214T165300
 DTEND;TZID=America/Denver:20261214T182300
 SUMMARY:Harrisville City Council: RFP for Managed Information Technology (
@@ -82,7 +82,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131069.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127419@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T190000
 DTEND;TZID=America/Denver:20261208T203000
 SUMMARY:Harrisville City Council: Harrisville City Council Meeting and Wor
@@ -97,7 +97,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127419.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125984@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T190000
 DTEND;TZID=America/Denver:20261208T203000
 SUMMARY:Harrisville City Council: Public Hearing Notice- Ordinance 582\; I
@@ -111,7 +111,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125984.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125982@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T190000
 DTEND;TZID=America/Denver:20261208T203000
 SUMMARY:Harrisville City Council: Public Hearing Notice- Ordinance 581\; A
@@ -125,7 +125,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125982.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125978@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T190000
 DTEND;TZID=America/Denver:20261208T203000
 SUMMARY:Harrisville City Council: Public Hearing Notice- Intent to Dispose
@@ -138,7 +138,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125978.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126477@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261209T190000
 DTEND;TZID=America/Denver:20261209T203000
 SUMMARY:Harrisville Planning Commission: Public Hearing Notice - Ordinance
@@ -152,7 +152,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126477.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128389@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261209T190000
 DTEND;TZID=America/Denver:20261209T203000
 SUMMARY:Harrisville Planning Commission: Planning Commission Meeting
@@ -165,7 +165,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128389.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131049@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261217T190000
 DTEND;TZID=America/Denver:20261217T203000
 SUMMARY:Hooper City Council: December 17\, 2026 - City Council Meeting - C
@@ -178,7 +178,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131049.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127069@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261203T190000
 DTEND;TZID=America/Denver:20261203T203000
 SUMMARY:Hooper City Council: December 3\, 2026 - City Council Meeting
@@ -190,7 +190,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127069.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126897@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T190000
 DTEND;TZID=America/Denver:20261210T203000
 SUMMARY:Hooper Planning Commission: December 10\, 2026 - Public Hearing No
@@ -203,7 +203,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126897.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129343@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T190000
 DTEND;TZID=America/Denver:20261210T203000
 SUMMARY:Hooper Planning Commission: December 10\, 2026 - Planning Commissi
@@ -216,7 +216,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129343.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130569@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20270101T120000
 DTEND;TZID=America/Denver:20270101T133000
 SUMMARY:Huntsville Planning Commission: Huntsville Town Annual Meeting Sch
@@ -228,7 +228,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130569.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129793@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T200000
 DTEND;TZID=America/Denver:20261210T213000
 SUMMARY:Huntsville Planning Commission: Planning Meeting and Public Hearin
@@ -241,7 +241,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129793.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126951@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T180000
 DTEND;TZID=America/Denver:20261210T193000
 SUMMARY:Huntsville Planning Commission: Public Hearing on Ordinance 2026-1
@@ -253,7 +253,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126951.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130571@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20270101T000000
 DTEND;TZID=America/Denver:20270101T013000
 SUMMARY:Huntsville Town Council: Huntsville Town Annual Meeting Schedule 2
@@ -265,7 +265,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130571.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127365@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261203T161600
 DTEND;TZID=America/Denver:20261203T174600
 SUMMARY:Huntsville Town Council: TC Agenda 12-3-2026 Work Session and Regu
@@ -279,7 +279,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127365.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130923@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261217T180000
 DTEND;TZID=America/Denver:20261217T193000
 SUMMARY:Marriott-Slaterville City Council: City Council Agenda
@@ -291,7 +291,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130923.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127211@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T190000
 DTEND;TZID=America/Denver:20261215T203000
 SUMMARY:Marriott-Slaterville Planning Commission: Planning Commission Agen
@@ -303,19 +303,20 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127211.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131963@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261222T180000
 DTEND;TZID=America/Denver:20261222T193000
-SUMMARY:North Ogden City Council: City Council Meeting
+SUMMARY:North Ogden City Council: City Council Meeting - Amended
 DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11319
- 63.html\nagenda: https://www.utah.gov/pmn/files/1535349.pdf\nFrom the Web
- er County Hive public meetings calendar: https://weber-county-hive.github
- .io/community-calendar/meetings.html
+ 63.html\nagenda: https://www.utah.gov/pmn/files/1535349.pdf\nagenda: http
+ s://www.utah.gov/pmn/files/1536545.pdf\nFrom the Weber County Hive public
+  meetings calendar: https://weber-county-hive.github.io/community-calenda
+ r/meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1131963.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129605@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261217T180000
 DTEND;TZID=America/Denver:20261217T193000
 SUMMARY:North Ogden City Council: Audit Committee Meeting - Canceled
@@ -327,7 +328,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129605.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130375@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T160000
 DTEND;TZID=America/Denver:20261210T173000
 SUMMARY:North Ogden City Council: RFP - 2027 Street Maintenance Project
@@ -340,7 +341,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130375.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127915@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T180000
 DTEND;TZID=America/Denver:20261208T193000
 SUMMARY:North Ogden City Council: City Council Meeting - CANCELED
@@ -352,7 +353,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127915.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129045@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261207T030000
 DTEND;TZID=America/Denver:20261207T043000
 SUMMARY:North Ogden City Council: RFQ - Advanced Metering Infrastructure (
@@ -366,7 +367,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129045.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125988@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261201T180000
 DTEND;TZID=America/Denver:20261201T193000
 SUMMARY:North Ogden City Council: City Council Work Session - Amended
@@ -379,7 +380,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125988.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124913@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261124T180000
 DTEND;TZID=America/Denver:20261124T193000
 SUMMARY:North Ogden City Council: City Council Meeting
@@ -392,7 +393,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124913.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130249@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:North Ogden Land Use Authority / Planning Commission: Planning Com
@@ -406,7 +407,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130249.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126429@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261202T180000
 DTEND;TZID=America/Denver:20261202T193000
 SUMMARY:North Ogden Land Use Authority / Planning Commission: Planning Com
@@ -419,7 +420,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126429.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129319@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -432,7 +433,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129319.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126092@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -445,7 +446,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126092.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129325@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -458,7 +459,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129325.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129331@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -471,7 +472,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129331.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130385@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T160000
 DTEND;TZID=America/Denver:20261215T173000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Meeting A
@@ -484,7 +485,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130385.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130517@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261211T112600
 DTEND;TZID=America/Denver:20261211T125600
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -497,7 +498,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130517.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128119@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T170000
 DTEND;TZID=America/Denver:20261208T183000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Meeting A
@@ -510,7 +511,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128119.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127991@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261203T093600
 DTEND;TZID=America/Denver:20261203T110600
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -523,7 +524,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127991.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127979@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261203T092400
 DTEND;TZID=America/Denver:20261203T105400
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -536,7 +537,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127979.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125749@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261201T180000
 DTEND;TZID=America/Denver:20261201T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public He
@@ -549,7 +550,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125749.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130539@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261216T173000
 DTEND;TZID=America/Denver:20261216T190000
 SUMMARY:Ogden City Planning Commission: Meeting Agenda
@@ -561,7 +562,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130539.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126601@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261202T170000
 DTEND;TZID=America/Denver:20261202T183000
 SUMMARY:Ogden City Planning Commission: Meeting Agenda
@@ -573,7 +574,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126601.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124677@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261202T170000
 DTEND;TZID=America/Denver:20261202T183000
 SUMMARY:Ogden City Planning Commission: Public Notice
@@ -585,7 +586,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124677.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130731@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL MEETING 
@@ -598,7 +599,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130731.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130729@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261214T140000
 DTEND;TZID=America/Denver:20261214T153000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
@@ -611,7 +612,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130729.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128969@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261207T140000
 DTEND;TZID=America/Denver:20261207T153000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
@@ -625,7 +626,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128969.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126927@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261201T180000
 DTEND;TZID=America/Denver:20261201T193000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL MEETING 
@@ -639,7 +640,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126927.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126735@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261130T140000
 DTEND;TZID=America/Denver:20261130T153000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
@@ -653,7 +654,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126735.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125495@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261123T090000
 DTEND;TZID=America/Denver:20261123T103000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
@@ -667,7 +668,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125495.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125157@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261124T180000
 DTEND;TZID=America/Denver:20261124T193000
 SUMMARY:Ogden Valley City Planning Commission: NOTICE FOR OGDEN VALLEY PLA
@@ -683,7 +684,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125157.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130847@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20270107T183000
 DTEND;TZID=America/Denver:20270107T200000
 SUMMARY:Plain City Council: Public Hearing - Budget Adjustment
@@ -694,7 +695,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130847.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130863@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261217T183000
 DTEND;TZID=America/Denver:20261217T200000
 SUMMARY:Plain City Council: Cancellation of Council Meeting - Dec 17
@@ -705,7 +706,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130863.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127073@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261203T183000
 DTEND;TZID=America/Denver:20261203T200000
 SUMMARY:Plain City Council: Plain City Council Meeting
@@ -717,7 +718,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127073.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125201@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T190000
 DTEND;TZID=America/Denver:20261210T203000
 SUMMARY:Plain City Planning Commission: Planning Commission Public Hearing
@@ -728,7 +729,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125201.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129521@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T190000
 DTEND;TZID=America/Denver:20261210T203000
 SUMMARY:Plain City Planning Commission: Planning Commission Meeting
@@ -740,7 +741,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129521.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131657@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261216T131000
 DTEND;TZID=America/Denver:20261216T144000
 SUMMARY:Pleasant View City Council: Adopted Ordinances
@@ -755,7 +756,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131657.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1122971@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T180000
 DTEND;TZID=America/Denver:20261208T193000
 SUMMARY:Pleasant View City Council: City Council
@@ -767,7 +768,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1122971.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1121689@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T180000
 DTEND;TZID=America/Denver:20261208T193000
 SUMMARY:Pleasant View City Council: City Council
@@ -784,7 +785,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1121689.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125785@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261203T180000
 DTEND;TZID=America/Denver:20261203T193000
 SUMMARY:Pleasant View Planning Commission: Planning Commission Meeting
@@ -799,7 +800,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125785.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128635@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T180000
 DTEND;TZID=America/Denver:20261208T193000
 SUMMARY:Pleasant View Redevelopment Agency: Redevelopment Agency
@@ -812,7 +813,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128635.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132149@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20270105T180000
 DTEND;TZID=America/Denver:20270105T193000
 SUMMARY:Riverdale City Council: Public Hearing Notice - Proposed Property 
@@ -826,7 +827,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132149.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132147@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20270105T180000
 DTEND;TZID=America/Denver:20270105T193000
 SUMMARY:Riverdale City Council: Public Hearing Notice - Proposed Property 
@@ -840,7 +841,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132147.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130717@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Riverdale City Council: City Council Meeting 12/15/2026
@@ -854,7 +855,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130717.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126216@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261201T180000
 DTEND;TZID=America/Denver:20261201T193000
 SUMMARY:Riverdale City Council: Notice of Cancellation - City Council 12/1
@@ -867,7 +868,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126216.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132141@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261222T173000
 DTEND;TZID=America/Denver:20261222T190000
 SUMMARY:Riverdale Planning Commission: Notice of Canceled Meeting - Planni
@@ -879,7 +880,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132141.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128771@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T173000
 DTEND;TZID=America/Denver:20261208T190000
 SUMMARY:Riverdale Planning Commission: Notice of Canceled Meeting - Planni
@@ -892,7 +893,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128771.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128769@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T173000
 DTEND;TZID=America/Denver:20261208T190000
 SUMMARY:Riverdale Planning Commission: Planning Commission Work Session 12
@@ -905,7 +906,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128769.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125299@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261124T173000
 DTEND;TZID=America/Denver:20261124T190000
 SUMMARY:Riverdale Planning Commission: Notice of Canceled Meeting - Planni
@@ -918,7 +919,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125299.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131705@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261216T151100
 DTEND;TZID=America/Denver:20261216T164100
 SUMMARY:Roy City Council: Public Notice: Completion of Fiscal Year 2026 Au
@@ -931,7 +932,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131705.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130411@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T173000
 DTEND;TZID=America/Denver:20261215T190000
 SUMMARY:Roy City Council: December 15\, 2026 City Council Meeting
@@ -943,7 +944,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130411.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127019@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T173000
 DTEND;TZID=America/Denver:20261215T190000
 SUMMARY:Roy City Council: Notice of Public Hearing
@@ -955,7 +956,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127019.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126339@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261201T173000
 DTEND;TZID=America/Denver:20261201T190000
 SUMMARY:Roy City Council: December 1\, 2026 Roy City Council Work Session
@@ -967,7 +968,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126339.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126337@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261201T173000
 DTEND;TZID=America/Denver:20261201T190000
 SUMMARY:Roy City Council: December 1\, 2026 Roy City Council Meeting
@@ -979,7 +980,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126337.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131821@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261222T180000
 DTEND;TZID=America/Denver:20261222T193000
 SUMMARY:Roy Planning Commission: Planning Commission
@@ -991,7 +992,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131821.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128153@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261208T180000
 DTEND;TZID=America/Denver:20261208T193000
 SUMMARY:Roy Planning Commission: Planning Commission
@@ -1003,7 +1004,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128153.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126469@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261127T120000
 DTEND;TZID=America/Denver:20261127T133000
 SUMMARY:Roy Planning Commission: Planning Commission
@@ -1015,7 +1016,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126469.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124869@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261124T180000
 DTEND;TZID=America/Denver:20261124T193000
 SUMMARY:Roy Planning Commission: Planning Commission
@@ -1027,7 +1028,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124869.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130677@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T170000
 DTEND;TZID=America/Denver:20261215T183000
 SUMMARY:South Ogden City Council: December 15\, 2026 City Council Work Ses
@@ -1041,7 +1042,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130677.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127663@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261202T121200
 DTEND;TZID=America/Denver:20261202T134200
 SUMMARY:South Ogden City Council: Notice of Adoption of Ordinance 26-09
@@ -1053,7 +1054,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127663.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126547@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261201T170000
 DTEND;TZID=America/Denver:20261201T183000
 SUMMARY:South Ogden City Council: December 1\, 2026 City Council Meeting
@@ -1067,7 +1068,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126547.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129301@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261210T173000
 DTEND;TZID=America/Denver:20261210T190000
 SUMMARY:South Ogden Planning Commission: December 10\, 2026 Planning Commi
@@ -1081,7 +1082,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129301.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126969@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261203T173000
 DTEND;TZID=America/Denver:20261203T190000
 SUMMARY:South Ogden Planning Commission: December 3\, 2026 Planning Commis
@@ -1095,7 +1096,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126969.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130047@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Uintah City Council: City Council Agenda 12/15/2026
@@ -1108,7 +1109,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130047.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126967@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261201T180000
 DTEND;TZID=America/Denver:20261201T193000
 SUMMARY:Uintah City Council: Cancelled City Council Meeting 12/01/2026
@@ -1119,7 +1120,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126967.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126855@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261130T104500
 DTEND;TZID=America/Denver:20261130T121500
 SUMMARY:Uintah City Council: Public Notice Hearing on Ordinance 304-26 Nui
@@ -1132,7 +1133,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126855.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126064@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261203T180000
 DTEND;TZID=America/Denver:20261203T193000
 SUMMARY:Uintah Planning Commission: AGENDA 12.3.26
@@ -1144,7 +1145,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126064.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1121911@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261126T090000
 DTEND;TZID=America/Denver:20261126T103000
 SUMMARY:Uintah Planning Commission: Notice of Meeting Cancelation
@@ -1156,7 +1157,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1121911.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1094461@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20280728T180000
 DTEND;TZID=America/Denver:20280728T193000
 SUMMARY:Washington Terrace City Council: Special Town Hall Meeting
@@ -1170,7 +1171,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1094461.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1097089@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20280728T180000
 DTEND;TZID=America/Denver:20280728T193000
 SUMMARY:Washington Terrace City Council: Special Town Hall Meeting Agenda 
@@ -1182,7 +1183,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1097089.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131399@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T170000
 DTEND;TZID=America/Denver:20261215T183000
 SUMMARY:Washington Terrace City Council: Notice of City Council Meeting Ca
@@ -1195,7 +1196,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131399.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130099@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261215T170000
 DTEND;TZID=America/Denver:20261215T183000
 SUMMARY:Washington Terrace City Council: City Council Meeting
@@ -1208,7 +1209,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130099.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126006@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261201T170000
 DTEND;TZID=America/Denver:20261201T183000
 SUMMARY:Washington Terrace City Council: City Council Meeting
@@ -1221,7 +1222,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126006.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129833@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261217T180000
 DTEND;TZID=America/Denver:20261217T193000
 SUMMARY:Washington Terrace Planning Commission: Notice of Planning Commiss
@@ -1234,7 +1235,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129833.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125103@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20270106T180000
 DTEND;TZID=America/Denver:20270106T193000
 SUMMARY:West Haven City Council: Notice of Vacancy for the West Haven Spec
@@ -1246,7 +1247,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125103.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130783@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: City Council Meeting
@@ -1258,7 +1259,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130783.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128415@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Hearing-Filing Eminent Domain Acti
@@ -1272,7 +1273,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128415.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128421@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Hearing-Filing Eminent Domain Acti
@@ -1285,7 +1286,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128421.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130781@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Notice-Ordinance for 21 South Mast
@@ -1298,7 +1299,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130781.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128431@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Hearing-Amendments for the Current
@@ -1310,7 +1311,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128431.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126565@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261202T180000
 DTEND;TZID=America/Denver:20261202T193000
 SUMMARY:West Haven City Council: Cancelled Meeting
@@ -1321,7 +1322,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126565.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131863@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261223T180000
 DTEND;TZID=America/Denver:20261223T193000
 SUMMARY:West Haven Planning Commission: Planning Commission Meeting - Canc
@@ -1334,7 +1335,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131863.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126439@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261209T180000
 DTEND;TZID=America/Denver:20261209T193000
 SUMMARY:West Haven Planning Commission: Public Hearing - Rezone from C-2 t
@@ -1347,7 +1348,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126439.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1116101@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261209T180000
 DTEND;TZID=America/Denver:20261209T193000
 SUMMARY:West Haven Planning Commission: Public Hearing - 2nd Amendment to 
@@ -1360,7 +1361,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1116101.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128445@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261209T180000
 DTEND;TZID=America/Denver:20261209T193000
 SUMMARY:West Haven Planning Commission: Planning Commission Meeting
@@ -1373,7 +1374,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128445.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125115@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261222T150845Z
 DTSTART;TZID=America/Denver:20261125T180000
 DTEND;TZID=America/Denver:20261125T193000
 SUMMARY:West Haven Planning Commission: Planning Commission Meeting - Canc
