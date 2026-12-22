@@ -4,412 +4,658 @@
   {
    "group": "County",
    "board": "Weber County Commission",
-   "id": 2167
+   "id": 2167,
+   "level": "County",
+   "county": "weber",
+   "place": "Weber County"
   },
   {
    "group": "County",
    "board": "Weber County GRAMA Appeals Board",
-   "id": 9395
+   "id": 9395,
+   "level": "County",
+   "county": "weber",
+   "place": "Weber County"
   },
   {
    "group": "County",
    "board": "Weber County Planning Division (incl. Ogden Valley & Western Weber planning commissions)",
-   "id": 2823
+   "id": 2823,
+   "level": "County",
+   "county": "weber",
+   "place": "Weber County"
   },
   {
    "group": "County",
    "board": "Weber County Tax Review Committee",
-   "id": 6451
+   "id": 6451,
+   "level": "County",
+   "county": "weber",
+   "place": "Weber County"
   },
   {
    "group": "County",
    "board": "Weber-Morgan Health Department",
-   "id": 7601
+   "id": 7601,
+   "level": "County",
+   "county": "weber",
+   "place": "Weber County"
   },
   {
    "group": "Cities",
    "board": "Farr West City Council",
-   "id": 307
+   "id": 307,
+   "level": "City",
+   "county": "weber",
+   "place": "Farr West"
   },
   {
    "group": "Cities",
    "board": "Farr West Planning Commission",
-   "id": 308
+   "id": 308,
+   "level": "City",
+   "county": "weber",
+   "place": "Farr West"
   },
   {
    "group": "Cities",
    "board": "Harrisville City Council",
-   "id": 310
+   "id": 310,
+   "level": "City",
+   "county": "weber",
+   "place": "Harrisville"
   },
   {
    "group": "Cities",
    "board": "Harrisville Planning Commission",
-   "id": 311
+   "id": 311,
+   "level": "City",
+   "county": "weber",
+   "place": "Harrisville"
   },
   {
    "group": "Cities",
    "board": "Hooper City Council",
-   "id": 1921
+   "id": 1921,
+   "level": "City",
+   "county": "weber",
+   "place": "Hooper"
   },
   {
    "group": "Cities",
    "board": "Hooper Community Reinvestment Agency",
-   "id": 9691
+   "id": 9691,
+   "level": "City",
+   "county": "weber",
+   "place": "Hooper"
   },
   {
    "group": "Cities",
    "board": "Hooper Planning Commission",
-   "id": 2240
+   "id": 2240,
+   "level": "City",
+   "county": "weber",
+   "place": "Hooper"
   },
   {
    "group": "Cities",
    "board": "Huntsville Planning Commission",
-   "id": 314
+   "id": 314,
+   "level": "City",
+   "county": "weber",
+   "place": "Huntsville"
   },
   {
    "group": "Cities",
    "board": "Huntsville Town Council",
-   "id": 313
+   "id": 313,
+   "level": "City",
+   "county": "weber",
+   "place": "Huntsville"
   },
   {
    "group": "Cities",
    "board": "Marriott-Slaterville City Council",
-   "id": 946
+   "id": 946,
+   "level": "City",
+   "county": "weber",
+   "place": "Marriott-Slaterville"
   },
   {
    "group": "Cities",
    "board": "Marriott-Slaterville Planning Commission",
-   "id": 947
+   "id": 947,
+   "level": "City",
+   "county": "weber",
+   "place": "Marriott-Slaterville"
   },
   {
    "group": "Cities",
    "board": "North Ogden City Council",
-   "id": 1371
+   "id": 1371,
+   "level": "City",
+   "county": "weber",
+   "place": "North Ogden"
   },
   {
    "group": "Cities",
    "board": "North Ogden Land Use Authority / Planning Commission",
-   "id": 425
+   "id": 425,
+   "level": "City",
+   "county": "weber",
+   "place": "North Ogden"
   },
   {
    "group": "Cities",
    "board": "Ogden City Council / RDA / Municipal Building Authority",
-   "id": 6587
+   "id": 6587,
+   "level": "City",
+   "county": "weber",
+   "place": "Ogden"
   },
   {
    "group": "Cities",
    "board": "Ogden City Planning Commission",
-   "id": 340
+   "id": 340,
+   "level": "City",
+   "county": "weber",
+   "place": "Ogden"
   },
   {
    "group": "Cities",
    "board": "Ogden Valley City Council",
-   "id": 9431
+   "id": 9431,
+   "level": "City",
+   "county": "weber",
+   "place": "Ogden Valley"
   },
   {
    "group": "Cities",
    "board": "Ogden Valley City Planning Commission",
-   "id": 9467
+   "id": 9467,
+   "level": "City",
+   "county": "weber",
+   "place": "Ogden Valley"
   },
   {
    "group": "Cities",
    "board": "Plain City Council",
-   "id": 347
+   "id": 347,
+   "level": "City",
+   "county": "weber",
+   "place": "Plain City"
   },
   {
    "group": "Cities",
    "board": "Plain City Planning Commission",
-   "id": 348
+   "id": 348,
+   "level": "City",
+   "county": "weber",
+   "place": "Plain City"
   },
   {
    "group": "Cities",
    "board": "Pleasant View City Council",
-   "id": 674
+   "id": 674,
+   "level": "City",
+   "county": "weber",
+   "place": "Pleasant View"
   },
   {
    "group": "Cities",
    "board": "Pleasant View Planning Commission",
-   "id": 676
+   "id": 676,
+   "level": "City",
+   "county": "weber",
+   "place": "Pleasant View"
   },
   {
    "group": "Cities",
    "board": "Pleasant View Redevelopment Agency",
-   "id": 675
+   "id": 675,
+   "level": "City",
+   "county": "weber",
+   "place": "Pleasant View"
   },
   {
    "group": "Cities",
    "board": "Riverdale City Council",
-   "id": 680
+   "id": 680,
+   "level": "City",
+   "county": "weber",
+   "place": "Riverdale"
   },
   {
    "group": "Cities",
    "board": "Riverdale Planning Commission",
-   "id": 678
+   "id": 678,
+   "level": "City",
+   "county": "weber",
+   "place": "Riverdale"
   },
   {
    "group": "Cities",
    "board": "Roy City Council",
-   "id": 9
+   "id": 9,
+   "level": "City",
+   "county": "weber",
+   "place": "Roy"
   },
   {
    "group": "Cities",
    "board": "Roy Planning Commission",
-   "id": 10
+   "id": 10,
+   "level": "City",
+   "county": "weber",
+   "place": "Roy"
   },
   {
    "group": "Cities",
    "board": "South Ogden CDRA",
-   "id": 2334
+   "id": 2334,
+   "level": "City",
+   "county": "weber",
+   "place": "South Ogden"
   },
   {
    "group": "Cities",
    "board": "South Ogden City Council",
-   "id": 350
+   "id": 350,
+   "level": "City",
+   "county": "weber",
+   "place": "South Ogden"
   },
   {
    "group": "Cities",
    "board": "South Ogden Planning Commission",
-   "id": 351
+   "id": 351,
+   "level": "City",
+   "county": "weber",
+   "place": "South Ogden"
   },
   {
    "group": "Cities",
    "board": "Uintah City Council",
-   "id": 362
+   "id": 362,
+   "level": "City",
+   "county": "weber",
+   "place": "Uintah"
   },
   {
    "group": "Cities",
    "board": "Uintah Planning Commission",
-   "id": 363
+   "id": 363,
+   "level": "City",
+   "county": "weber",
+   "place": "Uintah"
   },
   {
    "group": "Cities",
    "board": "Washington Terrace City Council",
-   "id": 365
+   "id": 365,
+   "level": "City",
+   "county": "weber",
+   "place": "Washington Terrace"
   },
   {
    "group": "Cities",
    "board": "Washington Terrace Planning Commission",
-   "id": 366
+   "id": 366,
+   "level": "City",
+   "county": "weber",
+   "place": "Washington Terrace"
   },
   {
    "group": "Cities",
    "board": "Washington Terrace Redevelopment Agency",
-   "id": 368
+   "id": 368,
+   "level": "City",
+   "county": "weber",
+   "place": "Washington Terrace"
   },
   {
    "group": "Cities",
    "board": "West Haven Administrative Hearing",
-   "id": 3949
+   "id": 3949,
+   "level": "City",
+   "county": "weber",
+   "place": "West Haven"
   },
   {
    "group": "Cities",
    "board": "West Haven City Council",
-   "id": 3945
+   "id": 3945,
+   "level": "City",
+   "county": "weber",
+   "place": "West Haven"
   },
   {
    "group": "Cities",
    "board": "West Haven Planning Commission",
-   "id": 3947
+   "id": 3947,
+   "level": "City",
+   "county": "weber",
+   "place": "West Haven"
   },
   {
    "group": "Districts",
    "board": "Ogden Valley Parks Service Area Board",
-   "id": 6169
+   "id": 6169,
+   "level": "District",
+   "county": "weber",
+   "place": "Ogden Valley"
   },
   {
    "group": "Districts",
    "board": "Powder Mountain Water and Sewer Improvement District Board",
-   "id": 4785
+   "id": 4785,
+   "level": "District",
+   "county": "weber",
+   "place": "Ogden Valley"
   },
   {
    "group": "Districts",
    "board": "Weber Basin Water Conservancy District Board",
-   "id": 2045
+   "id": 2045,
+   "level": "District",
+   "county": "weber",
+   "place": "Weber County"
   },
   {
    "group": "Districts",
    "board": "Weber Fire District Board",
-   "id": 1707
+   "id": 1707,
+   "level": "District",
+   "county": "weber",
+   "place": "Weber County"
   },
   {
    "group": "Districts",
    "board": "West Haven Special Service District Board",
-   "id": 4321
+   "id": 4321,
+   "level": "District",
+   "county": "weber",
+   "place": "West Haven"
   },
   {
    "group": "Schools",
    "board": "Board of Education, Ogden City School District",
-   "id": 1581
+   "id": 1581,
+   "level": "School district",
+   "county": "weber",
+   "place": "Ogden"
   },
   {
    "group": "Schools",
    "board": "Weber School Board of Education",
-   "id": 1144
+   "id": 1144,
+   "level": "School district",
+   "county": "weber",
+   "place": "Weber County"
   },
   {
    "group": "MIDA",
    "board": "MIDA Board",
-   "id": 1077
+   "id": 1077,
+   "level": "MIDA",
+   "county": "statewide",
+   "place": "MIDA"
   },
   {
    "group": "MIDA",
    "board": "MIDA Cormont PID",
-   "id": 9091
+   "id": 9091,
+   "level": "MIDA",
+   "county": "statewide",
+   "place": "MIDA"
   },
   {
    "group": "MIDA",
    "board": "MIDA Falcon Hill-DRC Committee",
-   "id": 6749
+   "id": 6749,
+   "level": "MIDA",
+   "county": "statewide",
+   "place": "MIDA"
   },
   {
    "group": "MIDA",
    "board": "MIDA Golf and Equestrian Center PID",
-   "id": 7385
+   "id": 7385,
+   "level": "MIDA",
+   "county": "statewide",
+   "place": "MIDA"
   },
   {
    "group": "MIDA",
    "board": "MIDA Jordanelle Marina Recreation Area PID",
-   "id": 8119
+   "id": 8119,
+   "level": "MIDA",
+   "county": "statewide",
+   "place": "MIDA"
   },
   {
    "group": "MIDA",
    "board": "MIDA Military Recreation Facility-DRC Committee",
-   "id": 6683
+   "id": 6683,
+   "level": "MIDA",
+   "county": "statewide",
+   "place": "MIDA"
   },
   {
    "group": "MIDA",
    "board": "MIDA Mountain Village PID",
-   "id": 7041
+   "id": 7041,
+   "level": "MIDA",
+   "county": "statewide",
+   "place": "MIDA"
   },
   {
    "group": "State",
    "board": "Division of Water Quality (DEQ)",
-   "id": 6493
+   "id": 6493,
+   "level": "State",
+   "county": "statewide",
+   "place": "State of Utah"
   },
   {
    "group": "State",
    "board": "Drinking Water Board (DEQ)",
-   "id": 39
+   "id": 39,
+   "level": "State",
+   "county": "statewide",
+   "place": "State of Utah"
   },
   {
    "group": "State",
    "board": "Great Salt Lake Advisory Council (DEQ)",
-   "id": 7937
+   "id": 7937,
+   "level": "State",
+   "county": "statewide",
+   "place": "State of Utah"
   },
   {
    "group": "State",
    "board": "Great Salt Lake Preservation Board (DNR)",
-   "id": 9639
+   "id": 9639,
+   "level": "State",
+   "county": "statewide",
+   "place": "State of Utah"
   },
   {
    "group": "State",
    "board": "Great Salt Lake Technical Team (DNR)",
-   "id": 3349
+   "id": 3349,
+   "level": "State",
+   "county": "statewide",
+   "place": "State of Utah"
   },
   {
    "group": "State",
    "board": "SITLA Board of Trustees (Trust Lands)",
-   "id": 69
+   "id": 69,
+   "level": "State",
+   "county": "statewide",
+   "place": "State of Utah"
   },
   {
    "group": "State",
    "board": "Salinity Advisory Committee (DNR)",
-   "id": 7781
+   "id": 7781,
+   "level": "State",
+   "county": "statewide",
+   "place": "State of Utah"
   },
   {
    "group": "State",
    "board": "Utah Inland Port Authority Board",
-   "id": 6413
+   "id": 6413,
+   "level": "State",
+   "county": "statewide",
+   "place": "State of Utah"
   },
   {
    "group": "Legislature",
    "board": "Business and Labor Interim Committee",
-   "id": 1175
+   "id": 1175,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Economic Development and Workforce Services Interim Committee",
-   "id": 3645
+   "id": 3645,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Education Interim Committee",
-   "id": 1180
+   "id": 1180,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Executive Appropriations Committee",
-   "id": 1181
+   "id": 1181,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Federalism Commission",
-   "id": 6717
+   "id": 6717,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Government Operations Interim Committee",
-   "id": 1184
+   "id": 1184,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Health and Human Services Interim Committee",
-   "id": 1186
+   "id": 1186,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Judiciary Interim Committee",
-   "id": 1208
+   "id": 1208,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Law Enforcement and Criminal Justice Interim Committee",
-   "id": 1209
+   "id": 1209,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Legislative Management Committee",
-   "id": 1212
+   "id": 1212,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Legislative Water Development Commission",
-   "id": 1239
+   "id": 1239,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Natural Resources, Agriculture, and Environment Interim Committee",
-   "id": 1216
+   "id": 1216,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Olympic and Paralympic Winter Games Coordination Committee",
-   "id": 8175
+   "id": 8175,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Political Subdivisions Interim Committee",
-   "id": 1218
+   "id": 1218,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Public Utilities, Energy, and Technology Interim Committee",
-   "id": 1220
+   "id": 1220,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Retirement and Independent Entities Interim Committee",
-   "id": 1222
+   "id": 1222,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Revenue and Taxation Interim Committee",
-   "id": 1223
+   "id": 1223,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   },
   {
    "group": "Legislature",
    "board": "Transportation Interim Committee",
-   "id": 1240
+   "id": 1240,
+   "level": "Legislature",
+   "county": "statewide",
+   "place": "Utah Legislature"
   }
  ]
 }

@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Public Meetings Calendar — Community Calendar</title>
+<meta name="description" content="Every public meeting from Weber County, its cities and districts, MIDA, state boards and legislative committees. Search by city, county or state, add a meeting to your calendar, or subscribe.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 120'%3E%3Cpolygon points='60,8 105,34 105,86 60,112 15,86 15,34' fill='%2312304a' stroke='%239FD8C4' stroke-width='8'/%3E%3Crect x='38' y='42' width='44' height='38' fill='%23fff'/%3E%3Crect x='38' y='42' width='44' height='10' fill='%231d6b57'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=2">
+</head>
+<body>
+<div class="hbx-top"><div class="hb-bar"><a href="https://webercountyhive.substack.com/" target="_blank" rel="noopener"><img src="uhp-badge.png" alt="Utah Hive Politics logo"><span><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-line-top">The people's publication. We investigate what's best for the public as a whole, not any party or special interest.</span></span></a></div>
+<div class="hbx-slim"><span>community-calendar · CC 100.01</span><span><a href="index.html">← All calendars</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">← Hive library (every repo)</a></span></div></div>
+<div class="band"><header class="masthead"><div class="crumb"><a href="index.html">← All calendars</a> · <a href="public-notice-watch.html">What's new this week →</a></div><div class="mhead"><div>
+  <div class="eyebrow">Public meetings</div>
+  <h1 class="title">Public Meetings Calendar</h1></div></div>
+  <p class="dek">Every meeting posted by the boards we watch, from your town council to the Legislature. Search by city, county or state, add a meeting to your calendar, or subscribe so new meetings show up on your phone by themselves.</p>
+  <div class="dates">Updated every hour from the Utah Public Notice Website · Last checked <span class="upd" id="upd">…</span></div>
+</header></div>
+<style>
+.mc-search{width:100%;font-size:21px;padding:14px 16px;border:3px solid var(--navy);margin:8px 0}
+.mc-row{display:flex;flex-wrap:wrap;gap:10px;margin:6px 0 4px}
+.mc-row select{font-size:18px;padding:10px 12px;border:2px solid var(--navy);background:#fff;min-width:200px}
+.mc-row label{font-size:18px;display:flex;gap:8px;align-items:center}
+.mc-row input[type=checkbox]{width:22px;height:22px}
+.mc-day{font-family:'Fraunces',serif;font-size:24px;color:var(--green);border-bottom:3px solid var(--green);margin:26px 0 8px;padding-bottom:3px}
+.mc-ev{border:2px solid var(--line);border-left:8px solid var(--blue);padding:14px 18px;margin:10px 0;background:#fff}
+.mc-ev.past{opacity:.75;border-left-color:var(--line)}
+.mc-meta{font-family:'IBM Plex Mono',monospace;font-size:14.5px;color:var(--ink-soft);text-transform:uppercase;letter-spacing:.05em}
+.mc-ev h3{font-family:'Source Sans 3',sans-serif;font-size:22px;line-height:1.3;color:var(--navy);margin:2px 0}
+.mc-time{font-size:19px;font-weight:700}
+.mc-files{margin:6px 0 0;padding-left:20px;font-size:18px}
+.mc-acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px}
+.mc-acts a,.mc-acts button{font-size:17px;padding:9px 14px;border:2px solid var(--blue);background:#fff;color:var(--blue);text-decoration:none;cursor:pointer;font-family:'Source Sans 3',sans-serif;font-weight:600}
+.mc-acts button.main{background:var(--blue);color:#fff}
+.mc-sub{background:var(--sky);border:3px solid var(--blue);padding:16px 20px;margin:14px 0}
+.mc-sub h2{font-size:26px;margin-bottom:6px}
+.mc-sub p{font-size:18px;margin:6px 0}
+.mc-sub .mc-acts a{background:var(--blue);color:#fff}
+.mc-count{font-size:18px;color:var(--ink-soft);margin-top:6px}
+</style>
+<section>
+<input class="mc-search" id="q" type="search" placeholder="Search: a city, board or topic (e.g. Ogden Valley, Roy, MIDA, budget)" aria-label="Search meetings">
+<div class="mc-row">
+<select id="place" aria-label="City or area"><option value="">Every city and area</option></select>
+<select id="level" aria-label="Kind of board"><option value="">County, city, state and more</option></select>
+<label><input type="checkbox" id="past"> Show the last 30 days too</label>
+</div>
+<div class="mc-count" id="count"></div>
+<div class="mc-sub" id="subbox"><h2>Subscribe on your phone</h2><p id="subtxt">Get every watched board's meetings. Pick a city or kind of board above to subscribe to just those.</p><div class="mc-acts"><a id="sub1" href="#">📱 iPhone / Apple Calendar</a><a id="sub2" href="#" target="_blank" rel="noopener">Google Calendar</a><button id="sub3" style="background:#fff;color:var(--blue)">Copy the calendar link</button></div><p style="font-size:16px">Subscribing adds a calendar that updates itself as boards post new meetings. You can remove it any time in your calendar app.</p></div>
+<div id="list"></div>
+</section>
+<div class="toast" id="toast"></div>
+<div class="hbx-shelfwrap"><div class="in"><div class="hbx-shelf" id="hbx-shelf"></div></div></div>
+<div class="hb-foot"><img src="hive-bee.png" alt=""><span class="hb-name">Utah Hive Politics</span><span class="hb-sub">from the publisher of The Weber County Hive</span><span class="hb-tag">Independent &middot; Accountability &middot; Journalism</span><p class="hb-line">The Weber County Hive and Utah Hive Politics: the people's publication. We investigate what's best for the public as a whole, not for any party or special interest group. We report public records. You decide.</p><p class="hb-tips"><a class="hb-btn" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">Send a tip</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html">Tips we checked</a><a class="hb-btn hb-btn2" href="https://weber-county-hive.github.io/-weber-county-hive-index/tips.html#send">See a mistake? Tell us</a></p><p class="hb-small">Community Calendar: important dates for Utah voters and neighbors &mdash; elections, deadlines, public hearings and community events. Every date links to its source.</p><p class="hb-small">Send a date: <a href="mailto:webercountyhive@gmail.com?subject=Calendar%20Event">webercountyhive@gmail.com</a></p><p class="hb-small">Calendars: <a href="index.html">All calendars</a> · <a href="politics.html">Utah Politics</a> · <a href="community.html">Community Events</a> · <a href="weber.html">Weber</a> · <a href="davis.html">Davis</a> · <a href="box-elder.html">Box Elder</a> · <a href="morgan.html">Morgan</a> · <a href="wasatch.html">Wasatch</a> · <a href="salt-lake.html">Salt Lake</a> · <a href="utah-county.html">Utah County</a> · <a href="tooele.html">Tooele</a></p><p class="hb-small">Across the Hive: <a href="https://weber-county-hive.github.io/sunday_buzz/">The Sunday Buzz</a> · <a href="https://weber-county-hive.github.io/Utah-hive-news-spotlights/">News Spotlights</a> · <a href="https://weber-county-hive.github.io/Letters-Essays-to-the-Collective/">Letters &amp; Essays to the Collective</a> · <a href="https://weber-county-hive.github.io/candidates2026/">Candidates 2026</a> · <a href="https://weber-county-hive.github.io/Voter-Quick-Scan-2026/">Voter Quick Scan</a> · <a href="https://webercountyhive-coder.github.io/referendum/">Referendums</a> · <a href="https://weber-county-hive.github.io/utah-maps/">Utah Maps</a> · <a href="https://weber-county-hive.github.io/Transparency/">Transparency</a> · <a href="https://weber-county-hive.github.io/Bill-Tracker/">Bill Tracker</a> · <a href="https://weber-county-hive.github.io/pac/">PACs</a></p><p class="hb-small">We never name tipsters. When we correct a page, the fix and its date are shown on the page.</p><p class="hb-small"><a href="index.html">All calendars</a> · <a href="https://weber-county-hive.github.io/-weber-county-hive-index/">Master Index (Hive library)</a> · <a href="https://webercountyhive.substack.com/">Read on Substack</a></p></div>
+<script>
+(function(){
+const BASE="https://weber-county-hive.github.io/community-calendar/";
+const $=s=>document.querySelector(s);
+const esc=s=>String(s||"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const slug=s=>String(s).toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+const p2=n=>String(n).padStart(2,"0");
+const key=d=>d.getFullYear()+"/"+p2(d.getMonth()+1)+"/"+p2(d.getDate());
+function parse(ev){const m=String(ev).match(/(\d{4})\/(\d{2})\/(\d{2})(?:\s+(\d{1,2}):(\d{2})\s*([AP]M))?/i);if(!m)return null;const h=m[4]?(+m[4]%12+(/p/i.test(m[6])?12:0)):null;return {y:+m[1],mo:+m[2],d:+m[3],h,mi:m[5]?+m[5]:0}}
+function dayText(w){return new Date(w.y,w.mo-1,w.d).toLocaleDateString("en-US",{weekday:"long",month:"long",day:"numeric",year:"numeric"})}
+function timeText(w){if(w.h==null)return"Time on the notice";const h=w.h%12||12;return h+(w.mi?":"+p2(w.mi):"")+(w.h<12?" a.m.":" p.m.")}
+function stamp(w,addMin){const d=new Date(w.y,w.mo-1,w.d,w.h||0,w.mi+(addMin||0));return d.getFullYear()+p2(d.getMonth()+1)+p2(d.getDate())+"T"+p2(d.getHours())+p2(d.getMinutes())+"00"}
+function icsOne(i,w){const e=s=>String(s||"").replace(/\\/g,"\\\\").replace(/;/g,"\\;").replace(/,/g,"\\,").replace(/\n/g,"\\n");
+ const L=["BEGIN:VCALENDAR","VERSION:2.0","PRODID:-//Weber County Hive//Public Meetings//EN","BEGIN:VEVENT","UID:pmn-"+i.noticeId+"@weber-county-hive","DTSTAMP:"+stamp(w)];
+ if(w.h==null)L.push("DTSTART;VALUE=DATE:"+stamp(w).slice(0,8));else{L.push("DTSTART;TZID=America/Denver:"+stamp(w));L.push("DTEND;TZID=America/Denver:"+stamp(w,90));}
+ L.push("SUMMARY:"+e(i.board+": "+i.title),"DESCRIPTION:"+e("Official notice: "+i.url),"URL:"+i.url,"END:VEVENT","END:VCALENDAR");
+ const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([L.join("\r\n")],{type:"text/calendar"}));a.download="meeting-"+i.noticeId+".ics";document.body.appendChild(a);a.click();a.remove();}
+function gcal(i,w){const d=w.h==null?stamp(w).slice(0,8)+"/"+stamp(w,1440).slice(0,8):stamp(w)+"/"+stamp(w,90);return "https://calendar.google.com/calendar/render?action=TEMPLATE&text="+encodeURIComponent(i.board+": "+i.title)+"&dates="+d+"&ctz=America/Denver&details="+encodeURIComponent("Official notice: "+i.url)}
+let ITEMS=[],BOARDS=[];
+function feed(){const p=$("#place").value,l=$("#level").value;let f="ics/all.ics",name="every watched board";if(p){f="ics/place-"+slug(p)+".ics";name=p}else if(l){f="ics/level-"+slug(l)+".ics";name=l+" boards"}return {url:BASE+f,name}}
+function subUpdate(){const f=feed();$("#subtxt").textContent="Subscribe to meetings for "+f.name+". New meetings will show up in your calendar by themselves.";
+ $("#sub1").href=f.url.replace(/^https:/,"webcal:");$("#sub2").href="https://calendar.google.com/calendar/r?cid="+encodeURIComponent(f.url.replace(/^https:/,"webcal:"));
+ $("#sub3").onclick=()=>{navigator.clipboard&&navigator.clipboard.writeText(f.url);toast("Calendar link copied")};}
+function toast(m){const t=$("#toast");if(!t)return;t.textContent=m;t.style.display="block";setTimeout(()=>t.style.display="none",2200)}
+function draw(){
+ const q=$("#q").value.trim().toLowerCase(),p=$("#place").value,l=$("#level").value,past=$("#past").checked;
+ const today=key(new Date()),from=past?key(new Date(Date.now()-30*864e5)):today;
+ let L=ITEMS.filter(i=>String(i.eventDate).slice(0,10)>=from&&(!p||i.place===p)&&(!l||i.level===l)&&(!q||(i.board+" "+i.title+" "+i.place+" "+i.level+" "+(i.files||[]).map(f=>f.name).join(" ")).toLowerCase().includes(q)));
+ L.sort((a,b)=>String(a.eventDate).localeCompare(String(b.eventDate)));
+ $("#count").textContent=L.length+(L.length===1?" meeting":" meetings")+(past?" (last 30 days and coming up)":" coming up");
+ let html="",last="";
+ L.forEach((i,n)=>{const w=parse(i.eventDate);if(!w)return;const dk=key(new Date(w.y,w.mo-1,w.d));if(dk!==last){html+='<div class="mc-day">'+esc(dayText(w))+'</div>';last=dk}
+  html+='<div class="mc-ev'+(dk<today?" past":"")+'"><div class="mc-meta">'+esc(i.place)+' · '+esc(i.level)+' · '+esc(i.board)+'</div><h3><a href="'+esc(i.url)+'" target="_blank" rel="noopener">'+esc(i.title)+'</a></h3><div class="mc-time">🕒 '+esc(timeText(w))+'</div>'+((i.files||[]).length?'<ul class="mc-files">'+i.files.map(f=>'<li><b>'+esc(f.kind)+':</b> <a href="'+esc(f.url)+'" target="_blank" rel="noopener">'+esc(f.name)+'</a></li>').join("")+'</ul>':'')+'<div class="mc-acts"><button class="main" data-n="'+n+'">＋ Add to my calendar</button><a href="'+gcal(i,w)+'" target="_blank" rel="noopener">Google Calendar</a><a href="'+esc(i.url)+'" target="_blank" rel="noopener">Official notice ↗</a><a href="'+BASE.replace(/^https:/,"webcal:")+'ics/board-'+i.boardId+'.ics">Subscribe to this board</a></div></div>'});
+ $("#list").innerHTML=html||'<p style="font-size:19px">No meetings match. Try a different city or clear the search.</p>';
+ $("#list").querySelectorAll("[data-n]").forEach(b=>b.onclick=()=>{const i=L[+b.dataset.n];icsOne(i,parse(i.eventDate))});
+ subUpdate();}
+function start(all,boards){
+ BOARDS=boards;const info=new Map(boards.map(b=>[b.id,b]));
+ ITEMS=(all.items||[]).map(i=>({...i,...(info.get(i.boardId)||{}),board:i.board,title:i.title}));
+ $("#upd").textContent=new Date(all.updated).toLocaleString("en-US",{timeZone:"America/Denver",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
+ const places=[...new Set(boards.map(b=>b.place))].sort(),levels=[...new Set(boards.map(b=>b.level))];
+ $("#place").innerHTML='<option value="">Every city and area</option>'+places.map(x=>'<option>'+esc(x)+'</option>').join("");
+ $("#level").innerHTML='<option value="">County, city, state and more</option>'+levels.map(x=>'<option>'+esc(x)+'</option>').join("");
+ const u=new URLSearchParams(location.search);if(u.get("place"))$("#place").value=u.get("place");if(u.get("q"))$("#q").value=u.get("q");
+ ["q","place","level","past"].forEach(id=>$("#"+id).addEventListener(id==="q"?"input":"change",draw));draw();}
+if(window.MC_DATA){start(window.MC_DATA,window.MC_BOARDS);return;}
+Promise.all([fetch("meetings-watch.json?t="+Date.now()).then(r=>r.json()),fetch("watch-boards.json").then(r=>r.json())]).then(([a,b])=>start(a,b.boards)).catch(()=>{$("#list").innerHTML='<p style="font-size:19px">The calendar could not load. Try again in a minute.</p>'});
+})();
+</script>
+<script src="cc-shelf.js?v=1"></script>
+</body></html>

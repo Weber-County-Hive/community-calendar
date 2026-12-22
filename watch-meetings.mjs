@@ -98,3 +98,49 @@ const outNew = {updated: now.toISOString(), note: "What showed up on watched boa
 if (strip(outAll) !== strip(old)) fs.writeFileSync("meetings-watch.json", JSON.stringify(outAll, null, 1) + "\n");
 fs.writeFileSync("meetings-new.json", JSON.stringify(outNew, null, 1) + "\n");
 console.log(`checked ${checked}/${boards.length} boards, ${items.length} notices kept, ${fresh.length} new this week, ${errors.length} errors`);
+
+// ---------- calendar feeds (.ics) people can subscribe to on their phones ----------
+// ics/all.ics, ics/place-<place>.ics, ics/level-<level>.ics, ics/board-<id>.ics
+// Each holds meetings from 30 days ago to everything posted ahead.
+const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const icsEsc = s => String(s || "").replace(/\\/g, "\\\\").replace(/;/g, "\\;").replace(/,/g, "\\,").replace(/\r?\n/g, "\\n");
+const fold = l => { const out = []; while (l.length > 74) { out.push(l.slice(0, 74)); l = " " + l.slice(74); } out.push(l); return out.join("\r\n"); };
+function when(ev) {
+  const m = String(ev).match(/(\d{4})\/(\d{2})\/(\d{2})(?:\s+(\d{1,2}):(\d{2})\s*([AP]M))?/i);
+  if (!m) return null;
+  let h = m[4] ? +m[4] % 12 + (/p/i.test(m[6]) ? 12 : 0) : null;
+  return {d: m[1] + m[2] + m[3], h, min: m[5] ? +m[5] : 0};
+}
+const p2 = n => String(n).padStart(2, "0");
+function vevent(i) {
+  const w = when(i.eventDate); if (!w) return null;
+  const L = ["BEGIN:VEVENT", "UID:pmn-" + i.noticeId + "@weber-county-hive", "DTSTAMP:" + now.toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z"];
+  if (w.h == null) { L.push("DTSTART;VALUE=DATE:" + w.d); }
+  else {
+    const endH = w.h + 1, endM = w.min + 30, eh = endH + Math.floor(endM / 60), em = endM % 60;
+    L.push("DTSTART;TZID=America/Denver:" + w.d + "T" + p2(w.h) + p2(w.min) + "00");
+    L.push("DTEND;TZID=America/Denver:" + w.d + "T" + p2(Math.min(eh, 23)) + p2(eh > 23 ? 59 : em) + "00");
+  }
+  L.push("SUMMARY:" + icsEsc(i.board + ": " + i.title));
+  const files = (i.files || []).map(f => f.kind + ": " + f.url).join("\n");
+  L.push("DESCRIPTION:" + icsEsc("Official notice: " + i.url + (files ? "\n" + files : "") + "\nFrom the Weber County Hive public meetings calendar: https://weber-county-hive.github.io/community-calendar/meetings.html"));
+  L.push("URL:" + i.url, "END:VEVENT");
+  return L.map(fold).join("\r\n");
+}
+function writeICS(file, name, list) {
+  const body = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Weber County Hive//Public Meetings//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH",
+    "X-WR-CALNAME:" + icsEsc(name), "X-WR-TIMEZONE:America/Denver", "REFRESH-INTERVAL;VALUE=DURATION:PT6H", "X-PUBLISHED-TTL:PT6H",
+    ...list.map(vevent).filter(Boolean), "END:VCALENDAR"].join("\r\n") + "\r\n";
+  const prev = fs.existsSync(file) ? fs.readFileSync(file, "utf8") : "";
+  if (prev.replace(/DTSTAMP:\S+/g, "") !== body.replace(/DTSTAMP:\S+/g, "")) fs.writeFileSync(file, body);
+}
+const boardInfo = new Map(boards.map(b => [b.id, b]));
+const cutoff = (() => { const d = new Date(now.getTime() - 30 * 864e5); return d.getFullYear() + "/" + p2(d.getMonth() + 1) + "/" + p2(d.getDate()); })();
+const cal = items.filter(i => String(i.eventDate) >= cutoff).map(i => ({...i, ...(boardInfo.get(i.boardId) || {}), board: i.board}));
+fs.mkdirSync("ics", {recursive: true});
+writeICS("ics/all.ics", "Public meetings: all watched boards (Weber County Hive)", cal);
+const groupBy = k => cal.reduce((m, i) => { (m[i[k]] = m[i[k]] || []).push(i); return m; }, {});
+for (const [p, l] of Object.entries(groupBy("place"))) writeICS("ics/place-" + slug(p) + ".ics", "Public meetings: " + p + " (Weber County Hive)", l);
+for (const [p, l] of Object.entries(groupBy("level"))) writeICS("ics/level-" + slug(p) + ".ics", "Public meetings: " + p + " (Weber County Hive)", l);
+for (const b of boards) writeICS("ics/board-" + b.id + ".ics", b.board + " (Weber County Hive)", cal.filter(i => i.boardId === b.id));
+console.log("calendar feeds written:", fs.readdirSync("ics").length);
