@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:54:48.964Z",
+ "updated": "2026-12-23T01:30:04.134Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
@@ -132,10 +132,18 @@
    "eventDate": "2026/12/28 10:30 AM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1132055.html",
    "what": [
+    "new minutes",
     "new file",
     "new file"
    ],
    "newFiles": [
+    {
+     "name": "DRAFT Dec 1, 2026 UIPA Board Meeting Minutes (updated 12.22.2026).pdf",
+     "label": "Meeting Minutes",
+     "kind": "minutes",
+     "url": "https://www.utah.gov/pmn/files/1536855.pdf",
+     "firstSeen": "2026-12-23T01:30:04.134Z"
+    },
     {
      "name": "Google Incentive presentation DEC 2026.pdf",
      "label": "Public Information Handout",
@@ -147,8 +155,28 @@
      "name": "Resolution 2026-55 Regarding Google Incentive for Use of Tax Increment Final.pdf",
      "label": "Public Information Handout",
      "kind": "file",
-     "url": "https://www.utah.gov/pmn/files/1536791.pdf",
-     "firstSeen": "2026-12-22T20:54:48.964Z"
+     "url": "https://www.utah.gov/pmn/files/1536925.pdf",
+     "firstSeen": "2026-12-23T01:30:04.134Z"
+    }
+   ],
+   "firstSeen": "2026-12-13T23:45:52.883Z"
+  },
+  {
+   "group": "State",
+   "board": "Utah Inland Port Authority Board",
+   "title": "Utah Inland Port Authority (UIPA) Board Meeting",
+   "eventDate": "2026/12/01 09:00 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1125345.html",
+   "what": [
+    "new minutes"
+   ],
+   "newFiles": [
+    {
+     "name": "DRAFT Dec 1, 2026 UIPA Board Meeting Minutes (updated 12.22.2026).pdf",
+     "label": "Meeting Minutes",
+     "kind": "minutes",
+     "url": "https://www.utah.gov/pmn/files/1536857.pdf",
+     "firstSeen": "2026-12-23T01:30:04.134Z"
     }
    ],
    "firstSeen": "2026-12-13T23:45:52.883Z"
