@@ -8,8 +8,19 @@ X-WR-TIMEZONE:America/Denver
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:pmn-1132801@weber-county-hive
+DTSTAMP:20261223T164543Z
+DTSTART;TZID=America/Denver:20270114T190000
+DTEND;TZID=America/Denver:20270114T203000
+SUMMARY:Plain City Planning Commission: Planning Commission Public Hearing
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11328
+ 01.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1132801.html
+END:VEVENT
+BEGIN:VEVENT
 UID:pmn-1125201@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261223T164543Z
 DTSTART;TZID=America/Denver:20261210T190000
 DTEND;TZID=America/Denver:20261210T203000
 SUMMARY:Plain City Planning Commission: Planning Commission Public Hearing
@@ -20,7 +31,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125201.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129521@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261223T164543Z
 DTSTART;TZID=America/Denver:20261210T190000
 DTEND;TZID=America/Denver:20261210T203000
 SUMMARY:Plain City Planning Commission: Planning Commission Meeting

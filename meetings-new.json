@@ -1,9 +1,42 @@
 {
- "updated": "2026-12-23T08:55:15.246Z",
+ "updated": "2026-12-23T16:45:43.134Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
  "items": [
+  {
+   "group": "Cities",
+   "board": "North Ogden City Council",
+   "title": "2027 Annual Public Meeting Schedule",
+   "eventDate": "2027/01/01 12:00 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132803.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "2027_Annual_Meeting_Schedule_Notice.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537055.pdf",
+     "firstSeen": "2026-12-23T16:45:43.134Z"
+    }
+   ],
+   "firstSeen": "2026-12-23T16:45:43.134Z"
+  },
+  {
+   "group": "Cities",
+   "board": "Plain City Planning Commission",
+   "title": "Planning Commission Public Hearing",
+   "eventDate": "2027/01/14 07:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132801.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-23T16:45:43.134Z"
+  },
   {
    "group": "Cities",
    "board": "West Haven Planning Commission",
@@ -24,15 +57,63 @@
    "url": "https://www.utah.gov/pmn/sitemap/notice/1131963.html",
    "what": [
     "title or date changed",
+    "new recording",
     "new agenda"
    ],
    "newFiles": [
+    {
+     "name": "CC122226.MP3",
+     "label": "Audio Recording",
+     "kind": "recording",
+     "url": "https://www.utah.gov/pmn/files/1537023.MP3",
+     "firstSeen": "2026-12-23T16:45:43.134Z"
+    },
     {
      "name": "CC122226 Agenda Amendedpdf.pdf",
      "label": "Public Information Handout",
      "kind": "agenda",
      "url": "https://www.utah.gov/pmn/files/1536545.pdf",
      "firstSeen": "2026-12-22T15:08:45.503Z"
+    }
+   ],
+   "firstSeen": "2026-12-13T23:45:52.883Z"
+  },
+  {
+   "group": "Cities",
+   "board": "North Ogden City Council",
+   "title": "City Council Work Session - Amended",
+   "eventDate": "2026/12/01 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1125988.html",
+   "what": [
+    "new minutes"
+   ],
+   "newFiles": [
+    {
+     "name": "CC120126 Final.pdf",
+     "label": "Meeting Minutes",
+     "kind": "minutes",
+     "url": "https://www.utah.gov/pmn/files/1537029.pdf",
+     "firstSeen": "2026-12-23T16:45:43.134Z"
+    }
+   ],
+   "firstSeen": "2026-12-13T23:45:52.883Z"
+  },
+  {
+   "group": "Cities",
+   "board": "North Ogden City Council",
+   "title": "City Council Meeting",
+   "eventDate": "2026/11/24 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1124913.html",
+   "what": [
+    "new minutes"
+   ],
+   "newFiles": [
+    {
+     "name": "CC112426 Final.pdf",
+     "label": "Meeting Minutes",
+     "kind": "minutes",
+     "url": "https://www.utah.gov/pmn/files/1537035.pdf",
+     "firstSeen": "2026-12-23T16:45:43.134Z"
     }
    ],
    "firstSeen": "2026-12-13T23:45:52.883Z"
