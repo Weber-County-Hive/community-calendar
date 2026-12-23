@@ -1,9 +1,59 @@
 {
- "updated": "2026-12-23T16:45:43.134Z",
+ "updated": "2026-12-23T22:00:05.047Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
  "items": [
+  {
+   "group": "Cities",
+   "board": "Ogden City Planning Commission",
+   "title": "Public Notice",
+   "eventDate": "2027/01/06 05:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132843.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "Public Notice for Recorders (005).pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537149.pdf",
+     "firstSeen": "2026-12-23T22:00:05.047Z"
+    }
+   ],
+   "firstSeen": "2026-12-23T22:00:05.047Z"
+  },
+  {
+   "group": "State",
+   "board": "Division of Water Quality (DEQ)",
+   "title": "PUBLIC NOTICE OF STIPULATION AND CONSENT ORDER, RAMDAS JI HYRUM, LLC, DOCKET NO. I25-02",
+   "eventDate": "2026/12/23 12:35 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1132865.html",
+   "what": [
+    "new notice",
+    "new file",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "DWQ-2026-007960 PN SCO Ramdas JI Hyrum, LLC.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537177.pdf",
+     "firstSeen": "2026-12-23T22:00:05.047Z"
+    },
+    {
+     "name": "DWQ-2026-007962 Partially Signed SCO PN Ramdas JI Hyrum, LLC.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537179.pdf",
+     "firstSeen": "2026-12-23T22:00:05.047Z"
+    }
+   ],
+   "firstSeen": "2026-12-23T22:00:05.047Z"
+  },
   {
    "group": "Cities",
    "board": "North Ogden City Council",
@@ -114,6 +164,26 @@
      "kind": "minutes",
      "url": "https://www.utah.gov/pmn/files/1537035.pdf",
      "firstSeen": "2026-12-23T16:45:43.134Z"
+    }
+   ],
+   "firstSeen": "2026-12-13T23:45:52.883Z"
+  },
+  {
+   "group": "Cities",
+   "board": "Pleasant View City Council",
+   "title": "City Council",
+   "eventDate": "2026/12/08 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1121689.html",
+   "what": [
+    "new packet"
+   ],
+   "newFiles": [
+    {
+     "name": "December 8-city council packet (6)-financials.pdf",
+     "label": "Public Information Handout",
+     "kind": "packet",
+     "url": "https://www.utah.gov/pmn/files/1537209.pdf",
+     "firstSeen": "2026-12-23T22:00:05.047Z"
     }
    ],
    "firstSeen": "2026-12-13T23:45:52.883Z"
