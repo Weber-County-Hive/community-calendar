@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1132155@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261222T100000
 DTEND;TZID=America/Denver:20261222T113000
 SUMMARY:Weber County Commission: Weber County Commission Meeting
@@ -20,7 +20,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132155.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132123@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261221T154500
 DTEND;TZID=America/Denver:20261221T171500
 SUMMARY:Weber County Commission: Pineview West Sewer Improvement District 
@@ -32,7 +32,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132123.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132235@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261221T143000
 DTEND;TZID=America/Denver:20261221T160000
 SUMMARY:Weber County Commission: Meeting of the Board of Commissioners of 
@@ -44,7 +44,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132235.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131473@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261218T080000
 DTEND;TZID=America/Denver:20261218T093000
 SUMMARY:Weber County Commission: Public Notice of Vacancy on the Little Mo
@@ -56,7 +56,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131473.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130675@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261215T100000
 DTEND;TZID=America/Denver:20261215T113000
 SUMMARY:Weber County Commission: Weber County Commission Meeting
@@ -67,7 +67,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130675.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130653@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261214T130000
 DTEND;TZID=America/Denver:20261214T143000
 SUMMARY:Weber County Commission: Meeting of the Board of Commissioners of 
@@ -79,7 +79,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130653.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130311@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261211T080000
 DTEND;TZID=America/Denver:20261211T093000
 SUMMARY:Weber County Commission: Public Notice of Vacancy for the Ogden Va
@@ -92,7 +92,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130311.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130305@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261211T080000
 DTEND;TZID=America/Denver:20261211T093000
 SUMMARY:Weber County Commission: Public Notice of Vacancy on the Liberty C
@@ -104,7 +104,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130305.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128955@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261208T100000
 DTEND;TZID=America/Denver:20261208T113000
 SUMMARY:Weber County Commission: Weber County Commission Meeting
@@ -115,7 +115,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128955.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128795@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261207T130000
 DTEND;TZID=America/Denver:20261207T143000
 SUMMARY:Weber County Commission: Weber County Commission Work Session
@@ -126,7 +126,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128795.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127439@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261203T090000
 DTEND;TZID=America/Denver:20261203T103000
 SUMMARY:Weber County GRAMA Appeals Board: Weber County Governmental Record
@@ -138,7 +138,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127439.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132473@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261222T140000
 DTEND;TZID=America/Denver:20261222T153000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -152,7 +152,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132473.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131223@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261216T130000
 DTEND;TZID=America/Denver:20261216T143000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -165,7 +165,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131223.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128593@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261215T100000
 DTEND;TZID=America/Denver:20261215T113000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -180,7 +180,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128593.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126206@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261210T170300
 DTEND;TZID=America/Denver:20261210T183300
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -193,7 +193,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126206.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126200@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -207,7 +207,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126200.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124561@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -220,7 +220,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124561.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124571@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -233,7 +233,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124571.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126210@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -246,7 +246,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126210.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128393@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -260,7 +260,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128393.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129475@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261224T024846Z
 DTSTART;TZID=America/Denver:20261209T140000
 DTEND;TZID=America/Denver:20261209T153000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -270,17 +270,5 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11294
  er County Hive public meetings calendar: https://weber-county-hive.github
  .io/community-calendar/meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1129475.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1124933@weber-county-hive
-DTSTAMP:20261222T000307Z
-DTSTART;TZID=America/Denver:20261123T160000
-DTEND;TZID=America/Denver:20261123T173000
-SUMMARY:Weber-Morgan Health Department: Weber-Morgan Board of Health Meeti
- ng
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11249
- 33.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1124933.html
 END:VEVENT
 END:VCALENDAR
