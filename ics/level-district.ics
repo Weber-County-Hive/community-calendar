@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1131059@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden Valley Parks Service Area Board: OVPSA Board Meeting
@@ -20,7 +20,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131059.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129667@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden Valley Parks Service Area Board: NOTICE OF PUBLIC HEARING: O
@@ -33,7 +33,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129667.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126651@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261125T213000
 DTEND;TZID=America/Denver:20261125T230000
 SUMMARY:Ogden Valley Parks Service Area Board: Request for proposals OVPSA
@@ -46,7 +46,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126651.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124049@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Powder Mountain Water and Sewer Improvement District Board: PMWSID
@@ -66,7 +66,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124049.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130935@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T153000
 DTEND;TZID=America/Denver:20261215T170000
 SUMMARY:Powder Mountain Water and Sewer Improvement District Board: PMWSID
@@ -80,20 +80,8 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11309
 URL:https://www.utah.gov/pmn/sitemap/notice/1130935.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pmn-1126192@weber-county-hive
-DTSTAMP:20261222T205448Z
-DTSTART;TZID=America/Denver:20261124T170000
-DTEND;TZID=America/Denver:20261124T183000
-SUMMARY:Powder Mountain Water and Sewer Improvement District Board: Notice
-  of Intent
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11261
- 92.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1126192.html
-END:VEVENT
-BEGIN:VEVENT
 UID:pmn-1129525@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20270125T090000
 DTEND;TZID=America/Denver:20270125T103000
 SUMMARY:Weber Basin Water Conservancy District Board: 2027 Meeting Dates
@@ -105,7 +93,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129525.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124637@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261203T090000
 DTEND;TZID=America/Denver:20261203T103000
 SUMMARY:Weber Basin Water Conservancy District Board: Notice of Filing of 
@@ -117,7 +105,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124637.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124639@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261203T090000
 DTEND;TZID=America/Denver:20261203T103000
 SUMMARY:Weber Basin Water Conservancy District Board: Notice of Filing of 
@@ -129,7 +117,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124639.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124643@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261203T090000
 DTEND;TZID=America/Denver:20261203T103000
 SUMMARY:Weber Basin Water Conservancy District Board: Notice of Filing of 
@@ -141,7 +129,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124643.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124653@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261203T090000
 DTEND;TZID=America/Denver:20261203T103000
 SUMMARY:Weber Basin Water Conservancy District Board: Notice of Filing of 
@@ -153,7 +141,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124653.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125581@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261203T090000
 DTEND;TZID=America/Denver:20261203T103000
 SUMMARY:Weber Basin Water Conservancy District Board: December 3 Board Mee
@@ -165,7 +153,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125581.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125579@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261130T090000
 DTEND;TZID=America/Denver:20261130T103000
 SUMMARY:Weber Basin Water Conservancy District Board: November 30 Orientat
@@ -177,7 +165,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125579.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126647@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261208T180000
 DTEND;TZID=America/Denver:20261208T193000
 SUMMARY:Weber Fire District Board: Board of Trustees Public Hearing
@@ -189,7 +177,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126647.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126643@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261208T173000
 DTEND;TZID=America/Denver:20261208T190000
 SUMMARY:Weber Fire District Board: Board of Trustees Public Hearing
@@ -202,7 +190,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126643.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126645@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261208T173000
 DTEND;TZID=America/Denver:20261208T190000
 SUMMARY:Weber Fire District Board: Board of Trustees Public Hearing
@@ -215,7 +203,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126645.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129383@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261208T173000
 DTEND;TZID=America/Denver:20261208T190000
 SUMMARY:Weber Fire District Board: Board of Trustees Regular Meeting
@@ -239,7 +227,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129383.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131999@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261221T183000
 DTEND;TZID=America/Denver:20261221T200000
 SUMMARY:West Haven Special Service District Board: West Haven Special Serv

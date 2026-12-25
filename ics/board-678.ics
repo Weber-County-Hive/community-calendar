@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1132141@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261222T173000
 DTEND;TZID=America/Denver:20261222T190000
 SUMMARY:Riverdale Planning Commission: Notice of Canceled Meeting - Planni
@@ -21,7 +21,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132141.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128771@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261208T173000
 DTEND;TZID=America/Denver:20261208T190000
 SUMMARY:Riverdale Planning Commission: Notice of Canceled Meeting - Planni
@@ -34,7 +34,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128771.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128769@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261208T173000
 DTEND;TZID=America/Denver:20261208T190000
 SUMMARY:Riverdale Planning Commission: Planning Commission Work Session 12
@@ -44,18 +44,5 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11287
  er County Hive public meetings calendar: https://weber-county-hive.github
  .io/community-calendar/meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1128769.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1125299@weber-county-hive
-DTSTAMP:20261222T000307Z
-DTSTART;TZID=America/Denver:20261124T173000
-DTEND;TZID=America/Denver:20261124T190000
-SUMMARY:Riverdale Planning Commission: Notice of Canceled Meeting - Planni
- ng Commission 11/24/2026
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11252
- 99.html\nfile: https://www.utah.gov/pmn/files/1521111.docx\nFrom the Webe
- r County Hive public meetings calendar: https://weber-county-hive.github.
- io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1125299.html
 END:VEVENT
 END:VCALENDAR

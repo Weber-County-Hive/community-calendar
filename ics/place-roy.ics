@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1131705@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261216T151100
 DTEND;TZID=America/Denver:20261216T164100
 SUMMARY:Roy City Council: Public Notice: Completion of Fiscal Year 2026 Au
@@ -22,7 +22,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131705.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130411@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T173000
 DTEND;TZID=America/Denver:20261215T190000
 SUMMARY:Roy City Council: December 15\, 2026 City Council Meeting
@@ -34,7 +34,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130411.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127019@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T173000
 DTEND;TZID=America/Denver:20261215T190000
 SUMMARY:Roy City Council: Notice of Public Hearing
@@ -46,7 +46,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127019.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126339@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261201T173000
 DTEND;TZID=America/Denver:20261201T190000
 SUMMARY:Roy City Council: December 1\, 2026 Roy City Council Work Session
@@ -58,7 +58,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126339.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126337@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261201T173000
 DTEND;TZID=America/Denver:20261201T190000
 SUMMARY:Roy City Council: December 1\, 2026 Roy City Council Meeting
@@ -70,7 +70,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126337.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131821@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261222T180000
 DTEND;TZID=America/Denver:20261222T193000
 SUMMARY:Roy Planning Commission: Planning Commission
@@ -82,7 +82,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131821.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128153@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261208T180000
 DTEND;TZID=America/Denver:20261208T193000
 SUMMARY:Roy Planning Commission: Planning Commission
@@ -94,7 +94,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128153.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126469@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261127T120000
 DTEND;TZID=America/Denver:20261127T133000
 SUMMARY:Roy Planning Commission: Planning Commission
@@ -103,17 +103,5 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11264
   County Hive public meetings calendar: https://weber-county-hive.github.i
  o/community-calendar/meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1126469.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1124869@weber-county-hive
-DTSTAMP:20261222T000307Z
-DTSTART;TZID=America/Denver:20261124T180000
-DTEND;TZID=America/Denver:20261124T193000
-SUMMARY:Roy Planning Commission: Planning Commission
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11248
- 69.html\nagenda: https://www.utah.gov/pmn/files/1519939.pdf\nFrom the Web
- er County Hive public meetings calendar: https://weber-county-hive.github
- .io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1124869.html
 END:VEVENT
 END:VCALENDAR

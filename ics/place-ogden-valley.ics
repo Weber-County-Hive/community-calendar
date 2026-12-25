@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1130731@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL MEETING 
@@ -22,7 +22,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130731.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130729@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261214T140000
 DTEND;TZID=America/Denver:20261214T153000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
@@ -35,7 +35,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130729.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128969@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261207T140000
 DTEND;TZID=America/Denver:20261207T153000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
@@ -49,7 +49,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128969.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126927@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261201T180000
 DTEND;TZID=America/Denver:20261201T193000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL MEETING 
@@ -63,7 +63,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126927.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126735@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261130T140000
 DTEND;TZID=America/Denver:20261130T153000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
@@ -76,24 +76,8 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11267
 URL:https://www.utah.gov/pmn/sitemap/notice/1126735.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pmn-1125157@weber-county-hive
-DTSTAMP:20261224T024846Z
-DTSTART;TZID=America/Denver:20261124T180000
-DTEND;TZID=America/Denver:20261124T193000
-SUMMARY:Ogden Valley City Planning Commission: NOTICE FOR OGDEN VALLEY PLA
- NNING COMMISSION MEETING - November 24\, 2026\, pm
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11251
- 57.html\nrecording: https://www.utah.gov/pmn/files/1523957.m4a\npacket: h
- ttps://www.utah.gov/pmn/files/1520739.pdf\nminutes: https://www.utah.gov/
- pmn/files/1520741.pdf\nfile: https://www.utah.gov/pmn/files/1520743.pdf\n
- file: https://www.utah.gov/pmn/files/1520745.pdf\nFrom the Weber County H
- ive public meetings calendar: https://weber-county-hive.github.io/communi
- ty-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1125157.html
-END:VEVENT
-BEGIN:VEVENT
 UID:pmn-1131059@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden Valley Parks Service Area Board: OVPSA Board Meeting
@@ -104,7 +88,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131059.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129667@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden Valley Parks Service Area Board: NOTICE OF PUBLIC HEARING: O
@@ -117,7 +101,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129667.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126651@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261125T213000
 DTEND;TZID=America/Denver:20261125T230000
 SUMMARY:Ogden Valley Parks Service Area Board: Request for proposals OVPSA
@@ -130,7 +114,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126651.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124049@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Powder Mountain Water and Sewer Improvement District Board: PMWSID
@@ -150,7 +134,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124049.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130935@weber-county-hive
-DTSTAMP:20261224T024846Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261215T153000
 DTEND;TZID=America/Denver:20261215T170000
 SUMMARY:Powder Mountain Water and Sewer Improvement District Board: PMWSID
@@ -162,17 +146,5 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11309
  \nFrom the Weber County Hive public meetings calendar: https://weber-coun
  ty-hive.github.io/community-calendar/meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1130935.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1126192@weber-county-hive
-DTSTAMP:20261224T024846Z
-DTSTART;TZID=America/Denver:20261124T170000
-DTEND;TZID=America/Denver:20261124T183000
-SUMMARY:Powder Mountain Water and Sewer Improvement District Board: Notice
-  of Intent
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11261
- 92.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1126192.html
 END:VEVENT
 END:VCALENDAR

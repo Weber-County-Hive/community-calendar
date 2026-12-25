@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1132803@weber-county-hive
-DTSTAMP:20261223T164543Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20270101T000000
 DTEND;TZID=America/Denver:20270101T013000
 SUMMARY:North Ogden City Council: 2027 Annual Public Meeting Schedule
@@ -21,7 +21,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132803.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131963@weber-county-hive
-DTSTAMP:20261223T164543Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261222T180000
 DTEND;TZID=America/Denver:20261222T193000
 SUMMARY:North Ogden City Council: City Council Meeting - Amended
@@ -34,7 +34,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131963.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129605@weber-county-hive
-DTSTAMP:20261223T164543Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261217T180000
 DTEND;TZID=America/Denver:20261217T193000
 SUMMARY:North Ogden City Council: Audit Committee Meeting - Canceled
@@ -46,7 +46,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129605.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130375@weber-county-hive
-DTSTAMP:20261223T164543Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261210T160000
 DTEND;TZID=America/Denver:20261210T173000
 SUMMARY:North Ogden City Council: RFP - 2027 Street Maintenance Project
@@ -59,7 +59,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130375.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127915@weber-county-hive
-DTSTAMP:20261223T164543Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261208T180000
 DTEND;TZID=America/Denver:20261208T193000
 SUMMARY:North Ogden City Council: City Council Meeting - CANCELED
@@ -71,7 +71,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127915.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129045@weber-county-hive
-DTSTAMP:20261223T164543Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261207T030000
 DTEND;TZID=America/Denver:20261207T043000
 SUMMARY:North Ogden City Council: RFQ - Advanced Metering Infrastructure (
@@ -85,7 +85,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129045.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125988@weber-county-hive
-DTSTAMP:20261223T164543Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261201T180000
 DTEND;TZID=America/Denver:20261201T193000
 SUMMARY:North Ogden City Council: City Council Work Session - Amended
@@ -97,21 +97,8 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11259
 URL:https://www.utah.gov/pmn/sitemap/notice/1125988.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pmn-1124913@weber-county-hive
-DTSTAMP:20261223T164543Z
-DTSTART;TZID=America/Denver:20261124T180000
-DTEND;TZID=America/Denver:20261124T193000
-SUMMARY:North Ogden City Council: City Council Meeting
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11249
- 13.html\nrecording: https://www.utah.gov/pmn/files/1523206.MP3\nminutes: 
- https://www.utah.gov/pmn/files/1537035.pdf\nagenda: https://www.utah.gov/
- pmn/files/1520059.pdf\nFrom the Weber County Hive public meetings calenda
- r: https://weber-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1124913.html
-END:VEVENT
-BEGIN:VEVENT
 UID:pmn-1130249@weber-county-hive
-DTSTAMP:20261223T164543Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:North Ogden Land Use Authority / Planning Commission: Planning Com
@@ -125,7 +112,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130249.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126429@weber-county-hive
-DTSTAMP:20261223T164543Z
+DTSTAMP:20261225T031432Z
 DTSTART;TZID=America/Denver:20261202T180000
 DTEND;TZID=America/Denver:20261202T193000
 SUMMARY:North Ogden Land Use Authority / Planning Commission: Planning Com
