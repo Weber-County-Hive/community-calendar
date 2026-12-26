@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1132689@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261223T180000
 DTEND;TZID=America/Denver:20261223T193000
 SUMMARY:West Haven Planning Commission: Cancelled Planning Commission Meet
@@ -21,7 +21,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132689.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125103@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20270106T180000
 DTEND;TZID=America/Denver:20270106T193000
 SUMMARY:West Haven City Council: Notice of Vacancy for the West Haven Spec
@@ -33,7 +33,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125103.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130783@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: City Council Meeting
@@ -46,7 +46,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130783.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128415@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Hearing-Filing Eminent Domain Acti
@@ -60,7 +60,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128415.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128421@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Hearing-Filing Eminent Domain Acti
@@ -73,7 +73,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128421.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130781@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Notice-Ordinance for 21 South Mast
@@ -86,7 +86,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130781.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128431@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:West Haven City Council: Public Hearing-Amendments for the Current
@@ -98,7 +98,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128431.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126565@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261202T180000
 DTEND;TZID=America/Denver:20261202T193000
 SUMMARY:West Haven City Council: Cancelled Meeting
@@ -109,7 +109,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126565.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131863@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261223T180000
 DTEND;TZID=America/Denver:20261223T193000
 SUMMARY:West Haven Planning Commission: Planning Commission Meeting - Canc
@@ -122,7 +122,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131863.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126439@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261209T180000
 DTEND;TZID=America/Denver:20261209T193000
 SUMMARY:West Haven Planning Commission: Public Hearing - Rezone from C-2 t
@@ -135,7 +135,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126439.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1116101@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261209T180000
 DTEND;TZID=America/Denver:20261209T193000
 SUMMARY:West Haven Planning Commission: Public Hearing - 2nd Amendment to 
@@ -148,7 +148,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1116101.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128445@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261209T180000
 DTEND;TZID=America/Denver:20261209T193000
 SUMMARY:West Haven Planning Commission: Planning Commission Meeting
@@ -160,21 +160,8 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11284
 URL:https://www.utah.gov/pmn/sitemap/notice/1128445.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pmn-1125115@weber-county-hive
-DTSTAMP:20261222T205448Z
-DTSTART;TZID=America/Denver:20261125T180000
-DTEND;TZID=America/Denver:20261125T193000
-SUMMARY:West Haven Planning Commission: Planning Commission Meeting - Canc
- elled
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11251
- 15.html\nagenda: https://www.utah.gov/pmn/files/1520593.pdf\nFrom the Web
- er County Hive public meetings calendar: https://weber-county-hive.github
- .io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1125115.html
-END:VEVENT
-BEGIN:VEVENT
 UID:pmn-1131999@weber-county-hive
-DTSTAMP:20261222T205448Z
+DTSTAMP:20261226T030955Z
 DTSTART;TZID=America/Denver:20261221T183000
 DTEND;TZID=America/Denver:20261221T200000
 SUMMARY:West Haven Special Service District Board: West Haven Special Serv
