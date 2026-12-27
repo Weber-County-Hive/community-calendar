@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1130047@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261227T005721Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Uintah City Council: City Council Agenda 12/15/2026
@@ -22,7 +22,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130047.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126967@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261227T005721Z
 DTSTART;TZID=America/Denver:20261201T180000
 DTEND;TZID=America/Denver:20261201T193000
 SUMMARY:Uintah City Council: Cancelled City Council Meeting 12/01/2026
@@ -33,7 +33,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126967.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126855@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261227T005721Z
 DTSTART;TZID=America/Denver:20261130T104500
 DTEND;TZID=America/Denver:20261130T121500
 SUMMARY:Uintah City Council: Public Notice Hearing on Ordinance 304-26 Nui
@@ -46,7 +46,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126855.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126064@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261227T005721Z
 DTSTART;TZID=America/Denver:20261203T180000
 DTEND;TZID=America/Denver:20261203T193000
 SUMMARY:Uintah Planning Commission: AGENDA 12.3.26
@@ -55,17 +55,5 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11260
  ber County Hive public meetings calendar: https://weber-county-hive.githu
  b.io/community-calendar/meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1126064.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1121911@weber-county-hive
-DTSTAMP:20261222T000307Z
-DTSTART;TZID=America/Denver:20261126T090000
-DTEND;TZID=America/Denver:20261126T103000
-SUMMARY:Uintah Planning Commission: Notice of Meeting Cancelation
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11219
- 11.html\nfile: https://www.utah.gov/pmn/files/1513423.docx\nFrom the Webe
- r County Hive public meetings calendar: https://weber-county-hive.github.
- io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1121911.html
 END:VEVENT
 END:VCALENDAR
