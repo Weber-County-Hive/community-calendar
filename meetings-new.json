@@ -1,9 +1,180 @@
 {
- "updated": "2026-12-28T09:59:20.449Z",
+ "updated": "2026-12-28T20:56:19.082Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
  "items": [
+  {
+   "group": "Cities",
+   "board": "North Ogden City Council",
+   "title": "Ordinance 2026-28: Chapter 10-8 Wildland Urban Interface",
+   "eventDate": "2026/12/22 09:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133061.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
+  {
+   "group": "Cities",
+   "board": "North Ogden City Council",
+   "title": "Ordinance 2026-27, 10-2-8 Residential Automatic Fire Sprinkler Systems",
+   "eventDate": "2026/12/22 09:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133059.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "2026-27 Fire Sprinklers.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537401.pdf",
+     "firstSeen": "2026-12-28T20:56:19.082Z"
+    }
+   ],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
+  {
+   "group": "Schools",
+   "board": "Board of Education, Ogden City School District",
+   "title": "Ogden School District Special Meeting",
+   "eventDate": "2027/01/05 05:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133127.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
+  {
+   "group": "MIDA",
+   "board": "MIDA Cormont PID",
+   "title": "NOTICE OF ANNUAL MEETING SCHEDULE FOR 2027",
+   "eventDate": "2027/01/01 12:01 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133073.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
+  {
+   "group": "MIDA",
+   "board": "MIDA Falcon Hill-DRC Committee",
+   "title": "NOTICE OF ANNUAL MEETING SCHEDULE FOR 2027",
+   "eventDate": "2027/01/01 12:01 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133069.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
+  {
+   "group": "MIDA",
+   "board": "MIDA Golf and Equestrian Center PID",
+   "title": "NOTICE OF ANNUAL MEETING SCHEDULE FOR 2027",
+   "eventDate": "2027/01/01 12:01 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133075.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
+  {
+   "group": "MIDA",
+   "board": "MIDA Jordanelle Marina Recreation Area PID",
+   "title": "NOTICE OF ANNUAL MEETING SCHEDULE FOR 2027",
+   "eventDate": "2027/01/01 12:01 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133077.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
+  {
+   "group": "MIDA",
+   "board": "MIDA Mountain Village PID",
+   "title": "NOTICE OF ANNUAL MEETING SCHEDULE FOR 2027",
+   "eventDate": "2027/01/01 12:01 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133083.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
+  {
+   "group": "State",
+   "board": "Division of Water Quality (DEQ)",
+   "title": "DIVISION OF WATER QUALITY UTAH DEPARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO RENEW A UPDES PERMIT - Ashley Valley Sewer Management Board",
+   "eventDate": "2026/12/28 11:55 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133107.html",
+   "what": [
+    "new notice",
+    "new file",
+    "new file",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "DWQ-2026-007767 PN Ashley Valley Permit No. UT0025348.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537461.pdf",
+     "firstSeen": "2026-12-28T20:56:19.082Z"
+    },
+    {
+     "name": "DWQ-2026-006991 DRAFT Permit PN Ashley Valley Permit No. UT0025348.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537463.pdf",
+     "firstSeen": "2026-12-28T20:56:19.082Z"
+    },
+    {
+     "name": "DWQ-2026-006995 DRAFT FS PN Ashley Valley Permit No. UT0025348.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537465.pdf",
+     "firstSeen": "2026-12-28T20:56:19.082Z"
+    }
+   ],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
+  {
+   "group": "State",
+   "board": "Drinking Water Board (DEQ)",
+   "title": "Categorical Exclusion Determination - Parowan City Culinary Water 6-Mile Spring Redevelopment Project",
+   "eventDate": "2026/12/28 02:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133129.html",
+   "what": [
+    "new notice",
+    "new file",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "23 - Parowan City 11010-3F3297 Spring Redevelopment Environmental Review Checklist.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537499.pdf",
+     "firstSeen": "2026-12-28T20:56:19.082Z"
+    },
+    {
+     "name": "25a - Parowan City Project #3F3297 Spring Redevelopment CatEx Public Notice - signed.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537501.pdf",
+     "firstSeen": "2026-12-28T20:56:19.082Z"
+    }
+   ],
+   "firstSeen": "2026-12-28T20:56:19.082Z"
+  },
   {
    "group": "Cities",
    "board": "Ogden Valley City Council",
@@ -31,11 +202,12 @@
   {
    "group": "County",
    "board": "Weber County Commission",
-   "title": "Weber County Commission Meeting",
+   "title": "AMENDED-Weber County Commission Meeting",
    "eventDate": "2026/12/29 10:00 AM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1132955.html",
    "what": [
-    "new notice"
+    "new notice",
+    "title or date changed"
    ],
    "newFiles": [],
    "firstSeen": "2026-12-24T23:07:18.491Z"

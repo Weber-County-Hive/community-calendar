@@ -8,8 +8,20 @@ X-WR-TIMEZONE:America/Denver
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:pmn-1133127@weber-county-hive
+DTSTAMP:20261228T205619Z
+DTSTART;TZID=America/Denver:20270105T170000
+DTEND;TZID=America/Denver:20270105T183000
+SUMMARY:Board of Education\, Ogden City School District: Ogden School Dist
+ rict Special Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11331
+ 27.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1133127.html
+END:VEVENT
+BEGIN:VEVENT
 UID:pmn-1132843@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20270106T170000
 DTEND;TZID=America/Denver:20270106T183000
 SUMMARY:Ogden City Planning Commission: Public Notice
@@ -21,7 +33,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132843.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129319@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -34,7 +46,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129319.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126092@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -47,7 +59,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126092.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129325@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -60,7 +72,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129325.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129331@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -73,7 +85,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129331.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130385@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261215T160000
 DTEND;TZID=America/Denver:20261215T173000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Meeting A
@@ -86,7 +98,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130385.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130517@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261211T112600
 DTEND;TZID=America/Denver:20261211T125600
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -99,7 +111,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130517.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128119@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261208T170000
 DTEND;TZID=America/Denver:20261208T183000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Meeting A
@@ -112,7 +124,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128119.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127991@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261203T093600
 DTEND;TZID=America/Denver:20261203T110600
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -125,7 +137,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127991.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127979@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261203T092400
 DTEND;TZID=America/Denver:20261203T105400
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public No
@@ -138,7 +150,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127979.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125749@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261201T180000
 DTEND;TZID=America/Denver:20261201T193000
 SUMMARY:Ogden City Council / RDA / Municipal Building Authority: Public He
@@ -151,7 +163,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1125749.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130539@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261216T173000
 DTEND;TZID=America/Denver:20261216T190000
 SUMMARY:Ogden City Planning Commission: Meeting Agenda
@@ -163,7 +175,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130539.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126601@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261202T170000
 DTEND;TZID=America/Denver:20261202T183000
 SUMMARY:Ogden City Planning Commission: Meeting Agenda
@@ -175,7 +187,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126601.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124677@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261202T170000
 DTEND;TZID=America/Denver:20261202T183000
 SUMMARY:Ogden City Planning Commission: Public Notice
@@ -187,7 +199,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124677.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131401@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261228T205619Z
 DTSTART;TZID=America/Denver:20261217T173000
 DTEND;TZID=America/Denver:20261217T190000
 SUMMARY:Board of Education\, Ogden City School District: Ogden School Dist
