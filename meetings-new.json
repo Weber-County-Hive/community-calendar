@@ -1,9 +1,96 @@
 {
- "updated": "2026-12-28T20:56:19.082Z",
+ "updated": "2026-12-29T03:47:32.435Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
  "items": [
+  {
+   "group": "Cities",
+   "board": "Pleasant View Planning Commission",
+   "title": "Planning Commission Meeting",
+   "eventDate": "2027/01/07 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133199.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "Notice for 1.7.26.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537575.pdf",
+     "firstSeen": "2026-12-29T03:47:32.435Z"
+    }
+   ],
+   "firstSeen": "2026-12-29T03:47:32.435Z"
+  },
+  {
+   "group": "Cities",
+   "board": "Uintah City Council",
+   "title": "Annual Notice of Public Meetings 2027",
+   "eventDate": "2026/12/28 02:45 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133143.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "Notice of Public Meetings 2027.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537527.pdf",
+     "firstSeen": "2026-12-29T03:47:32.435Z"
+    }
+   ],
+   "firstSeen": "2026-12-29T03:47:32.435Z"
+  },
+  {
+   "group": "State",
+   "board": "Division of Water Quality (DEQ)",
+   "title": "DIVISION OF WATER QUALITY UTAH DEPARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO MODIFY AND ISSUE A UPDES PERMIT NOTICE OF EXTENSION TO COMMENT PERIOD- SOUTH VALLEY WATER RECLAMATION FACILITY",
+   "eventDate": "2026/12/28 02:15 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133137.html",
+   "what": [
+    "new notice",
+    "new file",
+    "new file",
+    "new file",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "DWQ-2026-007850 Public Notice- Public Notice Extension Draft Permit South Valley.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537517.pdf",
+     "firstSeen": "2026-12-29T03:47:32.435Z"
+    },
+    {
+     "name": "DWQ-2026-007848 Draft Permit- Public Notice Extension Draft Permit South Valley.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537519.pdf",
+     "firstSeen": "2026-12-29T03:47:32.435Z"
+    },
+    {
+     "name": "DWQ-2026-007847 Draft FSSOB- Public Notice Extension Draft Permit South Valley.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537521.pdf",
+     "firstSeen": "2026-12-29T03:47:32.435Z"
+    },
+    {
+     "name": "DWQ-2026-001754 Application- Public Notice Extension Draft Permit South Valley.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1537523.pdf",
+     "firstSeen": "2026-12-29T03:47:32.435Z"
+    }
+   ],
+   "firstSeen": "2026-12-29T03:47:32.435Z"
+  },
   {
    "group": "Cities",
    "board": "North Ogden City Council",

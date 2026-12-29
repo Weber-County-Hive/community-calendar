@@ -8,8 +8,25 @@ X-WR-TIMEZONE:America/Denver
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:pmn-1133137@weber-county-hive
+DTSTAMP:20261229T034732Z
+DTSTART;TZID=America/Denver:20261228T141500
+DTEND;TZID=America/Denver:20261228T154500
+SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
+ PARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF INTENT TO MODIFY AND I
+ SSUE A UPDES PERMIT NOTICE OF EXTENSION TO COMMENT PERIOD- SOUTH VALLEY W
+ ATER RECLAMATION FACILITY
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11331
+ 37.html\nfile: https://www.utah.gov/pmn/files/1537517.pdf\nfile: https://
+ www.utah.gov/pmn/files/1537519.pdf\nfile: https://www.utah.gov/pmn/files/
+ 1537521.pdf\nfile: https://www.utah.gov/pmn/files/1537523.pdf\nFrom the W
+ eber County Hive public meetings calendar: https://weber-county-hive.gith
+ ub.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1133137.html
+END:VEVENT
+BEGIN:VEVENT
 UID:pmn-1133107@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261228T115500
 DTEND;TZID=America/Denver:20261228T132500
 SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
@@ -24,7 +41,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1133107.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1133129@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261228T140000
 DTEND;TZID=America/Denver:20261228T153000
 SUMMARY:Drinking Water Board (DEQ): Categorical Exclusion Determination - 
@@ -38,7 +55,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1133129.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132865@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261223T123500
 DTEND;TZID=America/Denver:20261223T140500
 SUMMARY:Division of Water Quality (DEQ): PUBLIC NOTICE OF STIPULATION AND 
@@ -52,7 +69,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132865.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132047@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261218T100000
 DTEND;TZID=America/Denver:20261218T113000
 SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
@@ -68,7 +85,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132047.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131003@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261214T144500
 DTEND;TZID=America/Denver:20261214T161500
 SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
@@ -83,7 +100,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131003.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130671@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261211T154500
 DTEND;TZID=America/Denver:20261211T171500
 SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
@@ -98,7 +115,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130671.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129855@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261209T110000
 DTEND;TZID=America/Denver:20261209T123000
 SUMMARY:Division of Water Quality (DEQ): Division of Water Quality Utah De
@@ -113,7 +130,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129855.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127145@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261201T090000
 DTEND;TZID=America/Denver:20261201T103000
 SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
@@ -128,7 +145,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127145.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127029@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261130T155000
 DTEND;TZID=America/Denver:20261130T172000
 SUMMARY:Division of Water Quality (DEQ): DIVISION OF WATER QUALITY UTAH DE
@@ -144,7 +161,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127029.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129589@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20270105T130000
 DTEND;TZID=America/Denver:20270105T143000
 SUMMARY:Drinking Water Board (DEQ): Drinking Water Board Meeting
@@ -155,7 +172,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129589.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131579@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261217T130000
 DTEND;TZID=America/Denver:20261217T143000
 SUMMARY:Great Salt Lake Preservation Board (DNR): Great Salt Lake Preserva
@@ -168,7 +185,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131579.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127953@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261208T090000
 DTEND;TZID=America/Denver:20261208T103000
 SUMMARY:Great Salt Lake Technical Team (DNR): Great Salt Lake Technical Te
@@ -181,7 +198,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127953.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132055@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261228T103000
 DTEND;TZID=America/Denver:20261228T120000
 SUMMARY:Utah Inland Port Authority Board: Utah Inland Port Authority (UIPA
@@ -197,7 +214,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132055.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1125345@weber-county-hive
-DTSTAMP:20261228T205619Z
+DTSTAMP:20261229T034732Z
 DTSTART;TZID=America/Denver:20261201T090000
 DTEND;TZID=America/Denver:20261201T103000
 SUMMARY:Utah Inland Port Authority Board: Utah Inland Port Authority (UIPA
