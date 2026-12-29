@@ -1,9 +1,54 @@
 {
- "updated": "2026-12-29T12:52:24.983Z",
+ "updated": "2026-12-29T20:52:56.137Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
  "items": [
+  {
+   "group": "Cities",
+   "board": "Washington Terrace City Council",
+   "title": "Notice of 2027 Annual Meeting Schedule",
+   "eventDate": "2027/01/01 12:00 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133295.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-29T20:52:56.137Z"
+  },
+  {
+   "group": "Cities",
+   "board": "Washington Terrace Planning Commission",
+   "title": "Notice of 2027 Annual Meeting Schedule",
+   "eventDate": "2027/01/01 12:00 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133297.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-29T20:52:56.137Z"
+  },
+  {
+   "group": "MIDA",
+   "board": "MIDA Falcon Hill-DRC Committee",
+   "title": "Falcon Hill Development Review Committee Meeting",
+   "eventDate": "2027/01/05 11:00 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133261.html",
+   "what": [
+    "new notice",
+    "new packet"
+   ],
+   "newFiles": [
+    {
+     "name": "01.05.2027 - Falcon Hill Development Review Committee Meeting Packet.pdf",
+     "label": "Public Information Handout",
+     "kind": "packet",
+     "url": "https://www.utah.gov/pmn/files/1537675.pdf",
+     "firstSeen": "2026-12-29T20:52:56.137Z"
+    }
+   ],
+   "firstSeen": "2026-12-29T20:52:56.137Z"
+  },
   {
    "group": "Cities",
    "board": "Pleasant View Planning Commission",
@@ -413,9 +458,7 @@
    "eventDate": "2026/12/22 06:00 PM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1131963.html",
    "what": [
-    "title or date changed",
-    "new recording",
-    "new agenda"
+    "new recording"
    ],
    "newFiles": [
     {
@@ -424,13 +467,6 @@
      "kind": "recording",
      "url": "https://www.utah.gov/pmn/files/1537023.MP3",
      "firstSeen": "2026-12-23T16:45:43.134Z"
-    },
-    {
-     "name": "CC122226 Agenda Amendedpdf.pdf",
-     "label": "Public Information Handout",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/files/1536545.pdf",
-     "firstSeen": "2026-12-22T15:08:45.503Z"
     }
    ],
    "firstSeen": "2026-12-13T23:45:52.883Z"
@@ -585,16 +621,44 @@
   },
   {
    "group": "State",
+   "board": "Drinking Water Board (DEQ)",
+   "title": "Drinking Water Board Meeting",
+   "eventDate": "2027/01/05 01:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1129589.html",
+   "what": [
+    "new packet"
+   ],
+   "newFiles": [
+    {
+     "name": "01.05.27 DWB Packet - FINAL.pdf",
+     "label": "Public Information Handout",
+     "kind": "packet",
+     "url": "https://www.utah.gov/pmn/files/1537617.pdf",
+     "firstSeen": "2026-12-29T20:52:56.137Z"
+    }
+   ],
+   "firstSeen": "2026-12-13T23:45:52.883Z"
+  },
+  {
+   "group": "State",
    "board": "Utah Inland Port Authority Board",
    "title": "Utah Inland Port Authority (UIPA) Board Meeting",
    "eventDate": "2026/12/28 10:30 AM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1132055.html",
    "what": [
+    "new recording",
     "new minutes",
     "new file",
     "new file"
    ],
    "newFiles": [
+    {
+     "name": "AUDIO UIPA Board Meeting December 28, 2026.mp3",
+     "label": "Audio Recording",
+     "kind": "recording",
+     "url": "https://www.utah.gov/pmn/files/1537619.mp3",
+     "firstSeen": "2026-12-29T20:52:56.137Z"
+    },
     {
      "name": "DRAFT Dec 1, 2026 UIPA Board Meeting Minutes (updated 12.22.2026).pdf",
      "label": "Meeting Minutes",
