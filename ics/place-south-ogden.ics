@@ -8,8 +8,19 @@ X-WR-TIMEZONE:America/Denver
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:pmn-1133459@weber-county-hive
+DTSTAMP:20261230T235022Z
+DTSTART;TZID=America/Denver:20270114T181500
+DTEND;TZID=America/Denver:20270114T194500
+SUMMARY:South Ogden Planning Commission: January 14\, 2027 Public Hearing
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11334
+ 59.html\nFrom the Weber County Hive public meetings calendar: https://web
+ er-county-hive.github.io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1133459.html
+END:VEVENT
+BEGIN:VEVENT
 UID:pmn-1130677@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261230T235022Z
 DTSTART;TZID=America/Denver:20261215T170000
 DTEND;TZID=America/Denver:20261215T183000
 SUMMARY:South Ogden City Council: December 15\, 2026 City Council Work Ses
@@ -23,7 +34,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130677.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127663@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261230T235022Z
 DTSTART;TZID=America/Denver:20261202T121200
 DTEND;TZID=America/Denver:20261202T134200
 SUMMARY:South Ogden City Council: Notice of Adoption of Ordinance 26-09
@@ -35,7 +46,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1127663.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126547@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261230T235022Z
 DTSTART;TZID=America/Denver:20261201T170000
 DTEND;TZID=America/Denver:20261201T183000
 SUMMARY:South Ogden City Council: December 1\, 2026 City Council Meeting
@@ -49,7 +60,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126547.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129301@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261230T235022Z
 DTSTART;TZID=America/Denver:20261210T173000
 DTEND;TZID=America/Denver:20261210T190000
 SUMMARY:South Ogden Planning Commission: December 10\, 2026 Planning Commi
@@ -63,7 +74,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1129301.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126969@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261230T235022Z
 DTSTART;TZID=America/Denver:20261203T173000
 DTEND;TZID=America/Denver:20261203T190000
 SUMMARY:South Ogden Planning Commission: December 3\, 2026 Planning Commis

@@ -1,9 +1,125 @@
 {
- "updated": "2026-12-30T17:49:55.469Z",
+ "updated": "2026-12-30T23:50:22.889Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
  "items": [
+  {
+   "group": "Cities",
+   "board": "Roy City Council",
+   "title": "January 5, 2027 City Council Meeting",
+   "eventDate": "2027/01/05 05:30 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133471.html",
+   "what": [
+    "new notice",
+    "new agenda"
+   ],
+   "newFiles": [
+    {
+     "name": "January 5, 2027 Roy City Council Meeting Agenda and Packet.pdf",
+     "label": "Public Information Handout",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/files/1538017.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
+    }
+   ],
+   "firstSeen": "2026-12-30T23:50:22.889Z"
+  },
+  {
+   "group": "Cities",
+   "board": "South Ogden Planning Commission",
+   "title": "January 14, 2027 Public Hearing",
+   "eventDate": "2027/01/14 06:15 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133459.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-30T23:50:22.889Z"
+  },
+  {
+   "group": "Cities",
+   "board": "West Haven City Council",
+   "title": "City Council Meeting",
+   "eventDate": "2027/01/06 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133581.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "01-06-2027.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1538179.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
+    }
+   ],
+   "firstSeen": "2026-12-30T23:50:22.889Z"
+  },
+  {
+   "group": "Cities",
+   "board": "West Haven City Council",
+   "title": "Bid-2775 S Storm Drain Project",
+   "eventDate": "2027/01/04 08:00 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133497.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-30T23:50:22.889Z"
+  },
+  {
+   "group": "Cities",
+   "board": "West Haven City Council",
+   "title": "Annual Meeting Schedule",
+   "eventDate": "2027/01/01 08:00 AM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133589.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "49-26.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1538187.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
+    }
+   ],
+   "firstSeen": "2026-12-30T23:50:22.889Z"
+  },
+  {
+   "group": "State",
+   "board": "Division of Water Quality (DEQ)",
+   "title": "DIVISION OF WATER QUALITY UTAH DEPARTMENT OF ENVIRONMENTAL QUALITY PUBLIC NOTICE OF THE UTAH LAKE WATER QUALITY STUDY TECHNICAL SUPPORT DOCUMENT FOR NUTRIENT TARGET DEVELOPMENT",
+   "eventDate": "2026/12/30 02:35 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133555.html",
+   "what": [
+    "new notice",
+    "new file",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "DWQ-2026-007997 Public Notice- Utah Lake Water Quality Study.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1538133.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
+    },
+    {
+     "name": "DWQ-2026-004831 Study- Utah Lake Water Quality Study.pdf",
+     "label": "Other",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1538135.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
+    }
+   ],
+   "firstSeen": "2026-12-30T23:50:22.889Z"
+  },
   {
    "group": "Cities",
    "board": "Roy Planning Commission",
@@ -32,9 +148,18 @@
    "eventDate": "2027/01/05 05:00 PM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1133375.html",
    "what": [
-    "new notice"
+    "new notice",
+    "new packet"
    ],
-   "newFiles": [],
+   "newFiles": [
+    {
+     "name": "CC PACKET 01-05-27.pdf",
+     "label": "Other",
+     "kind": "packet",
+     "url": "https://www.utah.gov/pmn/files/1538215.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
+    }
+   ],
    "firstSeen": "2026-12-30T17:49:55.469Z"
   },
   {
@@ -52,8 +177,8 @@
      "name": "2027-WCPC January 5_Agenda.pdf",
      "label": "Public Information Handout",
      "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/files/1537753.pdf",
-     "firstSeen": "2026-12-30T01:58:48.960Z"
+     "url": "https://www.utah.gov/pmn/files/1537943.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
     }
    ],
    "firstSeen": "2026-12-30T01:58:48.960Z"
@@ -412,70 +537,60 @@
   },
   {
    "group": "Cities",
-   "board": "Ogden City Planning Commission",
-   "title": "Public Notice",
-   "eventDate": "2027/01/06 05:00 PM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1132843.html",
+   "board": "Pleasant View City Council",
+   "title": "City Council",
+   "eventDate": "2026/11/10 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1121297.html",
    "what": [
-    "new notice",
-    "new file"
+    "new minutes"
    ],
    "newFiles": [
     {
-     "name": "Public Notice for Recorders (005).pdf",
-     "label": "Other",
-     "kind": "file",
-     "url": "https://www.utah.gov/pmn/files/1537149.pdf",
-     "firstSeen": "2026-12-23T22:00:05.047Z"
+     "name": "cc-2026-November 10-Rise Recovery vs Westview Homeowners Appeal Decision.pdf",
+     "label": "Meeting Minutes",
+     "kind": "minutes",
+     "url": "https://www.utah.gov/pmn/files/1538189.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
     }
    ],
-   "firstSeen": "2026-12-23T22:00:05.047Z"
-  },
-  {
-   "group": "State",
-   "board": "Division of Water Quality (DEQ)",
-   "title": "PUBLIC NOTICE OF STIPULATION AND CONSENT ORDER, RAMDAS JI HYRUM, LLC, DOCKET NO. I25-02",
-   "eventDate": "2026/12/23 12:35 PM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1132865.html",
-   "what": [
-    "new notice",
-    "new file",
-    "new file"
-   ],
-   "newFiles": [
-    {
-     "name": "DWQ-2026-007960 PN SCO Ramdas JI Hyrum, LLC.pdf",
-     "label": "Other",
-     "kind": "file",
-     "url": "https://www.utah.gov/pmn/files/1537177.pdf",
-     "firstSeen": "2026-12-23T22:00:05.047Z"
-    },
-    {
-     "name": "DWQ-2026-007962 Partially Signed SCO PN Ramdas JI Hyrum, LLC.pdf",
-     "label": "Other",
-     "kind": "file",
-     "url": "https://www.utah.gov/pmn/files/1537179.pdf",
-     "firstSeen": "2026-12-23T22:00:05.047Z"
-    }
-   ],
-   "firstSeen": "2026-12-23T22:00:05.047Z"
+   "firstSeen": "2026-12-13T23:45:52.883Z"
   },
   {
    "group": "Cities",
-   "board": "Pleasant View City Council",
-   "title": "City Council",
-   "eventDate": "2026/12/08 06:00 PM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1121689.html",
+   "board": "Roy City Council",
+   "title": "December 15, 2026 City Council Meeting",
+   "eventDate": "2026/12/15 05:30 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1130411.html",
    "what": [
-    "new packet"
+    "new minutes"
    ],
    "newFiles": [
     {
-     "name": "December 8-city council packet (6)-financials.pdf",
-     "label": "Public Information Handout",
-     "kind": "packet",
-     "url": "https://www.utah.gov/pmn/files/1537209.pdf",
-     "firstSeen": "2026-12-23T22:00:05.047Z"
+     "name": "December 15, 2026 Roy City Council Meeting Minute DRAFT.pdf",
+     "label": "Meeting Minutes",
+     "kind": "minutes",
+     "url": "https://www.utah.gov/pmn/files/1537901.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
+    }
+   ],
+   "firstSeen": "2026-12-13T23:45:52.883Z"
+  },
+  {
+   "group": "Cities",
+   "board": "Roy City Council",
+   "title": "November 17, 2026 Roy City Council Meeting",
+   "eventDate": "2026/11/17 05:30 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1123013.html",
+   "what": [
+    "new minutes"
+   ],
+   "newFiles": [
+    {
+     "name": "November 17, 2026 Roy City Council Meeting Minutes DRAFT.pdf",
+     "label": "Meeting Minutes",
+     "kind": "minutes",
+     "url": "https://www.utah.gov/pmn/files/1537899.pdf",
+     "firstSeen": "2026-12-30T23:50:22.889Z"
     }
    ],
    "firstSeen": "2026-12-13T23:45:52.883Z"
