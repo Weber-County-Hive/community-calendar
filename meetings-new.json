@@ -1,9 +1,30 @@
 {
- "updated": "2026-12-29T20:52:56.137Z",
+ "updated": "2026-12-30T01:58:48.960Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
  "items": [
+  {
+   "group": "County",
+   "board": "Weber County Planning Division (incl. Ogden Valley & Western Weber planning commissions)",
+   "title": "Weber County Planning Commission - January 5, 2027",
+   "eventDate": "2027/01/05 05:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133309.html",
+   "what": [
+    "new notice",
+    "new agenda"
+   ],
+   "newFiles": [
+    {
+     "name": "2027-WCPC January 5_Agenda.pdf",
+     "label": "Public Information Handout",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/files/1537753.pdf",
+     "firstSeen": "2026-12-30T01:58:48.960Z"
+    }
+   ],
+   "firstSeen": "2026-12-30T01:58:48.960Z"
+  },
   {
    "group": "Cities",
    "board": "Washington Terrace City Council",
@@ -441,18 +462,6 @@
   },
   {
    "group": "Cities",
-   "board": "West Haven Planning Commission",
-   "title": "Cancelled Planning Commission Meeting",
-   "eventDate": "2026/12/23 06:00 PM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1132689.html",
-   "what": [
-    "new notice"
-   ],
-   "newFiles": [],
-   "firstSeen": "2026-12-22T20:54:48.964Z"
-  },
-  {
-   "group": "Cities",
    "board": "North Ogden City Council",
    "title": "City Council Meeting - Amended",
    "eventDate": "2026/12/22 06:00 PM",
@@ -532,94 +541,6 @@
    "firstSeen": "2026-12-13T23:45:52.883Z"
   },
   {
-   "group": "Cities",
-   "board": "West Haven City Council",
-   "title": "City Council Meeting",
-   "eventDate": "2026/12/16 06:00 PM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1130783.html",
-   "what": [
-    "new recording"
-   ],
-   "newFiles": [
-    {
-     "name": "CC 12-16-2026.m4a",
-     "label": "Audio Recording",
-     "kind": "recording",
-     "url": "https://www.utah.gov/pmn/files/1536649.m4a",
-     "firstSeen": "2026-12-22T20:54:48.964Z"
-    }
-   ],
-   "firstSeen": "2026-12-13T23:45:52.883Z"
-  },
-  {
-   "group": "Cities",
-   "board": "West Haven City Council",
-   "title": "City Council Meeting",
-   "eventDate": "2026/11/18 06:00 PM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123092.html",
-   "what": [
-    "new minutes"
-   ],
-   "newFiles": [
-    {
-     "name": "11-18-2026 Council Minutes.pdf",
-     "label": "Meeting Minutes",
-     "kind": "minutes",
-     "url": "https://www.utah.gov/pmn/files/1536651.pdf",
-     "firstSeen": "2026-12-22T20:54:48.964Z"
-    }
-   ],
-   "firstSeen": "2026-12-13T23:45:52.883Z"
-  },
-  {
-   "group": "Districts",
-   "board": "West Haven Special Service District Board",
-   "title": "West Haven Special Service District Board Meeting",
-   "eventDate": "2026/12/21 06:30 PM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1131999.html",
-   "what": [
-    "new recording",
-    "new recording"
-   ],
-   "newFiles": [
-    {
-     "name": "12-21-26 Part 1 Audio.m4a",
-     "label": "Audio Recording",
-     "kind": "recording",
-     "url": "https://www.utah.gov/pmn/files/1536769.m4a",
-     "firstSeen": "2026-12-22T20:54:48.964Z"
-    },
-    {
-     "name": "12-21-26 Part 2 Audio.m4a",
-     "label": "Audio Recording",
-     "kind": "recording",
-     "url": "https://www.utah.gov/pmn/files/1536771.m4a",
-     "firstSeen": "2026-12-22T20:54:48.964Z"
-    }
-   ],
-   "firstSeen": "2026-12-13T23:45:52.883Z"
-  },
-  {
-   "group": "Districts",
-   "board": "West Haven Special Service District Board",
-   "title": "West Haven Special Service District Board Meeting",
-   "eventDate": "2026/11/16 06:30 PM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1123110.html",
-   "what": [
-    "new minutes"
-   ],
-   "newFiles": [
-    {
-     "name": "11-16-26 Minutes.pdf",
-     "label": "Meeting Minutes",
-     "kind": "minutes",
-     "url": "https://www.utah.gov/pmn/files/1536767.pdf",
-     "firstSeen": "2026-12-22T20:54:48.964Z"
-    }
-   ],
-   "firstSeen": "2026-12-13T23:45:52.883Z"
-  },
-  {
    "group": "State",
    "board": "Drinking Water Board (DEQ)",
    "title": "Drinking Water Board Meeting",
@@ -646,10 +567,7 @@
    "eventDate": "2026/12/28 10:30 AM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1132055.html",
    "what": [
-    "new recording",
-    "new minutes",
-    "new file",
-    "new file"
+    "new recording"
    ],
    "newFiles": [
     {
@@ -658,47 +576,6 @@
      "kind": "recording",
      "url": "https://www.utah.gov/pmn/files/1537619.mp3",
      "firstSeen": "2026-12-29T20:52:56.137Z"
-    },
-    {
-     "name": "DRAFT Dec 1, 2026 UIPA Board Meeting Minutes (updated 12.22.2026).pdf",
-     "label": "Meeting Minutes",
-     "kind": "minutes",
-     "url": "https://www.utah.gov/pmn/files/1536855.pdf",
-     "firstSeen": "2026-12-23T01:30:04.134Z"
-    },
-    {
-     "name": "Google Incentive presentation DEC 2026.pdf",
-     "label": "Public Information Handout",
-     "kind": "file",
-     "url": "https://www.utah.gov/pmn/files/1536789.pdf",
-     "firstSeen": "2026-12-22T20:54:48.964Z"
-    },
-    {
-     "name": "Resolution 2026-55 Regarding Google Incentive for Use of Tax Increment Final.pdf",
-     "label": "Public Information Handout",
-     "kind": "file",
-     "url": "https://www.utah.gov/pmn/files/1536925.pdf",
-     "firstSeen": "2026-12-23T01:30:04.134Z"
-    }
-   ],
-   "firstSeen": "2026-12-13T23:45:52.883Z"
-  },
-  {
-   "group": "State",
-   "board": "Utah Inland Port Authority Board",
-   "title": "Utah Inland Port Authority (UIPA) Board Meeting",
-   "eventDate": "2026/12/01 09:00 AM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1125345.html",
-   "what": [
-    "new minutes"
-   ],
-   "newFiles": [
-    {
-     "name": "DRAFT Dec 1, 2026 UIPA Board Meeting Minutes (updated 12.22.2026).pdf",
-     "label": "Meeting Minutes",
-     "kind": "minutes",
-     "url": "https://www.utah.gov/pmn/files/1536857.pdf",
-     "firstSeen": "2026-12-23T01:30:04.134Z"
     }
    ],
    "firstSeen": "2026-12-13T23:45:52.883Z"
