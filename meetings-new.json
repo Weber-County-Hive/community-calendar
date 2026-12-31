@@ -1,9 +1,93 @@
 {
- "updated": "2026-12-30T23:50:22.889Z",
+ "updated": "2026-12-31T04:59:03.237Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
  "items": [
+  {
+   "group": "Cities",
+   "board": "West Haven Planning Commission",
+   "title": "Public Notice - Update to the C-1, C-2, C-3 Zones Uses §157.294",
+   "eventDate": "2027/01/13 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133643.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "01-13-27 Public Notice-Zone Update C-1, C-2, C-3 Zone Uses.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1538245.pdf",
+     "firstSeen": "2026-12-31T04:59:03.237Z"
+    }
+   ],
+   "firstSeen": "2026-12-31T04:59:03.237Z"
+  },
+  {
+   "group": "Cities",
+   "board": "West Haven Planning Commission",
+   "title": "Public Hearing - Update to the Subdivision Regulations: §156.003 and §156.055; Definitions §157.004; R-3 Zone Standards: §157.080-§157.086 (§157-089 with new sections); and Design Review Standards: §157.733",
+   "eventDate": "2027/01/13 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133641.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "01-13-27 Public Notice-Update to Subdivision Regulations.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1538241.pdf",
+     "firstSeen": "2026-12-31T04:59:03.237Z"
+    }
+   ],
+   "firstSeen": "2026-12-31T04:59:03.237Z"
+  },
+  {
+   "group": "Cities",
+   "board": "West Haven Planning Commission",
+   "title": "Public Hearing - Rezone from Mixed Use to C-3 Located at 2067 S 1625 W",
+   "eventDate": "2027/01/13 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133639.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "01-13-27 Mixed Use to C-3 Zone Change Notice - Amended.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1538239.pdf",
+     "firstSeen": "2026-12-31T04:59:03.237Z"
+    }
+   ],
+   "firstSeen": "2026-12-31T04:59:03.237Z"
+  },
+  {
+   "group": "Cities",
+   "board": "West Haven Planning Commission",
+   "title": "Public Hearing - 4th Amendment to the Staker Farms Master Development Agreement",
+   "eventDate": "2027/01/13 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133637.html",
+   "what": [
+    "new notice",
+    "new file"
+   ],
+   "newFiles": [
+    {
+     "name": "01-13-27 4th Amendment to Staker Farms MDA Public Hearing.pdf",
+     "label": "Public Information Handout",
+     "kind": "file",
+     "url": "https://www.utah.gov/pmn/files/1538237.pdf",
+     "firstSeen": "2026-12-31T04:59:03.237Z"
+    }
+   ],
+   "firstSeen": "2026-12-31T04:59:03.237Z"
+  },
   {
    "group": "Cities",
    "board": "Roy City Council",

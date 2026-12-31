@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1133261@weber-county-hive
-DTSTAMP:20261229T205256Z
+DTSTAMP:20261231T045903Z
 DTSTART;TZID=America/Denver:20270105T110000
 DTEND;TZID=America/Denver:20270105T123000
 SUMMARY:MIDA Falcon Hill-DRC Committee: Falcon Hill Development Review Com
@@ -21,78 +21,8 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11332
 URL:https://www.utah.gov/pmn/sitemap/notice/1133261.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pmn-1133073@weber-county-hive
-DTSTAMP:20261229T205256Z
-DTSTART;TZID=America/Denver:20270101T000100
-DTEND;TZID=America/Denver:20270101T013100
-SUMMARY:MIDA Cormont PID: NOTICE OF ANNUAL MEETING SCHEDULE FOR 2027
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11330
- 73.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1133073.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1133069@weber-county-hive
-DTSTAMP:20261229T205256Z
-DTSTART;TZID=America/Denver:20270101T000100
-DTEND;TZID=America/Denver:20270101T013100
-SUMMARY:MIDA Falcon Hill-DRC Committee: NOTICE OF ANNUAL MEETING SCHEDULE 
- FOR 2027
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11330
- 69.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1133069.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1133075@weber-county-hive
-DTSTAMP:20261229T205256Z
-DTSTART;TZID=America/Denver:20270101T000100
-DTEND;TZID=America/Denver:20270101T013100
-SUMMARY:MIDA Golf and Equestrian Center PID: NOTICE OF ANNUAL MEETING SCHE
- DULE FOR 2027
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11330
- 75.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1133075.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1133077@weber-county-hive
-DTSTAMP:20261229T205256Z
-DTSTART;TZID=America/Denver:20270101T000100
-DTEND;TZID=America/Denver:20270101T013100
-SUMMARY:MIDA Jordanelle Marina Recreation Area PID: NOTICE OF ANNUAL MEETI
- NG SCHEDULE FOR 2027
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11330
- 77.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1133077.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1133083@weber-county-hive
-DTSTAMP:20261229T205256Z
-DTSTART;TZID=America/Denver:20270101T000100
-DTEND;TZID=America/Denver:20270101T013100
-SUMMARY:MIDA Mountain Village PID: NOTICE OF ANNUAL MEETING SCHEDULE FOR 2
- 027
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11330
- 83.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1133083.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1130865@weber-county-hive
-DTSTAMP:20261229T205256Z
-DTSTART;TZID=America/Denver:20270101T000100
-DTEND;TZID=America/Denver:20270101T013100
-SUMMARY:MIDA Board: NOTICE OF ANNUAL MEETING SCHEDULE FOR 2027
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11308
- 65.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1130865.html
-END:VEVENT
-BEGIN:VEVENT
 UID:pmn-1129759@weber-county-hive
-DTSTAMP:20261229T205256Z
+DTSTAMP:20261231T045903Z
 DTSTART;TZID=America/Denver:20261215T090000
 DTEND;TZID=America/Denver:20261215T103000
 SUMMARY:MIDA Board: MIDA Board Meeting
@@ -104,20 +34,8 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11297
 URL:https://www.utah.gov/pmn/sitemap/notice/1129759.html
 END:VEVENT
 BEGIN:VEVENT
-UID:pmn-1130873@weber-county-hive
-DTSTAMP:20261229T205256Z
-DTSTART;TZID=America/Denver:20270101T000100
-DTEND;TZID=America/Denver:20270101T013100
-SUMMARY:MIDA Military Recreation Facility-DRC Committee: NOTICE OF ANNUAL 
- MEETING SCHEDULE FOR 2027
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11308
- 73.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1130873.html
-END:VEVENT
-BEGIN:VEVENT
 UID:pmn-1124391@weber-county-hive
-DTSTAMP:20261229T205256Z
+DTSTAMP:20261231T045903Z
 DTSTART;TZID=America/Denver:20261202T140000
 DTEND;TZID=America/Denver:20261202T153000
 SUMMARY:MIDA Mountain Village PID: Notice of Bonds to be Issued
@@ -128,7 +46,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124391.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124397@weber-county-hive
-DTSTAMP:20261229T205256Z
+DTSTAMP:20261231T045903Z
 DTSTART;TZID=America/Denver:20261202T140000
 DTEND;TZID=America/Denver:20261202T153000
 SUMMARY:MIDA Mountain Village PID: Notice of Public Hearing
@@ -139,7 +57,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124397.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126441@weber-county-hive
-DTSTAMP:20261229T205256Z
+DTSTAMP:20261231T045903Z
 DTSTART;TZID=America/Denver:20261202T140000
 DTEND;TZID=America/Denver:20261202T153000
 SUMMARY:MIDA Mountain Village PID: MIDA Mountain Village Public Hearing
@@ -151,7 +69,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126441.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1127553@weber-county-hive
-DTSTAMP:20261229T205256Z
+DTSTAMP:20261231T045903Z
 DTSTART;TZID=America/Denver:20261202T140000
 DTEND;TZID=America/Denver:20261202T153000
 SUMMARY:MIDA Mountain Village PID: MIDA Mountain Village Public Hearing CA
