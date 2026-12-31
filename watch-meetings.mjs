@@ -138,7 +138,9 @@ const boardInfo = new Map(boards.map(b => [b.id, b]));
 const cutoff = (() => { const d = new Date(now.getTime() - 30 * 864e5); return d.getFullYear() + "/" + p2(d.getMonth() + 1) + "/" + p2(d.getDate()); })();
 // Yearly "meeting schedule" notices are posted with a stand-in date (often Jan 1). They are not meetings, so they stay off the calendar feeds.
 const isSchedule = i => /\b(meeting|board) schedule\b/i.test(i.title);
-const cal = items.filter(i => String(i.eventDate) >= cutoff && !isSchedule(i)).map(i => ({...i, ...(boardInfo.get(i.boardId) || {}), board: i.board}));
+// Two Washington Terrace town hall notices were posted with the year 2028; the city's own files are dated July 28, 2026.
+const wrongDate = new Set(["1094461", "1097089"]);
+const cal = items.filter(i => String(i.eventDate) >= cutoff && !isSchedule(i) && !wrongDate.has(String(i.noticeId))).map(i => ({...i, ...(boardInfo.get(i.boardId) || {}), board: i.board}));
 fs.mkdirSync("ics", {recursive: true});
 writeICS("ics/all.ics", "Public meetings: all watched boards (Weber County Hive)", cal);
 const groupBy = k => cal.reduce((m, i) => { (m[i[k]] = m[i[k]] || []).push(i); return m; }, {});
