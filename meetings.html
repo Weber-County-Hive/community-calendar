@@ -92,7 +92,7 @@ function draw(){
  subUpdate();}
 function start(all,boards){
  BOARDS=boards;const info=new Map(boards.map(b=>[b.id,b]));
- ITEMS=(all.items||[]).map(i=>({...i,...(info.get(i.boardId)||{}),board:i.board,title:i.title}));
+ ITEMS=(all.items||[]).filter(i=>!/\b(meeting|board) schedule\b/i.test(i.title)).map(i=>({...i,...(info.get(i.boardId)||{}),board:i.board,title:i.title}));
  $("#upd").textContent=new Date(all.updated).toLocaleString("en-US",{timeZone:"America/Denver",month:"short",day:"numeric",hour:"numeric",minute:"2-digit"});
  const places=[...new Set(boards.map(b=>b.place))].sort(),levels=[...new Set(boards.map(b=>b.level))];
  $("#place").innerHTML='<option value="">Every city and area</option>'+places.map(x=>'<option>'+esc(x)+'</option>').join("");
