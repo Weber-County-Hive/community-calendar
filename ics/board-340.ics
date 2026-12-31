@@ -8,8 +8,20 @@ X-WR-TIMEZONE:America/Denver
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:pmn-1133801@weber-county-hive
+DTSTAMP:20261231T215930Z
+DTSTART;TZID=America/Denver:20270106T170000
+DTEND;TZID=America/Denver:20270106T183000
+SUMMARY:Ogden City Planning Commission: Meeting Agenda
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11338
+ 01.html\nagenda: https://www.utah.gov/pmn/files/1538417.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1133801.html
+END:VEVENT
+BEGIN:VEVENT
 UID:pmn-1132843@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20270106T170000
 DTEND;TZID=America/Denver:20270106T183000
 SUMMARY:Ogden City Planning Commission: Public Notice
@@ -21,7 +33,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132843.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130539@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261216T173000
 DTEND;TZID=America/Denver:20261216T190000
 SUMMARY:Ogden City Planning Commission: Meeting Agenda
@@ -33,7 +45,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130539.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126601@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261202T170000
 DTEND;TZID=America/Denver:20261202T183000
 SUMMARY:Ogden City Planning Commission: Meeting Agenda
@@ -45,7 +57,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126601.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124677@weber-county-hive
-DTSTAMP:20261223T220005Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261202T170000
 DTEND;TZID=America/Denver:20261202T183000
 SUMMARY:Ogden City Planning Commission: Public Notice

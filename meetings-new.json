@@ -1,9 +1,129 @@
 {
- "updated": "2026-12-31T15:30:32.649Z",
+ "updated": "2026-12-31T21:59:30.787Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
  "items": [
+  {
+   "group": "County",
+   "board": "Weber County Commission",
+   "title": "Weber County Commission Meeting",
+   "eventDate": "2027/01/05 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133761.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-31T21:59:30.787Z"
+  },
+  {
+   "group": "Cities",
+   "board": "North Ogden City Council",
+   "title": "City Council Work Session",
+   "eventDate": "2027/01/05 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133735.html",
+   "what": [
+    "new notice",
+    "new agenda"
+   ],
+   "newFiles": [
+    {
+     "name": "CC010527 Agenda.pdf",
+     "label": "Public Information Handout",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/files/1538333.pdf",
+     "firstSeen": "2026-12-31T21:59:30.787Z"
+    }
+   ],
+   "firstSeen": "2026-12-31T21:59:30.787Z"
+  },
+  {
+   "group": "Cities",
+   "board": "North Ogden Land Use Authority / Planning Commission",
+   "title": "Planning Commission Meeting",
+   "eventDate": "2027/01/06 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133691.html",
+   "what": [
+    "new notice",
+    "new agenda"
+   ],
+   "newFiles": [
+    {
+     "name": "PC010627 Agenda.pdf",
+     "label": "Public Information Handout",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/files/1538301.pdf",
+     "firstSeen": "2026-12-31T21:59:30.787Z"
+    }
+   ],
+   "firstSeen": "2026-12-31T21:59:30.787Z"
+  },
+  {
+   "group": "Cities",
+   "board": "Ogden City Council / RDA / Municipal Building Authority",
+   "title": "Meeting Agenda and Information",
+   "eventDate": "2027/01/05 04:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133769.html",
+   "what": [
+    "new notice",
+    "new packet"
+   ],
+   "newFiles": [
+    {
+     "name": "01-05-27 Packet.pdf",
+     "label": "Other",
+     "kind": "packet",
+     "url": "https://www.utah.gov/pmn/files/1538381.pdf",
+     "firstSeen": "2026-12-31T21:59:30.787Z"
+    }
+   ],
+   "firstSeen": "2026-12-31T21:59:30.787Z"
+  },
+  {
+   "group": "Cities",
+   "board": "Ogden City Planning Commission",
+   "title": "Meeting Agenda",
+   "eventDate": "2027/01/06 05:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133801.html",
+   "what": [
+    "new notice",
+    "new agenda"
+   ],
+   "newFiles": [
+    {
+     "name": "PC Agenda 2027-0106.pdf",
+     "label": "Other",
+     "kind": "agenda",
+     "url": "https://www.utah.gov/pmn/files/1538417.pdf",
+     "firstSeen": "2026-12-31T21:59:30.787Z"
+    }
+   ],
+   "firstSeen": "2026-12-31T21:59:30.787Z"
+  },
+  {
+   "group": "Cities",
+   "board": "South Ogden City Council",
+   "title": "Cancellation - January 5, 2027 City Council Meeting",
+   "eventDate": "2027/01/05 06:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133817.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-31T21:59:30.787Z"
+  },
+  {
+   "group": "Cities",
+   "board": "South Ogden City Council",
+   "title": "January 5, 2027 Council Work Session",
+   "eventDate": "2027/01/05 05:00 PM",
+   "url": "https://www.utah.gov/pmn/sitemap/notice/1133843.html",
+   "what": [
+    "new notice"
+   ],
+   "newFiles": [],
+   "firstSeen": "2026-12-31T21:59:30.787Z"
+  },
   {
    "group": "Cities",
    "board": "West Haven Planning Commission",
@@ -250,19 +370,20 @@
    "group": "County",
    "board": "Weber County Planning Division (incl. Ogden Valley & Western Weber planning commissions)",
    "title": "Weber County Planning Commission - January 5, 2027",
-   "eventDate": "2027/01/05 05:00 PM",
+   "eventDate": "2027/01/05 04:30 PM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1133309.html",
    "what": [
     "new notice",
-    "new agenda"
+    "title or date changed",
+    "new packet"
    ],
    "newFiles": [
     {
-     "name": "2027-WCPC January 5_Agenda.pdf",
+     "name": "2027-WCPC January 5_Packet.pdf",
      "label": "Public Information Handout",
-     "kind": "agenda",
-     "url": "https://www.utah.gov/pmn/files/1537943.pdf",
-     "firstSeen": "2026-12-30T23:50:22.889Z"
+     "kind": "packet",
+     "url": "https://www.utah.gov/pmn/files/1538369.pdf",
+     "firstSeen": "2026-12-31T21:59:30.787Z"
     }
    ],
    "firstSeen": "2026-12-30T01:58:48.960Z"
@@ -608,18 +729,6 @@
    "firstSeen": "2026-12-24T23:07:18.491Z"
   },
   {
-   "group": "County",
-   "board": "Weber County Commission",
-   "title": "Public Notice of Vacancy for the Ogden Valley Park Service Area",
-   "eventDate": "2026/12/29 08:00 AM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1132939.html",
-   "what": [
-    "new notice"
-   ],
-   "newFiles": [],
-   "firstSeen": "2026-12-24T17:50:30.125Z"
-  },
-  {
    "group": "Cities",
    "board": "Pleasant View City Council",
    "title": "City Council",
@@ -706,7 +815,8 @@
    "eventDate": "2026/12/28 10:30 AM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1132055.html",
    "what": [
-    "new recording"
+    "new recording",
+    "new minutes"
    ],
    "newFiles": [
     {
@@ -715,6 +825,13 @@
      "kind": "recording",
      "url": "https://www.utah.gov/pmn/files/1537619.mp3",
      "firstSeen": "2026-12-29T20:52:56.137Z"
+    },
+    {
+     "name": "DRAFT December 28, 2026 UIPA Board Meeting Minutes.pdf",
+     "label": "Meeting Minutes",
+     "kind": "minutes",
+     "url": "https://www.utah.gov/pmn/files/1538443.pdf",
+     "firstSeen": "2026-12-31T21:59:30.787Z"
     }
    ],
    "firstSeen": "2026-12-13T23:45:52.883Z"

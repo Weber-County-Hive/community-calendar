@@ -9,21 +9,21 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1133309@weber-county-hive
-DTSTAMP:20261230T235022Z
-DTSTART;TZID=America/Denver:20270105T170000
-DTEND;TZID=America/Denver:20270105T183000
+DTSTAMP:20261231T215930Z
+DTSTART;TZID=America/Denver:20270105T163000
+DTEND;TZID=America/Denver:20270105T180000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
   planning commissions): Weber County Planning Commission - January 5\, 20
  27
 DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11333
- 09.html\nagenda: https://www.utah.gov/pmn/files/1537943.pdf\nFrom the Web
+ 09.html\npacket: https://www.utah.gov/pmn/files/1538369.pdf\nFrom the Web
  er County Hive public meetings calendar: https://weber-county-hive.github
  .io/community-calendar/meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1133309.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1132473@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261222T140000
 DTEND;TZID=America/Denver:20261222T153000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -37,7 +37,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1132473.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131223@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261216T130000
 DTEND;TZID=America/Denver:20261216T143000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -50,7 +50,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131223.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128593@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261215T100000
 DTEND;TZID=America/Denver:20261215T113000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -65,7 +65,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128593.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126206@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261210T170300
 DTEND;TZID=America/Denver:20261210T183300
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -78,7 +78,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126206.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126200@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -92,7 +92,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126200.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124561@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -105,7 +105,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124561.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1124571@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -118,7 +118,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1124571.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126210@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -131,7 +131,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1126210.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128393@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261210T170000
 DTEND;TZID=America/Denver:20261210T183000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber
@@ -145,7 +145,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1128393.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1129475@weber-county-hive
-DTSTAMP:20261230T235022Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261209T140000
 DTEND;TZID=America/Denver:20261209T153000
 SUMMARY:Weber County Planning Division (incl. Ogden Valley & Western Weber

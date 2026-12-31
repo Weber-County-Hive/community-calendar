@@ -8,8 +8,21 @@ X-WR-TIMEZONE:America/Denver
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
+UID:pmn-1133691@weber-county-hive
+DTSTAMP:20261231T215930Z
+DTSTART;TZID=America/Denver:20270106T180000
+DTEND;TZID=America/Denver:20270106T193000
+SUMMARY:North Ogden Land Use Authority / Planning Commission: Planning Com
+ mission Meeting
+DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11336
+ 91.html\nagenda: https://www.utah.gov/pmn/files/1538301.pdf\nFrom the Web
+ er County Hive public meetings calendar: https://weber-county-hive.github
+ .io/community-calendar/meetings.html
+URL:https://www.utah.gov/pmn/sitemap/notice/1133691.html
+END:VEVENT
+BEGIN:VEVENT
 UID:pmn-1130249@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261216T180000
 DTEND;TZID=America/Denver:20261216T193000
 SUMMARY:North Ogden Land Use Authority / Planning Commission: Planning Com
@@ -23,7 +36,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130249.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1126429@weber-county-hive
-DTSTAMP:20261222T000307Z
+DTSTAMP:20261231T215930Z
 DTSTART;TZID=America/Denver:20261202T180000
 DTEND;TZID=America/Denver:20261202T193000
 SUMMARY:North Ogden Land Use Authority / Planning Commission: Planning Com
