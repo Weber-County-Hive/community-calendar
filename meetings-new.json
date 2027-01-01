@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:56:06.106Z",
+ "updated": "2027-01-01T11:30:12.957Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
@@ -702,18 +702,6 @@
    ],
    "newFiles": [],
    "firstSeen": "2026-12-28T09:59:20.449Z"
-  },
-  {
-   "group": "County",
-   "board": "Weber County Commission",
-   "title": "Meeting of the Board of Commissioners of Weber County Utah",
-   "eventDate": "2026/12/28 01:00 PM",
-   "url": "https://www.utah.gov/pmn/sitemap/notice/1133031.html",
-   "what": [
-    "new notice"
-   ],
-   "newFiles": [],
-   "firstSeen": "2026-12-25T10:52:38.043Z"
   },
   {
    "group": "County",
