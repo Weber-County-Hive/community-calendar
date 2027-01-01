@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T11:30:12.957Z",
+ "updated": "2027-01-01T20:09:34.125Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
@@ -698,9 +698,18 @@
    "eventDate": "2026/12/29 06:00 PM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1133041.html",
    "what": [
-    "new notice"
+    "new notice",
+    "new recording"
    ],
-   "newFiles": [],
+   "newFiles": [
+    {
+     "name": "Ogden Valley City Council Meeting-20261230_003931UTC-Meeting Recording.m4a",
+     "label": "Audio Recording",
+     "kind": "recording",
+     "url": "https://www.utah.gov/pmn/files/1538525.m4a",
+     "firstSeen": "2027-01-01T20:09:34.125Z"
+    }
+   ],
    "firstSeen": "2026-12-28T09:59:20.449Z"
   },
   {

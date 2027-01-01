@@ -9,19 +9,20 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1133041@weber-county-hive
-DTSTAMP:20270101T025606Z
+DTSTAMP:20270101T200934Z
 DTSTART;TZID=America/Denver:20261229T180000
 DTEND;TZID=America/Denver:20261229T193000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY SPECIAL CITY COU
  NCIL MEETING - December 29\, 2026\, 6:00 p.m.
 DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11330
- 41.html\nFrom the Weber County Hive public meetings calendar: https://web
- er-county-hive.github.io/community-calendar/meetings.html
+ 41.html\nrecording: https://www.utah.gov/pmn/files/1538525.m4a\nFrom the 
+ Weber County Hive public meetings calendar: https://weber-county-hive.git
+ hub.io/community-calendar/meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1133041.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130731@weber-county-hive
-DTSTAMP:20270101T025606Z
+DTSTAMP:20270101T200934Z
 DTSTART;TZID=America/Denver:20261215T180000
 DTEND;TZID=America/Denver:20261215T193000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL MEETING 
@@ -34,7 +35,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130731.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130729@weber-county-hive
-DTSTAMP:20270101T025606Z
+DTSTAMP:20270101T200934Z
 DTSTART;TZID=America/Denver:20261214T140000
 DTEND;TZID=America/Denver:20261214T153000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
@@ -47,7 +48,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1130729.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1128969@weber-county-hive
-DTSTAMP:20270101T025606Z
+DTSTAMP:20270101T200934Z
 DTSTART;TZID=America/Denver:20261207T140000
 DTEND;TZID=America/Denver:20261207T153000
 SUMMARY:Ogden Valley City Council: NOTICE OF OGDEN VALLEY COUNCIL WORK SES
