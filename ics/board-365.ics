@@ -9,7 +9,7 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 BEGIN:VEVENT
 UID:pmn-1133375@weber-county-hive
-DTSTAMP:20261231T055037Z
+DTSTAMP:20270101T025606Z
 DTSTART;TZID=America/Denver:20270105T170000
 DTEND;TZID=America/Denver:20270105T183000
 SUMMARY:Washington Terrace City Council: City Council Meeting
@@ -21,7 +21,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1133375.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1131399@weber-county-hive
-DTSTAMP:20261231T055037Z
+DTSTAMP:20270101T025606Z
 DTSTART;TZID=America/Denver:20261215T170000
 DTEND;TZID=America/Denver:20261215T183000
 SUMMARY:Washington Terrace City Council: Notice of City Council Meeting Ca
@@ -34,7 +34,7 @@ URL:https://www.utah.gov/pmn/sitemap/notice/1131399.html
 END:VEVENT
 BEGIN:VEVENT
 UID:pmn-1130099@weber-county-hive
-DTSTAMP:20261231T055037Z
+DTSTAMP:20270101T025606Z
 DTSTART;TZID=America/Denver:20261215T170000
 DTEND;TZID=America/Denver:20261215T183000
 SUMMARY:Washington Terrace City Council: City Council Meeting
@@ -44,18 +44,5 @@ DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11300
  eetings calendar: https://weber-county-hive.github.io/community-calendar/
  meetings.html
 URL:https://www.utah.gov/pmn/sitemap/notice/1130099.html
-END:VEVENT
-BEGIN:VEVENT
-UID:pmn-1126006@weber-county-hive
-DTSTAMP:20261231T055037Z
-DTSTART;TZID=America/Denver:20261201T170000
-DTEND;TZID=America/Denver:20261201T183000
-SUMMARY:Washington Terrace City Council: City Council Meeting
-DESCRIPTION:Official notice: https://www.utah.gov/pmn/sitemap/notice/11260
- 06.html\nrecording: https://www.utah.gov/pmn/files/1525513.mp3\nminutes: 
- https://www.utah.gov/pmn/files/1525515.pdf\npacket: https://www.utah.gov/
- pmn/files/1522834.pdf\nFrom the Weber County Hive public meetings calenda
- r: https://weber-county-hive.github.io/community-calendar/meetings.html
-URL:https://www.utah.gov/pmn/sitemap/notice/1126006.html
 END:VEVENT
 END:VCALENDAR

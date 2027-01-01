@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:59:30.787Z",
+ "updated": "2027-01-01T02:56:06.106Z",
  "note": "What showed up on watched boards in the last 7 days. Newest first.",
  "boardsChecked": 82,
  "errors": [],
@@ -722,7 +722,6 @@
    "eventDate": "2026/12/29 10:00 AM",
    "url": "https://www.utah.gov/pmn/sitemap/notice/1132955.html",
    "what": [
-    "new notice",
     "title or date changed"
    ],
    "newFiles": [],
